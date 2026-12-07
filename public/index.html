@@ -1,22 +1,458 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0B0B0B"><title>Malago — Le Guide de Málaga</title><meta name="description" content="Le guide intelligent de Málaga. Restaurants, sorties, activités, services et bonnes adresses."><link rel="stylesheet" href="/styles.css"></head>
-<body data-page="home">
-<div id="siteHeader"></div>
-<main class="site-shell">
-<section class="hero reveal" id="accueil"><img class="heroPhoto" src="/img/hero-malaga.jpeg.PNG" alt="" aria-hidden="true"><div class="heroContent"><div class="eyebrow">Málaga, autrement</div><h1><span class="heroLine">Le guide que tu aurais</span><span class="heroLine">aimé avoir <span class="heroAccent">en arrivant.</span></span></h1><div class="heroActions"><a class="btn primary" href="guide.html">Explorer Málaga</a><a class="btn ghost" href="ai.html">Malago IA</a></div></div></section>
-<section class="section reveal"><div class="sectionHead"><div class="kicker">Découvrir Málaga</div><h2>Tu cherches quoi ?</h2><p class="sub">Des portes d’entrée simples vers les moments qui comptent.</p></div><div class="discoveryGrid">
-<a class="discoveryCard reveal" href="restaurants.html"><span class="discoveryIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3v7"/><path d="M4.5 3v4a2.5 2.5 0 0 0 5 0V3"/><path d="M7 10v11"/><path d="M16 3v18"/><path d="M16 3c2.4 1.4 3.2 4 2.4 6.2-.4 1.1-1.2 1.8-2.4 2.2"/></svg></span><span class="discoveryArrow">↗</span><h3>Restaurants</h3><p>Bien manger, sans perdre du temps.</p><span class="uCount" id="countRestaurant">— adresses</span></a>
-<a class="discoveryCard reveal" href="sortir.html"><span class="discoveryIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4"/><path d="M6.5 6.5l2.8 2.8"/><path d="M3 12h4"/><path d="M6.5 17.5l2.8-2.8"/><path d="M17.5 6.5l-2.8 2.8"/><path d="M21 12h-4"/><path d="M17.5 17.5l-2.8-2.8"/><path d="M12 10l4 8H8l4-8Z"/></svg></span><span class="discoveryArrow">↗</span><h3>Sortir à Málaga</h3><p>Les soirées, clubs et spots à connaître.</p><span class="uCount" id="countParty">— adresses</span></a>
-<a class="discoveryCard reveal" href="activites.html"><span class="discoveryIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 15c2.7-3.2 5.4-3.2 8.1 0S16.5 18.2 21 13"/><path d="M3 10c2.7-3.2 5.4-3.2 8.1 0S16.5 13.2 21 8"/></svg></span><span class="discoveryArrow">↗</span><h3>Activités</h3><p>Explorer, bouger, tester quelque chose.</p><span class="uCount" id="countActivity">— adresses</span></a>
-<a class="discoveryCard reveal" href="carte.html"><span class="discoveryIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></span><span class="discoveryArrow">↗</span><h3>Autour de moi</h3><p>Retrouver facilement les adresses Malago.</p><span class="uCount">Carte Malago</span></a>
-</div></section>
-<section class="section reveal"><div class="sectionHead"><div class="kicker">La vie malagueña</div><h2>Choisis ton moment.</h2><p class="sub">Une expérience locale commence souvent par une bonne idée.</p></div><div class="story">
-<a class="storyCard dark reveal" href="sortir.html"><div class="storyImage"><img data-story="storyNight" alt="" loading="lazy"></div><div class="kicker">Ce soir</div><h3>Quand la ville s’allume, Malago sait où aller.</h3><p>Clubs, soirées, spots et expériences partenaires.</p><span class="storyLink">Voir les sélections</span></a>
-<a class="storyCard light reveal" href="activites.html"><div class="storyImage"><img data-story="storyDay" alt="" loading="lazy"></div><div class="kicker">Demain</div><h3>Fait quelque chose</h3><p>Des activités pour profiter de Málaga autrement.</p><span class="storyLink">Explorer les activités</span></a>
-<a class="storyCard accent reveal" href="restaurants.html"><div class="storyImage"><img data-story="storyFood" alt="" loading="lazy"></div><div class="kicker">À table</div><h3>Les bonnes adresses</h3><p>Des idées simples pour manger, partager et découvrir.</p><span class="storyLink">Trouver un restaurant</span></a>
-</div></section>
-<section class="section reveal" id="adresses"><div class="partnersToolbar"><div class="sectionHead" style="margin:0"><div class="kicker">Nos adresses</div><h2>Les bonnes adresses, vraiment recommandées.</h2><p class="sub">Des partenaires choisis pour vivre Málaga, pas un annuaire à faire défiler.</p></div><div class="partnersBadge"><i></i><span id="partnerBadgeCount">Sélections en évolution</span></div></div><div class="partnersGrid" id="featuredPartners"><div class="empty">Chargement des adresses…</div></div><div style="margin-top:14px"><a class="btn primary" href="guide.html">Voir tout le guide →</a></div></section>
-<section class="section reveal" id="mapSection"><div class="partnersToolbar"><div class="sectionHead" style="margin:0"><div class="kicker">Explorer Málaga</div><h2>La carte, pour de vrai.</h2><p class="sub">Retrouve les adresses Malago directement sur la carte.</p></div><a class="btn darkBtn" href="carte.html">Ouvrir la carte →</a></div><div class="mapPanel"><div class="mapHeader"><h3>Malago Map</h3><p id="homeMapStatus">Chargement des adresses…</p></div><div class="map homeMap" id="homeMapBox"><div class="mapNotice"><h4>La carte arrive…</h4><p>Préparation des adresses Malago.</p></div></div></div></section>
-</main>
-<div id="siteFooter"></div><div id="drawerMount"></div><div id="bottomNavMount"></div><script src="/site-v2.js"></script></body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10110f">
+<title>Malago · Votre guide local sur la Costa del Sol</title>
+<meta name="description" content="Bateaux, beach clubs, soirées, excursions, chefs à domicile : dites-nous ce qui vous ferait plaisir sur la Costa del Sol, Malago s'occupe de tout. Disponibles 24 h/24, 7 j/7 sur WhatsApp.">
+<meta property="og:title" content="Malago · Que voulez-vous vivre sur la Costa del Sol ?">
+<meta property="og:description" content="Une idée, une envie ? Contactez-nous, on s'occupe du reste.">
+<meta property="og:image" content="https://malago-agency.com/img/accueil-costa-del-sol.webp">
+<meta property="og:url" content="https://malago-agency.com/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/img/malago-logo.png">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout : grande ouverture photo, puis une mosaïque d'envies qui ouvre un tiroir de prestations, puis méthode, équipe, carte. Charte Malago : nuit, crème, or. */
+:root{
+  --night:#10110f; --night-2:#1a1c18; --cream:#f5f1e8; --paper:#fffdf8;
+  --ink:#171915; --muted:#6b6e65; --gold:#d87500; --gold-soft:#EE8405; --orange:#EE8405; --orange-soft:#fff0dc; --wa:#25D366; --wa-dark:#1da851; --green:#176b4a;
+  --line:rgba(23,25,21,.12); --card:#fffdf8; --chip:#efe9dc;
+  --bg:var(--cream); --fg:var(--ink);
+  --display:"Plus Jakarta Sans",Inter,-apple-system,"Segoe UI",Arial,sans-serif;
+  --body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121310; --fg:#efe9dc; --muted:#a3a497; --card:#1b1d19; --chip:#262822; --line:rgba(239,233,220,.14); --gold:#f39a2b; --orange-soft:#2a2016; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121310; --fg:#efe9dc; --muted:#a3a497; --card:#1b1d19; --chip:#262822; --line:rgba(239,233,220,.14); --gold:#f39a2b; --orange-soft:#2a2016; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;text-wrap:balance;margin:0;line-height:1.08}
+.eyebrow{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+/* En-tête */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(16,17,15,.86);backdrop-filter:blur(10px);color:var(--cream);border-bottom:1px solid rgba(245,241,232,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:30px;width:auto}
+.brand span{font-family:var(--display);font-weight:700;font-size:1.3rem;letter-spacing:-.01em}
+.nav{display:flex;align-items:center;gap:26px;font-size:.86rem}
+.nav a{text-decoration:none;opacity:.82}
+.nav a:hover{opacity:1}
+.lang{position:relative}
+.lang-btn{display:flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(245,241,232,.25);color:var(--cream);border-radius:999px;padding:6px 12px;font:inherit;font-size:.82rem;cursor:pointer}
+.lang-btn .flag{font-size:1.15rem;line-height:1}
+.lang-menu{position:absolute;right:0;top:calc(100% + 10px);background:var(--paper);color:var(--ink);border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.28);padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:280px}
+.lang-menu button{display:flex;align-items:center;gap:10px;background:none;border:0;border-radius:9px;padding:9px 10px;font:inherit;font-size:.86rem;color:inherit;cursor:pointer;text-align:start}
+.lang-menu button:hover,.lang-menu button[aria-current="true"]{background:#fff0dc}
+.lang-menu .flag{font-size:1.2rem}
+
+/* Ouverture */
+.hero{position:relative;color:var(--cream);background:var(--night);overflow:hidden}
+.hero-img{position:absolute;inset:0;background:center/cover no-repeat;transform:scale(1.04);animation:drift 18s ease-out forwards}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,9,.30) 0%,rgba(10,11,9,.05) 30%,rgba(10,11,9,.35) 60%,rgba(10,11,9,.82) 100%)}
+@keyframes drift{to{transform:scale(1)}}
+.hero .wrap{position:relative;z-index:1;padding-block:clamp(110px,18vw,190px) clamp(56px,8vw,90px)}
+.hero .eyebrow{color:#fff;font-weight:600}
+.hero .eyebrow::before{content:"";display:inline-block;width:26px;height:2px;background:var(--orange);vertical-align:middle;margin-inline-end:12px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,5rem);margin:18px 0 22px;max-width:15ch;font-weight:800;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{max-width:58ch;font-size:clamp(1rem,1.6vw,1.12rem);opacity:.9;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 24px;font:inherit;font-weight:500;font-size:.95rem;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--orange);color:#fff;border-color:var(--orange);box-shadow:0 10px 30px rgba(238,132,5,.35)}
+.btn-gold:hover{background:#d87500;border-color:#d87500}
+.btn-ghost{border-color:rgba(245,241,232,.4);color:var(--cream);background:transparent}
+.wa{width:18px;height:18px;flex:none}
+.zones{display:flex;flex-wrap:wrap;gap:10px 0;margin-top:40px;font-family:var(--display);font-weight:600;font-size:clamp(.98rem,1.6vw,1.2rem);letter-spacing:.01em}
+.zones{gap:10px 24px}
+.zones span{display:inline-flex;align-items:center;gap:9px;opacity:.95;white-space:nowrap}
+.zones span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);flex:none;animation:pulseO 2.2s infinite}
+.zones span:nth-child(3n+2)::before{animation-delay:.7s}
+.zones span:nth-child(3n)::before{animation-delay:1.4s}
+@keyframes pulseO{0%{box-shadow:0 0 0 0 rgba(238,132,5,.65)}70%{box-shadow:0 0 0 9px rgba(238,132,5,0)}100%{box-shadow:0 0 0 0 rgba(238,132,5,0)}}
+.credit{font-size:.72rem;opacity:.55}
+
+/* Envies */
+section{padding-block:clamp(64px,9vw,110px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:36px}
+.head h2{font-size:clamp(1.9rem,4vw,2.9rem);max-width:20ch}
+.head p{max-width:46ch;color:var(--muted);margin:0}
+.head .eyebrow{color:var(--gold);display:block;margin-bottom:12px;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.tile{position:relative;aspect-ratio:3/4;max-width:100%;border:0;border-radius:4px;overflow:hidden;cursor:pointer;padding:0;color:var(--cream);text-align:start;font:inherit;background:var(--night)}
+.tile .ph{position:absolute;inset:0;background:center/cover no-repeat;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,11,9,.85))}
+.tile:hover .ph{transform:scale(1.06)}
+.tile .lbl{position:absolute;left:16px;right:16px;bottom:14px;z-index:1}
+.tile .lbl b{display:block;font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:1.22rem;line-height:1.15}
+.tile .lbl small{font-size:.76rem;opacity:.78}
+.tile[aria-pressed="true"]{outline:3px solid var(--orange);outline-offset:3px}
+.tile[aria-pressed="true"] .lbl b{color:var(--orange)}
+
+.avail{display:flex;align-items:center;gap:10px;margin:22px 0 0;font-size:.9rem;opacity:.92}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-bottom:28px;padding:22px 24px;border-radius:20px;background:var(--orange-soft);border:1px solid rgba(238,132,5,.25)}
+.who-label{font-family:var(--display);font-weight:800;letter-spacing:-.02em;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:9px;border:1.5px solid transparent;background:var(--card);color:var(--fg);border-radius:999px;padding:11px 20px;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:0 4px 14px rgba(23,25,21,.08);transition:transform .2s,border-color .2s,background .2s}
+.chip svg{width:18px;height:18px;flex:none;color:var(--orange)}
+.chip:hover{transform:translateY(-2px);border-color:var(--orange)}
+.chip[aria-pressed="true"]{background:var(--orange);color:#fff;border-color:var(--orange);box-shadow:0 8px 22px rgba(238,132,5,.35)}
+.chip[aria-pressed="true"] svg{color:#fff}
+@media (max-width:720px){.who{padding:18px 16px}.chip{padding:10px 16px;font-size:.9rem}}
+.tile .badge{position:absolute;top:12px;left:12px;z-index:1;background:var(--orange);color:#fff;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px;font-weight:600}
+[dir="rtl"] .tile .badge{left:auto;right:12px}
+/* Tiroir de prestations */
+.drawer{margin-top:44px;border-top:1px solid var(--line);padding-top:36px}
+.drawer-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:24px}
+.drawer-head h3{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+.drawer-head p{margin:0;color:var(--muted);max-width:52ch}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.item{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;min-width:0}
+.item .ph{aspect-ratio:4/3;max-width:100%;background:center/cover no-repeat var(--chip)}
+.item .body{display:flex;flex-direction:column;gap:8px;padding:18px 18px 20px;flex:1}
+.item h4{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:1.12rem;line-height:1.25}
+.item p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.quote{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.ask{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;font-weight:600;border-radius:999px;padding:9px 16px;font-size:.85rem;font-weight:500;text-decoration:none}
+.ask .wa{width:15px;height:15px}
+
+/* Méthode */
+.how{background:var(--night);color:var(--cream)}
+.how .head p{color:rgba(245,241,232,.7)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(245,241,232,.12);border:1px solid rgba(245,241,232,.12)}
+.step{background:var(--night);padding:32px 28px;min-width:0}
+.step .n{font-family:var(--display);font-weight:800;font-size:2.6rem;color:var(--orange);line-height:1}
+.step h3{font-size:1.3rem;margin:14px 0 10px}
+.step p{margin:0;color:rgba(245,241,232,.72);font-size:.95rem}
+
+/* Équipe */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.about .ph{aspect-ratio:4/5;max-width:100%;border-radius:4px;background:center/cover no-repeat}
+.about h2{font-size:clamp(2rem,4.4vw,3.2rem);margin:12px 0 20px}
+.about p{color:var(--muted);margin:0 0 16px;max-width:58ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+.facts b{display:block;font-family:var(--display);font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--fg);font-variant-numeric:tabular-nums}
+.facts span{font-size:.82rem;color:var(--muted)}
+
+/* Carte et assistant */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tool{border:1px solid var(--line);border-radius:4px;padding:30px;background:var(--card);display:flex;flex-direction:column;gap:12px;min-width:0}
+.tool h3{font-size:1.35rem}
+.tool p{margin:0;color:var(--muted)}
+.tool{text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.tool:hover{border-color:var(--orange);transform:translateY(-2px)}
+.tool .go{margin-top:auto;font-weight:600;color:var(--gold)}
+.tool .tag{align-self:flex-start;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;background:var(--chip);border-radius:999px;padding:4px 10px;color:var(--muted)}
+
+/* Bas de page */
+.cta-band{background:var(--night);color:var(--cream);text-align:center}
+.cta-band h2{font-size:clamp(2.1rem,5vw,3.6rem);max-width:20ch;margin:0 auto 18px}
+.cta-band p{opacity:.75;margin:0 auto 30px;max-width:52ch}
+.cta-band .actions{justify-content:center}
+footer{background:#0b0c0a;color:rgba(245,241,232,.6);font-size:.84rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px}
+.float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.float .wa{width:28px;height:28px}
+.preview-note{background:var(--gold-soft);color:var(--night);font-size:.8rem;text-align:center;padding:8px 16px}
+
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(3,1fr)}.nav a{display:none}}
+@media (max-width:720px){
+  .zones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;margin-top:30px;font-size:.86rem}
+  .zones span{gap:7px}
+  .zones span::before{width:7px;height:7px}
+  .hero p{margin-bottom:26px}
+  .tiles{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tile{aspect-ratio:4/3}
+  .tile .lbl b{font-size:1.2rem}
+  .steps,.tools,.about,.facts{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .about .ph{aspect-ratio:16/10}
+  .brand span{display:none}
+}
+[dir="rtl"] .lang-menu{right:auto;left:0}
+[dir="rtl"] .float{right:auto;left:calc(18px + env(safe-area-inset-left,0px))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="/img/malago-logo.webp" alt="Malago"><span>Malago</span></a>
+    <nav class="nav">
+      <a href="#envies" data-t="nav1"></a>
+      <a href="#methode" data-t="nav2"></a>
+      <a href="#equipe" data-t="nav3"></a>
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false"><span class="flag" id="curFlag"></span><span id="curCode"></span></button>
+        <div class="lang-menu" id="langMenu" hidden></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-img" style="background-image:url('/img/accueil-costa-del-sol.webp');background-position:center 70%"></div>
+  <div class="wrap">
+    <span class="eyebrow" data-t="eyebrow"></span>
+    <h1 data-t="h1" data-html></h1>
+    <p data-t="lead"></p>
+    <div class="actions">
+      <a class="btn btn-gold" id="heroWa" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.95-.2-.3a8.2 8.2 0 1 1 6.9 3.78Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.47-.29Z"/></svg><span data-t="cta1"></span></a>
+      <a class="btn btn-ghost" href="#envies" data-t="cta2"></a>
+    </div>
+    <p class="avail"><span class="dot"></span><span data-t="avail"></span></p>
+    <div class="zones"><span>Málaga</span><span>Torremolinos</span><span>Benalmádena</span><span>Fuengirola</span><span>Mijas</span><span>Marbella</span><span>Puerto Banús</span><span>Estepona</span><span>Nerja</span></div>
+  </div>
+</div>
+
+<section id="envies">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-t="tilesEyebrow"></span><h2 data-t="tilesTitle"></h2></div>
+      <p data-t="tilesLead"></p>
+    </div>
+    <div class="who"><span class="who-label" data-t="whoLabel"></span><div class="chips" id="chips"></div></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="drawer" id="drawer">
+      <div class="drawer-head"><h3 id="dTitle"></h3><p id="dLead"></p></div>
+      <div class="items" id="items"></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="methode">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" style="color:var(--gold-soft)" data-t="howEyebrow"></span><h2 data-t="howTitle"></h2></div>
+      <p data-t="howLead"></p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3 data-t="s1t"></h3><p data-t="s1p"></p></div>
+      <div class="step"><div class="n">2</div><h3 data-t="s2t"></h3><p data-t="s2p"></p></div>
+      <div class="step"><div class="n">3</div><h3 data-t="s3t"></h3><p data-t="s3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="equipe">
+  <div class="wrap about">
+    <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=70')"></div>
+    <div>
+      <span class="eyebrow" style="color:var(--gold)" data-t="aboutEyebrow"></span>
+      <h2 data-t="aboutTitle"></h2>
+      <p data-t="about1"></p>
+      <p data-t="about2"></p>
+      <div class="facts">
+        <div><b>40+</b><span data-t="f1"></span></div>
+        <div><b>10</b><span data-t="f2"></span></div>
+        <div><b>24/7</b><span data-t="f3"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow" data-t="toolsEyebrow" style="color:var(--gold)"></span><h2 data-t="toolsTitle"></h2></div></div>
+    <div class="tools">
+      <a class="tool" href="/carte"><h3 data-t="mapT"></h3><p data-t="mapP"></p><span class="go" data-t="openMap"></span></a>
+      <a class="tool" href="/ai"><h3 data-t="aiT"></h3><p data-t="aiP"></p><span class="go" data-t="openAi"></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2 data-t="endTitle"></h2>
+    <p data-t="endLead"></p>
+    <div class="actions"><a class="btn btn-gold" id="endWa" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.95-.2-.3a8.2 8.2 0 1 1 6.9 3.78Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.47-.29Z"/></svg><span data-t="cta1"></span></a></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span data-t="foot"></span><span data-t="social"></span><span class="credit">Photo : Diliff, plage de Marbella, CC BY-SA 3.0, Wikimedia Commons</span></div></footer>
+<a class="float" id="floatWa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.95-.2-.3a8.2 8.2 0 1 1 6.9 3.78Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.47-.29Z"/></svg></a>
+
+<script>
+const WA_NUMBER="34613384566";
+const IMG={"1414235077428-338989a2e8c0": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70", "1470229722913-7c0e2dbbafd3": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70", "1473448912268-2022ce9509d8": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=70", "1503376780353-7e6692767b70": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70", "1507525428034-b723cf961d3e": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70", "1510812431401-41d2bd2722f3": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=70", "1511192336575-5a79af67a629": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=900&q=70", "1511919884226-fd3cad34687c": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=70", "1514362545857-3bc16c4c7d1b": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=70", "1516450360452-9312f5e86fc7": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70", "1517248135467-4c7edcad34c4": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70", "1530053969600-caed2596d242": "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=900&q=70", "1530649159659-c8beb2992433": "https://images.unsplash.com/photo-1530649159659-c8beb2992433?auto=format&fit=crop&w=900&q=70", "1540555700478-4be289fbecef": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", "1547592180-85f173990554": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70", "1553284965-83fd3e82fa5a": "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=900&q=70", "1555314138-ff08c382c920": "https://images.unsplash.com/photo-1555314138-ff08c382c920?auto=format&fit=crop&w=900&q=70", "1556911261-6bd341186b2f": "https://images.unsplash.com/photo-1556911261-6bd341186b2f?auto=format&fit=crop&w=900&q=70", "1558670460-cad0c19b1840": "https://images.unsplash.com/photo-1558670460-cad0c19b1840?auto=format&fit=crop&w=900&q=70", "1560990817-4dea4e44b52e": "https://images.unsplash.com/photo-1560990817-4dea4e44b52e?auto=format&fit=crop&w=900&q=70", "1569263979104-865ab7cd8d13": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&w=900&q=70", "1574071318537-1c5c7f4b570d": "https://images.unsplash.com/photo-1574071318537-1c5c7f4b570d?auto=format&fit=crop&w=900&q=70", "1589675484372-e2edb9fbfac7": "https://images.unsplash.com/photo-1589675484372-e2edb9fbfac7?auto=format&fit=crop&w=900&q=70", "1605281317010-fe5ffe798166": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=900&q=70", "1607153333879-c174d265f1d2": "https://images.unsplash.com/photo-1607153333879-c174d265f1d2?auto=format&fit=crop&w=900&q=70", "1608405059861-b21a68ae76a2": "https://images.unsplash.com/photo-1608405059861-b21a68ae76a2?auto=format&fit=crop&w=900&q=70", "1665413811870-5b29a250f64a": "https://images.unsplash.com/photo-1665413811870-5b29a250f64a?auto=format&fit=crop&w=900&q=70", "1687992176093-6417a93fa3d0": "https://images.unsplash.com/photo-1687992176093-6417a93fa3d0?auto=format&fit=crop&w=900&q=70", "1690291900903-1bf8f6f54c50": "https://images.unsplash.com/photo-1690291900903-1bf8f6f54c50?auto=format&fit=crop&w=900&q=70", "1694685367640-05d6624e57f1": "https://images.unsplash.com/photo-1694685367640-05d6624e57f1?auto=format&fit=crop&w=900&q=70", "1702896287488-0a83b9baaab9": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?auto=format&fit=crop&w=900&q=70", "1765461734605-34657fa04db2": "https://images.unsplash.com/photo-1765461734605-34657fa04db2?auto=format&fit=crop&w=900&q=70", "1765965873779-62e4cedc524a": "https://images.unsplash.com/photo-1765965873779-62e4cedc524a?auto=format&fit=crop&w=900&q=70", "1777924985623-0d5f0f216942": "https://images.unsplash.com/photo-1777924985623-0d5f0f216942?auto=format&fit=crop&w=900&q=70", "1781456507249-42942c172ed0": "https://images.unsplash.com/photo-1781456507249-42942c172ed0?auto=format&fit=crop&w=900&q=70", "1784916484577-c7ee70d1d272": "https://images.unsplash.com/photo-1784916484577-c7ee70d1d272?auto=format&fit=crop&w=900&q=70", "1786497219154-4b786852445a": "https://images.unsplash.com/photo-1786497219154-4b786852445a?auto=format&fit=crop&w=900&q=70"};
+const LANGS=[["en","🇬🇧","English"],["es","🇪🇸","Español"],["fr","🇫🇷","Français"],["de","🇩🇪","Deutsch"],["it","🇮🇹","Italiano"],["nl","🇳🇱","Nederlands"],["pt","🇵🇹","Português"],["ru","🇷🇺","Русский"],["ar","🇸🇦","العربية"],["zh","🇨🇳","中文"]];
+
+/* Textes de l'interface, 10 langues */
+const T={
+fr:{nav1:"Expériences",nav2:"Comment ça marche",nav3:"Qui sommes-nous",eyebrow:"Costa del Sol · Votre guide local",h1:"Que voulez-vous <em>vivre</em> sur la Costa del Sol ?",lead:"Une idée, une envie ? Contactez-nous, on s'occupe du reste.",cta1:"Contacter Malago",cta2:"Voir les expériences",tilesEyebrow:"Nos expériences",tilesTitle:"Choisissez votre envie",tilesLead:"Des partenaires choisis un par un sur la Costa del Sol. Chaque demande reçoit une proposition sur mesure.",quote:"Sur devis",ask:"Demander",howEyebrow:"Simple",howTitle:"Comment ça marche",howLead:"Un seul interlocuteur, du premier message au jour J.",s1t:"Vous nous écrivez",s1p:"Dites-nous ce qui vous ferait plaisir, la date et le nombre de personnes.",s2t:"Nous vous proposons",s2p:"Vous recevez une proposition détaillée, avec le prix exact.",s3t:"Vous profitez",s3p:"Vous validez, nous réservons et organisons tout. Vous n'avez plus qu'à en profiter.",aboutEyebrow:"Qui sommes-nous",aboutTitle:"Une équipe locale, à Málaga",about1:"Malago est une conciergerie installée à Málaga. Nous organisons vos repas, sorties en mer, soirées, excursions et transferts sur toute la Costa del Sol, de Málaga à Marbella et Estepona.",about2:"Nous travaillons avec des chefs, capitaines, guides et chauffeurs que nous avons sélectionnés. Vous parlez à une seule équipe, dans votre langue.",f1:"partenaires sélectionnés",f2:"langues parlées sur le site",f3:"seul interlocuteur",toolsEyebrow:"Explorer",toolsTitle:"Málaga, à votre rythme",kept:"Conservé du site actuel",mapT:"La carte des adresses",mapP:"Toutes les adresses Malago sur une carte, pour trouver ce qui est près de vous.",aiT:"L'assistant Malago",aiP:"Une question sur Málaga ? Notre assistant vous répond à toute heure.",endTitle:"Dites-nous ce qui vous ferait plaisir",endLead:"Disponibles 24 h/24, 7 j/7 sur WhatsApp, en français, en anglais ou en espagnol.",foot:"Malago · Conciergerie à Málaga et sur la Costa del Sol",social:"Instagram et TikTok : bientôt",note:"Aperçu de travail — rien n'est en ligne. Version 8 du 07/12/2026.",general:"Demande générale"},
+en:{nav1:"Experiences",nav2:"How it works",nav3:"About us",eyebrow:"Costa del Sol · Your local guide",h1:"What would you love to <em>experience</em> on the Costa del Sol?",lead:"Got an idea or a wish? Get in touch, we'll take care of the rest.",cta1:"Contact Malago",cta2:"See experiences",tilesEyebrow:"Our experiences",tilesTitle:"Choose what you feel like",tilesLead:"Partners chosen one by one across the Costa del Sol. Every request gets a tailor-made proposal.",quote:"On request",ask:"Ask",howEyebrow:"Simple",howTitle:"How it works",howLead:"One single contact, from your first message to the big day.",s1t:"You message us",s1p:"Tell us what you would enjoy, the date and how many people.",s2t:"We send a proposal",s2p:"You receive a detailed proposal with the exact price.",s3t:"You enjoy",s3p:"You confirm, we book and organise everything. All that's left is to enjoy it.",aboutEyebrow:"About us",aboutTitle:"A local team in Málaga",about1:"Malago is a concierge service based in Málaga. We organise your meals, boat trips, nights out, excursions and transfers across the Costa del Sol, from Málaga to Marbella and Estepona.",about2:"We work with chefs, skippers, guides and drivers we have selected ourselves. You talk to one team, in your language.",f1:"selected partners",f2:"languages on this site",f3:"single contact",toolsEyebrow:"Explore",toolsTitle:"Málaga, at your own pace",kept:"Kept from the current site",mapT:"The address map",mapP:"Every Malago address on one map, to find what is close to you.",aiT:"The Malago assistant",aiP:"A question about Málaga? Our assistant answers at any time.",endTitle:"Tell us what you would enjoy",endLead:"Available 24/7 on WhatsApp, in English, Spanish or French.",foot:"Malago · Concierge in Málaga and on the Costa del Sol",social:"Instagram and TikTok: coming soon",note:"Work preview — nothing is live. Version 8, 07/12/2026.",general:"General request"},
+es:{nav1:"Experiencias",nav2:"Cómo funciona",nav3:"Quiénes somos",eyebrow:"Costa del Sol · Tu guía local",h1:"Qué te gustaría <em>vivir</em> en la Costa del Sol?",lead:"Una idea, un capricho? Escríbenos, nosotros nos encargamos del resto.",cta1:"Contactar con Malago",cta2:"Ver experiencias",tilesEyebrow:"Nuestras experiencias",tilesTitle:"Elige lo que te apetece",tilesLead:"Colaboradores elegidos uno a uno en la Costa del Sol. Cada solicitud recibe una propuesta a medida.",quote:"Bajo presupuesto",ask:"Pedir",howEyebrow:"Sencillo",howTitle:"Cómo funciona",howLead:"Un único interlocutor, del primer mensaje al gran día.",s1t:"Nos escribes",s1p:"Cuéntanos qué te apetece, la fecha y cuántas personas sois.",s2t:"Te hacemos una propuesta",s2p:"Recibes una propuesta detallada con el precio exacto.",s3t:"Disfrutas",s3p:"Confirmas, reservamos y organizamos todo. Solo te queda disfrutar.",aboutEyebrow:"Quiénes somos",aboutTitle:"Un equipo local en Málaga",about1:"Malago es un servicio de concierge con base en Málaga. Organizamos comidas, salidas en barco, noches, excursiones y traslados en toda la Costa del Sol, de Málaga a Marbella y Estepona.",about2:"Trabajamos con chefs, patrones, guías y conductores seleccionados por nosotros. Hablas con un solo equipo, en tu idioma.",f1:"colaboradores seleccionados",f2:"idiomas en la web",f3:"único interlocutor",toolsEyebrow:"Explorar",toolsTitle:"Málaga, a tu ritmo",kept:"Conservado de la web actual",mapT:"El mapa de direcciones",mapP:"Todas las direcciones Malago en un mapa, para encontrar lo que tienes cerca.",aiT:"El asistente Malago",aiP:"Una pregunta sobre Málaga? Nuestro asistente responde a cualquier hora.",endTitle:"Dinos qué te apetece",endLead:"Disponibles 24 horas, 7 días a la semana por WhatsApp, en español, inglés o francés.",foot:"Malago · Concierge en Málaga y la Costa del Sol",social:"Instagram y TikTok: muy pronto",note:"Vista previa de trabajo. Versión 8, 07/12/2026.",general:"Solicitud general"},
+de:{nav1:"Erlebnisse",nav2:"So funktioniert's",nav3:"Über uns",eyebrow:"Costa del Sol · Ihr Guide vor Ort",h1:"Was möchten Sie an der Costa del Sol <em>erleben</em>?",lead:"Eine Idee, ein Wunsch? Schreiben Sie uns, wir kümmern uns um den Rest.",cta1:"Malago kontaktieren",cta2:"Erlebnisse ansehen",tilesEyebrow:"Unsere Erlebnisse",tilesTitle:"Wählen Sie, worauf Sie Lust haben",tilesLead:"Einzeln ausgewählte Partner an der Costa del Sol. Jede Anfrage erhält ein maßgeschneidertes Angebot.",quote:"Auf Anfrage",ask:"Anfragen",howEyebrow:"Einfach",howTitle:"So funktioniert's",howLead:"Ein einziger Ansprechpartner, von der ersten Nachricht bis zum großen Tag.",s1t:"Sie schreiben uns",s1p:"Sagen Sie uns, was Ihnen gefallen würde, das Datum und die Personenzahl.",s2t:"Wir machen ein Angebot",s2p:"Sie erhalten ein detailliertes Angebot mit dem genauen Preis.",s3t:"Sie genießen",s3p:"Sie bestätigen, wir buchen und organisieren alles.",aboutEyebrow:"Über uns",aboutTitle:"Ein lokales Team in Málaga",about1:"Malago ist ein Concierge-Service mit Sitz in Málaga. Wir organisieren Essen, Bootsausflüge, Abende, Ausflüge und Transfers an der ganzen Costa del Sol.",about2:"Wir arbeiten mit Köchen, Skippern, Guides und Fahrern, die wir selbst ausgewählt haben. Sie sprechen mit einem einzigen Team.",f1:"ausgewählte Partner",f2:"Sprachen auf der Website",f3:"Ansprechpartner",toolsEyebrow:"Entdecken",toolsTitle:"Málaga in Ihrem Tempo",kept:"Von der aktuellen Website übernommen",mapT:"Die Adresskarte",mapP:"Alle Malago-Adressen auf einer Karte.",aiT:"Der Malago-Assistent",aiP:"Eine Frage zu Málaga? Unser Assistent antwortet jederzeit.",endTitle:"Sagen Sie uns, was Ihnen gefallen würde",endLead:"Schnelle Antwort per WhatsApp.",foot:"Malago · Concierge in Málaga und an der Costa del Sol",social:"Instagram und TikTok: bald",note:"Arbeitsvorschau. Version 8, 07/12/2026.",general:"Allgemeine Anfrage"},
+it:{nav1:"Esperienze",nav2:"Come funziona",nav3:"Chi siamo",eyebrow:"Costa del Sol · La vostra guida locale",h1:"Cosa vorreste <em>vivere</em> sulla Costa del Sol?",lead:"Un'idea, un desiderio? Contattateci, al resto pensiamo noi.",cta1:"Contatta Malago",cta2:"Scopri le esperienze",tilesEyebrow:"Le nostre esperienze",tilesTitle:"Scegliete cosa vi va",tilesLead:"Partner scelti uno per uno sulla Costa del Sol. Ogni richiesta riceve una proposta su misura.",quote:"Su preventivo",ask:"Richiedi",howEyebrow:"Semplice",howTitle:"Come funziona",howLead:"Un unico referente, dal primo messaggio al grande giorno.",s1t:"Ci scrivete",s1p:"Diteci cosa vi piacerebbe, la data e quante persone.",s2t:"Vi facciamo una proposta",s2p:"Ricevete una proposta dettagliata con il prezzo esatto.",s3t:"Vi godete",s3p:"Confermate, prenotiamo e organizziamo tutto.",aboutEyebrow:"Chi siamo",aboutTitle:"Un team locale a Málaga",about1:"Malago è un servizio di concierge con sede a Málaga. Organizziamo pasti, gite in barca, serate, escursioni e transfer su tutta la Costa del Sol.",about2:"Lavoriamo con chef, skipper, guide e autisti selezionati da noi. Parlate con un solo team.",f1:"partner selezionati",f2:"lingue sul sito",f3:"unico referente",toolsEyebrow:"Esplorare",toolsTitle:"Málaga, al vostro ritmo",kept:"Mantenuto dal sito attuale",mapT:"La mappa degli indirizzi",mapP:"Tutti gli indirizzi Malago su una mappa.",aiT:"L'assistente Malago",aiP:"Una domanda su Málaga? Il nostro assistente risponde a ogni ora.",endTitle:"Diteci cosa vi piacerebbe",endLead:"Risposta rapida su WhatsApp.",foot:"Malago · Concierge a Málaga e sulla Costa del Sol",social:"Instagram e TikTok: a breve",note:"Anteprima di lavoro. Versione 8, 07/12/2026.",general:"Richiesta generale"},
+nl:{nav1:"Belevingen",nav2:"Hoe het werkt",nav3:"Over ons",eyebrow:"Costa del Sol · Uw lokale gids",h1:"Wat wilt u <em>beleven</em> aan de Costa del Sol?",lead:"Een idee, een wens? Neem contact op, wij regelen de rest.",cta1:"Contact met Malago",cta2:"Bekijk de belevingen",tilesEyebrow:"Onze belevingen",tilesTitle:"Kies waar u zin in heeft",tilesLead:"Partners één voor één gekozen aan de Costa del Sol. Elke aanvraag krijgt een voorstel op maat.",quote:"Op aanvraag",ask:"Aanvragen",howEyebrow:"Eenvoudig",howTitle:"Hoe het werkt",howLead:"Eén aanspreekpunt, van het eerste bericht tot de grote dag.",s1t:"U stuurt ons een bericht",s1p:"Vertel ons wat u leuk vindt, de datum en met hoeveel personen.",s2t:"Wij doen een voorstel",s2p:"U ontvangt een gedetailleerd voorstel met de exacte prijs.",s3t:"U geniet",s3p:"U bevestigt, wij boeken en regelen alles.",aboutEyebrow:"Over ons",aboutTitle:"Een lokaal team in Málaga",about1:"Malago is een conciërgedienst in Málaga. Wij regelen maaltijden, boottochten, avonden uit, excursies en transfers aan de hele Costa del Sol.",about2:"Wij werken met chefs, schippers, gidsen en chauffeurs die wij zelf hebben gekozen. U spreekt met één team.",f1:"geselecteerde partners",f2:"talen op de site",f3:"aanspreekpunt",toolsEyebrow:"Ontdekken",toolsTitle:"Málaga in uw eigen tempo",kept:"Behouden van de huidige site",mapT:"De adressenkaart",mapP:"Alle Malago-adressen op één kaart.",aiT:"De Malago-assistent",aiP:"Een vraag over Málaga? Onze assistent antwoordt altijd.",endTitle:"Vertel ons waar u zin in heeft",endLead:"Snel antwoord via WhatsApp.",foot:"Malago · Concierge in Málaga en aan de Costa del Sol",social:"Instagram en TikTok: binnenkort",note:"Werkvoorbeeld. Versie 8, 07/12/2026.",general:"Algemene aanvraag"},
+pt:{nav1:"Experiências",nav2:"Como funciona",nav3:"Quem somos",eyebrow:"Costa del Sol · O seu guia local",h1:"O que gostaria de <em>viver</em> na Costa del Sol?",lead:"Uma ideia, um desejo? Fale connosco, nós tratamos do resto.",cta1:"Contactar a Malago",cta2:"Ver experiências",tilesEyebrow:"As nossas experiências",tilesTitle:"Escolha o que lhe apetece",tilesLead:"Parceiros escolhidos um a um na Costa del Sol. Cada pedido recebe uma proposta à medida.",quote:"Sob orçamento",ask:"Pedir",howEyebrow:"Simples",howTitle:"Como funciona",howLead:"Um único contacto, da primeira mensagem ao grande dia.",s1t:"Escreve-nos",s1p:"Diga-nos o que gostaria, a data e quantas pessoas.",s2t:"Fazemos uma proposta",s2p:"Recebe uma proposta detalhada com o preço exato.",s3t:"Aproveita",s3p:"Confirma, reservamos e organizamos tudo.",aboutEyebrow:"Quem somos",aboutTitle:"Uma equipa local em Málaga",about1:"A Malago é um serviço de concierge sediado em Málaga. Organizamos refeições, passeios de barco, saídas à noite, excursões e transferes em toda a Costa del Sol.",about2:"Trabalhamos com chefs, skippers, guias e motoristas selecionados por nós. Fala com uma só equipa.",f1:"parceiros selecionados",f2:"idiomas no site",f3:"único contacto",toolsEyebrow:"Explorar",toolsTitle:"Málaga, ao seu ritmo",kept:"Mantido do site atual",mapT:"O mapa de moradas",mapP:"Todas as moradas Malago num mapa.",aiT:"O assistente Malago",aiP:"Uma pergunta sobre Málaga? O nosso assistente responde a qualquer hora.",endTitle:"Diga-nos o que gostaria",endLead:"Resposta rápida por WhatsApp.",foot:"Malago · Concierge em Málaga e na Costa del Sol",social:"Instagram e TikTok: em breve",note:"Pré-visualização de trabalho. Versão 8, 07/12/2026.",general:"Pedido geral"},
+ru:{nav1:"Впечатления",nav2:"Как это работает",nav3:"О нас",eyebrow:"Коста-дель-Соль · Ваш местный гид",h1:"Что бы вы хотели <em>испытать</em> на Коста-дель-Соль?",lead:"Есть идея или желание? Напишите нам, остальное мы возьмём на себя.",cta1:"Связаться с Malago",cta2:"Смотреть впечатления",tilesEyebrow:"Наши впечатления",tilesTitle:"Выберите, что вам по душе",tilesLead:"Партнёры, отобранные по одному на Коста-дель-Соль. На каждый запрос — индивидуальное предложение.",quote:"По запросу",ask:"Запросить",howEyebrow:"Просто",howTitle:"Как это работает",howLead:"Один контакт — от первого сообщения до самого события.",s1t:"Вы пишете нам",s1p:"Расскажите, что вам хочется, дату и количество человек.",s2t:"Мы делаем предложение",s2p:"Вы получаете подробное предложение с точной ценой.",s3t:"Вы наслаждаетесь",s3p:"Вы подтверждаете, мы бронируем и организуем всё.",aboutEyebrow:"О нас",aboutTitle:"Местная команда в Малаге",about1:"Malago — консьерж-сервис в Малаге. Мы организуем ужины, морские прогулки, вечеринки, экскурсии и трансферы по всему Коста-дель-Соль.",about2:"Мы работаем с поварами, капитанами, гидами и водителями, которых выбрали сами. Вы общаетесь с одной командой.",f1:"отобранных партнёров",f2:"языков на сайте",f3:"контакт",toolsEyebrow:"Исследовать",toolsTitle:"Малага в вашем ритме",kept:"Сохранено с текущего сайта",mapT:"Карта адресов",mapP:"Все адреса Malago на одной карте.",aiT:"Ассистент Malago",aiP:"Вопрос о Малаге? Наш ассистент ответит в любое время.",endTitle:"Расскажите, чего вам хочется",endLead:"Быстрый ответ в WhatsApp.",foot:"Malago · Консьерж в Малаге и на Коста-дель-Соль",social:"Instagram и TikTok: скоро",note:"Рабочий предпросмотр. Версия 8, 07/12/2026.",general:"Общий запрос"},
+ar:{nav1:"التجارب",nav2:"كيف نعمل",nav3:"من نحن",eyebrow:"كوستا ديل سول · دليلكم المحلي",h1:"ماذا تودّ أن <em>تعيش</em> على كوستا ديل سول؟",lead:"فكرة أو رغبة؟ تواصلوا معنا ونحن نهتم بالباقي.",cta1:"تواصل مع مالاغو",cta2:"اكتشف التجارب",tilesEyebrow:"تجاربنا",tilesTitle:"اختر ما يناسبك",tilesLead:"شركاء مختارون بعناية على كوستا ديل سول. كل طلب يحصل على عرض مخصص.",quote:"حسب الطلب",ask:"اطلب",howEyebrow:"ببساطة",howTitle:"كيف نعمل",howLead:"جهة اتصال واحدة من الرسالة الأولى حتى اليوم الموعود.",s1t:"تراسلنا",s1p:"أخبرنا بما تحب والتاريخ وعدد الأشخاص.",s2t:"نرسل لك عرضاً",s2p:"تتلقى عرضاً مفصلاً بالسعر الدقيق.",s3t:"تستمتع",s3p:"تؤكد، ونحن نحجز وننظم كل شيء.",aboutEyebrow:"من نحن",aboutTitle:"فريق محلي في مالقة",about1:"مالاغو خدمة كونسيرج مقرها مالقة. ننظم الوجبات والرحلات البحرية والسهرات والرحلات والتنقلات على كامل كوستا ديل سول.",about2:"نعمل مع طهاة وربابنة ومرشدين وسائقين اخترناهم بأنفسنا. تتحدث مع فريق واحد.",f1:"شريكاً مختاراً",f2:"لغات على الموقع",f3:"جهة اتصال واحدة",toolsEyebrow:"استكشف",toolsTitle:"مالقة على إيقاعك",kept:"محفوظ من الموقع الحالي",mapT:"خريطة العناوين",mapP:"كل عناوين مالاغو على خريطة واحدة.",aiT:"مساعد مالاغو",aiP:"سؤال عن مالقة؟ مساعدنا يجيب في أي وقت.",endTitle:"أخبرنا بما تحب",endLead:"رد سريع عبر واتساب.",foot:"مالاغو · كونسيرج في مالقة وكوستا ديل سول",social:"إنستغرام وتيك توك: قريباً",note:"معاينة عمل. الإصدار 8، 07/12/2026.",general:"طلب عام"},
+zh:{nav1:"体验",nav2:"服务流程",nav3:"关于我们",eyebrow:"太阳海岸 · 您的本地向导",h1:"您想在太阳海岸<em>体验</em>什么？",lead:"有想法或心愿？联系我们，其余交给我们。",cta1:"联系 Malago",cta2:"查看体验",tilesEyebrow:"我们的体验",tilesTitle:"选择您想要的",tilesLead:"太阳海岸精选合作伙伴。每个需求都会收到量身定制的方案。",quote:"按需报价",ask:"咨询",howEyebrow:"简单",howTitle:"服务流程",howLead:"从第一条消息到活动当天，只需一位联系人。",s1t:"联系我们",s1p:"告诉我们您的喜好、日期和人数。",s2t:"我们提供方案",s2p:"您将收到含确切价格的详细方案。",s3t:"尽情享受",s3p:"您确认后，我们预订并安排一切。",aboutEyebrow:"关于我们",aboutTitle:"马拉加本地团队",about1:"Malago 是位于马拉加的礼宾服务。我们在整个太阳海岸为您安排餐饮、出海、夜生活、短途游和接送。",about2:"我们与亲自挑选的厨师、船长、导游和司机合作。您只需与一个团队沟通。",f1:"精选合作伙伴",f2:"网站语言",f3:"位联系人",toolsEyebrow:"探索",toolsTitle:"按您的节奏游马拉加",kept:"保留自现有网站",mapT:"地址地图",mapP:"所有 Malago 地址尽在一张地图。",aiT:"Malago 助手",aiP:"关于马拉加的问题？我们的助手随时为您解答。",endTitle:"告诉我们您的想法",endLead:"通过 WhatsApp 快速回复。",foot:"Malago · 马拉加与太阳海岸礼宾服务",social:"Instagram 与 TikTok：即将上线",note:"工作预览。第 8 版，2026/12/07。",general:"一般咨询"}
+};
+
+
+const T2={"fr": {"avail": "Disponibles 24 h/24, 7 j/7 sur WhatsApp", "f3": "à votre écoute", "whoLabel": "Vous venez…", "w_friends": "Entre amis", "w_couple": "En couple", "w_family": "En famille", "w_bach": "EVJF / EVG", "w_bday": "Anniversaire", "ideal": "Idéal", "waDate": "Date", "waPeople": "Nombre de personnes", "waStay": "Où logez-vous"}, "en": {"avail": "Available 24/7 on WhatsApp", "f3": "at your service", "whoLabel": "You're coming…", "w_friends": "With friends", "w_couple": "As a couple", "w_family": "With family", "w_bach": "Hen / stag party", "w_bday": "Birthday", "ideal": "Ideal", "waDate": "Date", "waPeople": "Number of people", "waStay": "Where are you staying"}, "es": {"avail": "Disponibles 24 horas, 7 días a la semana por WhatsApp", "f3": "a tu disposición", "whoLabel": "Vienes…", "w_friends": "Con amigos", "w_couple": "En pareja", "w_family": "En familia", "w_bach": "Despedida", "w_bday": "Cumpleaños", "ideal": "Ideal", "waDate": "Fecha", "waPeople": "Número de personas", "waStay": "Dónde te alojas"}, "de": {"avail": "Rund um die Uhr per WhatsApp erreichbar", "f3": "für Sie da", "whoLabel": "Sie kommen…", "w_friends": "Mit Freunden", "w_couple": "Als Paar", "w_family": "Mit Familie", "w_bach": "JGA", "w_bday": "Geburtstag", "ideal": "Ideal", "waDate": "Datum", "waPeople": "Anzahl Personen", "waStay": "Wo wohnen Sie"}, "it": {"avail": "Disponibili 24 ore su 24, 7 giorni su 7 su WhatsApp", "f3": "al vostro servizio", "whoLabel": "Venite…", "w_friends": "Tra amici", "w_couple": "In coppia", "w_family": "In famiglia", "w_bach": "Addio al nubilato / celibato", "w_bday": "Compleanno", "ideal": "Ideale", "waDate": "Data", "waPeople": "Numero di persone", "waStay": "Dove alloggiate"}, "nl": {"avail": "24/7 bereikbaar via WhatsApp", "f3": "voor u klaar", "whoLabel": "U komt…", "w_friends": "Met vrienden", "w_couple": "Als stel", "w_family": "Met familie", "w_bach": "Vrijgezellenfeest", "w_bday": "Verjaardag", "ideal": "Ideaal", "waDate": "Datum", "waPeople": "Aantal personen", "waStay": "Waar verblijft u"}, "pt": {"avail": "Disponíveis 24 horas por dia, 7 dias por semana no WhatsApp", "f3": "ao seu dispor", "whoLabel": "Vem…", "w_friends": "Com amigos", "w_couple": "Em casal", "w_family": "Em família", "w_bach": "Despedida de solteiro(a)", "w_bday": "Aniversário", "ideal": "Ideal", "waDate": "Data", "waPeople": "Número de pessoas", "waStay": "Onde está alojado"}, "ru": {"avail": "На связи 24/7 в WhatsApp", "f3": "всегда на связи", "whoLabel": "Вы приезжаете…", "w_friends": "С друзьями", "w_couple": "Вдвоём", "w_family": "С семьёй", "w_bach": "Девичник / мальчишник", "w_bday": "День рождения", "ideal": "Идеально", "waDate": "Дата", "waPeople": "Количество человек", "waStay": "Где вы остановились"}, "ar": {"avail": "متاحون على مدار الساعة طوال الأسبوع عبر واتساب", "f3": "في خدمتكم", "whoLabel": "تأتون…", "w_friends": "مع الأصدقاء", "w_couple": "كزوجين", "w_family": "مع العائلة", "w_bach": "حفلة توديع العزوبية", "w_bday": "عيد ميلاد", "ideal": "مثالي", "waDate": "التاريخ", "waPeople": "عدد الأشخاص", "waStay": "أين تقيمون"}, "zh": {"avail": "WhatsApp 全天候 24/7 在线", "f3": "随时为您服务", "whoLabel": "您是…", "w_friends": "朋友同行", "w_couple": "情侣出游", "w_family": "家庭出游", "w_bach": "单身派对", "w_bday": "生日庆祝", "ideal": "推荐", "waDate": "日期", "waPeople": "人数", "waStay": "住在哪里"}};
+for(const l in T2)Object.assign(T[l],T2[l]);
+const T3={"fr": {"openMap": "Ouvrir la carte →", "openAi": "Poser une question →"}, "en": {"openMap": "Open the map →", "openAi": "Ask a question →"}, "es": {"openMap": "Abrir el mapa →", "openAi": "Hacer una pregunta →"}, "de": {"openMap": "Karte öffnen →", "openAi": "Frage stellen →"}, "it": {"openMap": "Apri la mappa →", "openAi": "Fai una domanda →"}, "nl": {"openMap": "Kaart openen →", "openAi": "Stel een vraag →"}, "pt": {"openMap": "Abrir o mapa →", "openAi": "Fazer uma pergunta →"}, "ru": {"openMap": "Открыть карту →", "openAi": "Задать вопрос →"}, "ar": {"openMap": "افتح الخريطة ←", "openAi": "اطرح سؤالاً ←"}, "zh": {"openMap": "打开地图 →", "openAi": "提问 →"}};
+for(const l in T3)Object.assign(T[l],T3[l]);
+/* Catalogue : envies et prestations. Textes FR / EN / ES ; les autres langues reprennent l'anglais pour cette version. */
+const CATS=[
+{id:"sea",img:"1589675484372-e2edb9fbfac7",t:{fr:["Mer & bateaux","Catamarans et bateaux privés"],en:["Sea & boats","Catamarans and private boats"],es:["Mar y barcos","Catamaranes y barcos privados"],de:["Meer & Boote"],it:["Mare e barche"],nl:["Zee & boten"],pt:["Mar e barcos"],ru:["Море и яхты"],ar:["البحر والقوارب"],zh:["出海与游船"]},
+ lead:{fr:"Une sortie en mer privée, de quelques amis à un grand groupe, au départ de Málaga, Benalmádena ou Marbella.",en:"A private trip at sea, from a few friends to a large group, leaving from Málaga, Benalmádena or Marbella.",es:"Una salida privada en el mar, de unos pocos amigos a un gran grupo, desde Málaga, Benalmádena o Marbella."},
+ items:[
+  {img:"1607153333879-c174d265f1d2",fr:["Les Grands Catamarans de Marbella","Catamarans privés jusqu'à 130 personnes, open bar et repas à bord, au départ de Marbella ou de Málaga."],en:["The Grand Catamarans of Marbella","Private catamarans for up to 130 guests, open bar and food on board, from Marbella or Málaga."],es:["Los Grandes Catamaranes de Marbella","Catamaranes privados hasta 130 personas, barra libre y comida a bordo, desde Marbella o Málaga."]},
+  {img:"1605281317010-fe5ffe798166",fr:["Le Catamaran de Benalmádena","Catamaran de 12 à 41 personnes, au départ de Puerto Marina."],en:["The Benalmádena Catamaran","Catamaran for 12 to 41 guests, leaving from Puerto Marina."],es:["El Catamarán de Benalmádena","Catamarán de 12 a 41 personas, desde Puerto Marina."]},
+  {img:"1569263979104-865ab7cd8d13",fr:["Les Bateaux Privés de Marbella","Bateaux privés jusqu'à 12 personnes, à combiner pour les groupes."],en:["The Private Boats of Marbella","Private boats for up to 12 guests, combinable for groups."],es:["Los Barcos Privados de Marbella","Barcos privados hasta 12 personas, combinables para grupos."]},
+  {img:"1530053969600-caed2596d242",fr:["L'Escapade en Mer de Málaga","Sorties privées jusqu'à 18 personnes, horaire libre à partir de 10 h."],en:["The Málaga Sea Escape","Private trips for up to 18 guests, flexible start from 10 am."],es:["La Escapada en el Mar de Málaga","Salidas privadas hasta 18 personas, horario libre desde las 10 h."]}
+ ]},
+{id:"night",img:"1470229722913-7c0e2dbbafd3",t:{fr:["Nuits & clubs","Tables VIP"],en:["Nightlife & clubs","VIP tables"],es:["Noche y clubs","Mesas VIP"],de:["Nachtleben & Clubs"],it:["Notte e club"],nl:["Nachtleven & clubs"],pt:["Noite e clubes"],ru:["Ночная жизнь"],ar:["السهر والنوادي"],zh:["夜生活与俱乐部"]},
+ lead:{fr:"Tables et bouteilles dans les clubs de Málaga et Marbella, réservées pour vous.",en:"Tables and bottles at clubs in Málaga and Marbella, booked for you.",es:"Mesas y botellas en los clubs de Málaga y Marbella, reservadas para ti."},
+ items:[
+  {img:"1470229722913-7c0e2dbbafd3",fr:["Tables VIP à Málaga","Une sélection de sept clubs à Málaga, table et bouteilles réservées."],en:["VIP tables in Málaga","A selection of seven clubs in Málaga, table and bottles booked."],es:["Mesas VIP en Málaga","Una selección de siete clubs en Málaga, mesa y botellas reservadas."]},
+  {img:"1516450360452-9312f5e86fc7",fr:["Tables VIP à Marbella","Les clubs de Marbella et Puerto Banús, table et bouteilles réservées."],en:["VIP tables in Marbella","Clubs in Marbella and Puerto Banús, table and bottles booked."],es:["Mesas VIP en Marbella","Los clubs de Marbella y Puerto Banús, mesa y botellas reservadas."]}
+ ]},
+{id:"tours",img:"1553284965-83fd3e82fa5a",t:{fr:["Excursions & visites","L'Andalousie à la journée"],en:["Tours & excursions","Andalusia in a day"],es:["Excursiones y visitas","Andalucía en un día"],de:["Ausflüge & Touren"],it:["Escursioni e visite"],nl:["Excursies & rondleidingen"],pt:["Excursões e visitas"],ru:["Экскурсии"],ar:["الرحلات والزيارات"],zh:["短途游与参观"]},
+ lead:{fr:"Grenade, Ronda, Séville, le Caminito del Rey : on organise la journée, transport compris.",en:"Granada, Ronda, Seville, the Caminito del Rey: we organise the day, transport included.",es:"Granada, Ronda, Sevilla, el Caminito del Rey: organizamos el día, transporte incluido."},
+ items:[
+  {img:"1553284965-83fd3e82fa5a",fr:["Les Grandes Escapades Andalouses","Grenade et l'Alhambra, Ronda et Setenil, Cordoue, Séville, Nerja et Frigiliana, à la journée."],en:["The Great Andalusian Escapes","Granada and the Alhambra, Ronda and Setenil, Córdoba, Seville, Nerja and Frigiliana, as day trips."],es:["Las Grandes Escapadas Andaluzas","Granada y la Alhambra, Ronda y Setenil, Córdoba, Sevilla, Nerja y Frigiliana, en un día."]},
+  {img:"1511192336575-5a79af67a629",fr:["Le Caminito del Rey","La célèbre passerelle dans les gorges, transport compris."],en:["The Caminito del Rey","The famous walkway through the gorge, transport included."],es:["El Caminito del Rey","La famosa pasarela en el desfiladero, transporte incluido."]},
+  {img:"1473448912268-2022ce9509d8",fr:["Gibraltar & Sierra Nevada","Excursions d'une journée à Gibraltar ou dans la Sierra Nevada."],en:["Gibraltar & Sierra Nevada","Day trips to Gibraltar or the Sierra Nevada."],es:["Gibraltar y Sierra Nevada","Excursiones de un día a Gibraltar o Sierra Nevada."]},
+  {img:"1555314138-ff08c382c920",fr:["Málaga en Segway","Visite guidée de Málaga en Segway, de 1 h à 2 h."],en:["Málaga by Segway","Guided Segway tour of Málaga, 1 to 2 hours."],es:["Málaga en Segway","Visita guiada de Málaga en Segway, de 1 a 2 h."]},
+  {img:"1777924985623-0d5f0f216942",fr:["Les Coulisses des Arènes","Visite des arènes de La Malagueta."],en:["Behind the Bullring","A tour of La Malagueta bullring."],es:["Entre bastidores de la Plaza","Visita a la plaza de toros de La Malagueta."]},
+  {img:"1558670460-cad0c19b1840",fr:["La Route de l'Huile d'Olive","Visite d'un moulin et dégustation d'huile d'olive andalouse."],en:["The Olive Oil Route","Visit an olive mill and taste Andalusian olive oil."],es:["La Ruta del Aceite","Visita a una almazara y cata de aceite de oliva andaluz."]},
+  {img:"1765461734605-34657fa04db2",fr:["L'Excursion en Autocar Privé","Pour les groupes, une excursion clé en main avec chauffeur."],en:["The Private Coach Excursion","For groups, a turnkey excursion with driver."],es:["La Excursión en Autocar Privado","Para grupos, una excursión llave en mano con conductor."]}
+ ]},
+{id:"beach",img:"1507525428034-b723cf961d3e",t:{fr:["Plages & beach clubs","Transats et coucher de soleil"],en:["Beaches & beach clubs","Sunbeds and sunsets"],es:["Playas y beach clubs","Hamacas y atardeceres"],de:["Strände & Beach Clubs"],it:["Spiagge e beach club"],nl:["Stranden & beachclubs"],pt:["Praias e beach clubs"],ru:["Пляжи и бич-клубы"],ar:["الشواطئ ونوادي الشاطئ"],zh:["海滩与海滩俱乐部"]},
+ lead:{fr:"Nous réservons votre place dans les beach clubs de Marbella et Puerto Banús.",en:"We book your spot at beach clubs in Marbella and Puerto Banús.",es:"Reservamos tu sitio en los beach clubs de Marbella y Puerto Banús."},
+ items:[
+  {img:"1510812431401-41d2bd2722f3",fr:["Le Beach Club Chic de Marbella","Un beach club à Marbella, pour une journée ou un événement."],en:["The Chic Marbella Beach Club","A beach club in Marbella, for a day or an event."],es:["El Beach Club Chic de Marbella","Un beach club en Marbella, para un día o un evento."]},
+  {img:"1507525428034-b723cf961d3e",fr:["Le Beach Club de Puerto Banús","Un beach club à Puerto Banús."],en:["The Puerto Banús Beach Club","A beach club in Puerto Banús."],es:["El Beach Club de Puerto Banús","Un beach club en Puerto Banús."]}
+ ]},
+{id:"fun",img:"1690291900903-1bf8f6f54c50",t:{fr:["Activités & sensations","Quad, karting, aventure"],en:["Activities & thrills","Quad, karting, adventure"],es:["Actividades y emoción","Quad, karting, aventura"],de:["Aktivitäten & Action"],it:["Attività e adrenalina"],nl:["Activiteiten & spanning"],pt:["Atividades e adrenalina"],ru:["Активный отдых"],ar:["أنشطة ومغامرات"],zh:["活动与刺激"]},
+ lead:{fr:"Pour une journée entre amis ou en famille, dans la Sierra de Mijas et sur la côte.",en:"For a day with friends or family, in the Sierra de Mijas and along the coast.",es:"Para un día entre amigos o en familia, en la Sierra de Mijas y en la costa."},
+ items:[
+  {img:"1690291900903-1bf8f6f54c50",fr:["Quad & Buggy dans la Sierra","Quad et buggy guidés dans la Sierra de Mijas."],en:["Quad & Buggy in the Sierra","Guided quad and buggy rides in the Sierra de Mijas."],es:["Quad y Buggy en la Sierra","Quad y buggy guiados en la Sierra de Mijas."]},
+  {img:"1560990817-4dea4e44b52e",fr:["Le Karting de la Costa","Deux circuits, à Fuengirola et Mijas Costa."],en:["The Costa Karting","Two tracks, in Fuengirola and Mijas Costa."],es:["El Karting de la Costa","Dos circuitos, en Fuengirola y Mijas Costa."]},
+  {img:"1473448912268-2022ce9509d8",fr:["Les Aventures Nature","Canyoning, randonnée, VTT, escalade et chasses au trésor."],en:["The Nature Adventures","Canyoning, hiking, mountain biking, climbing and treasure hunts."],es:["Las Aventuras Naturaleza","Barranquismo, senderismo, BTT, escalada y gymkhanas."]}
+ ]},
+{id:"chefs",img:"1414235077428-338989a2e8c0",t:{fr:["Chefs & tables à la maison","Un chef là où vous logez"],en:["Chefs & dining at home","A chef wherever you stay"],es:["Chefs y mesa en casa","Un chef donde te alojes"],de:["Köche & Essen zu Hause"],it:["Chef e cene a casa"],nl:["Chefs & dineren thuis"],pt:["Chefs e refeições em casa"],ru:["Шефы и ужины дома"],ar:["طهاة وموائد في المنزل"],zh:["私厨与家宴"]},
+ lead:{fr:"Villa, appartement ou chez des amis : petits-déjeuners, paella, dîners privés ou cocktails, le chef vient à vous.",en:"Villa, apartment or at friends' place: breakfasts, paella, private dinners or cocktails, the chef comes to you.",es:"Villa, apartamento o en casa de amigos: desayunos, paella, cenas privadas o cócteles, el chef va a ti."},
+ items:[
+  {img:"1694685367640-05d6624e57f1",fr:["Le Maître de la Paella","La paella préparée sur place par un chef, là où vous logez."],en:["The Paella Master","Paella cooked on the spot by a chef, wherever you stay."],es:["El Maestro de la Paella","Paella preparada en el momento por un chef, donde te alojes."]},
+  {img:"1414235077428-338989a2e8c0",fr:["Le Chef de la Costa","Dîners privés, tapas, paella ou barbecue : le chef et son équipe s'occupent de tout, des courses au nettoyage."],en:["The Costa Chef","Private dinners, tapas, paella or barbecue: the chef and his team handle everything, from shopping to cleaning up."],es:["El Chef de la Costa","Cenas privadas, tapas, paella o barbacoa: el chef y su equipo se encargan de todo, de la compra a la limpieza."]},
+  {img:"1781456507249-42942c172ed0",fr:["Le Chef des Matins Dorés","Petits-déjeuners, brunchs et dîners chez vous, sur toute la Costa del Sol."],en:["The Golden Mornings Chef","Breakfasts, brunches and dinners at your place, across the Costa del Sol."],es:["El Chef de las Mañanas Doradas","Desayunos, brunchs y cenas en tu alojamiento, en toda la Costa del Sol."]},
+  {img:"1702896287488-0a83b9baaab9",fr:["Le Chef Signature","Un chef privé qui compose le menu avec vous."],en:["The Signature Chef","A private chef who designs the menu with you."],es:["El Chef de Autor","Un chef privado que diseña el menú contigo."]},
+  {img:"1556911261-6bd341186b2f",fr:["Le Chef Malagueño","Un chef privé basé à Málaga, qui cuisine chez vous."],en:["The Malagueño Chef","A Málaga-based private chef who cooks at your place."],es:["El Chef Malagueño","Un chef privado de Málaga que cocina en tu casa."]},
+  {img:"1517248135467-4c7edcad34c4",fr:["Le Chef Gastronome","Un menu sur mesure pour chaque repas, servi à votre table."],en:["The Gourmet Chef","A tailor-made menu for every meal, served at your table."],es:["El Chef Gastronómico","Un menú a medida para cada comida, servido en tu mesa."]},
+  {img:"1547592180-85f173990554",fr:["Le Traiteur des Grandes Tablées","Buffets, canapés et stations pour vos fêtes."],en:["The Grand Table Caterer","Buffets, canapés and food stations for your parties."],es:["El Catering de las Grandes Mesas","Bufés, canapés y estaciones para tus fiestas."]},
+  {img:"1574071318537-1c5c7f4b570d",fr:["Le Bar à Cocktails Mobile","Un barman et son bar viennent à vous, pour une soirée cocktails."],en:["The Mobile Cocktail Bar","A bartender and his bar come to you, for a cocktail evening."],es:["La Coctelería Móvil","Un bartender y su barra van a ti, para una noche de cócteles."]},
+  {img:"1514362545857-3bc16c4c7d1b",fr:["Les Formules Malago","Petit-déjeuner Mediterranean, Déjeuner Premium, Barman Classic ou Premium, Paella Premium avec chef."],en:["The Malago Set Menus","Mediterranean Breakfast, Premium Lunch, Classic or Premium Bartender, Premium Paella with chef."],es:["Las Fórmulas Malago","Desayuno Mediterranean, Almuerzo Premium, Bartender Classic o Premium, Paella Premium con chef."]}
+ ]},
+{id:"well",img:"1540555700478-4be289fbecef",t:{fr:["Bien-être","Spa, hammam, massages"],en:["Wellness","Spa, hammam, massages"],es:["Bienestar","Spa, hammam, masajes"],de:["Wellness"],it:["Benessere"],nl:["Wellness"],pt:["Bem-estar"],ru:["Велнес"],ar:["العافية"],zh:["身心养护"]},
+ lead:{fr:"Un moment pour soi, au spa ou chez vous.",en:"Time for yourself, at the spa or at your place.",es:"Un momento para ti, en el spa o en tu alojamiento."},
+ items:[
+  {img:"1765965873779-62e4cedc524a",fr:["Le Hammam Andalou","Spa et hammam à Benalmádena."],en:["The Andalusian Hammam","Spa and hammam in Benalmádena."],es:["El Hammam Andaluz","Spa y hammam en Benalmádena."]},
+  {img:"1540555700478-4be289fbecef",fr:["Le Massage chez Vous","Un massage là où vous logez. Sur demande."],en:["The Massage at Your Place","A massage wherever you stay. On request."],es:["El Masaje a Domicilio","Un masaje donde te alojes. Bajo petición."]}
+ ]},
+{id:"move",img:"1503376780353-7e6692767b70",t:{fr:["Chauffeurs & transferts","De l'aéroport à la soirée"],en:["Drivers & transfers","From the airport to the party"],es:["Chóferes y traslados","Del aeropuerto a la fiesta"],de:["Chauffeure & Transfers"],it:["Autisti e transfer"],nl:["Chauffeurs & transfers"],pt:["Motoristas e transferes"],ru:["Водители и трансферы"],ar:["السائقون والتنقلات"],zh:["专车与接送"]},
+ lead:{fr:"Un chauffeur vous attend à l'aéroport, vous emmène dîner ou vous ramène après la soirée.",en:"A driver waits for you at the airport, takes you to dinner or brings you home after the party.",es:"Un chófer te espera en el aeropuerto, te lleva a cenar o te trae de vuelta después de la fiesta."},
+ items:[
+  {img:"1687992176093-6417a93fa3d0",fr:["Le Chauffeur Privé","Berline ou van avec chauffeur, accueil à l'aéroport avec pancarte, 24 h/24."],en:["The Private Driver","Sedan or van with driver, airport meet and greet with name sign, 24/7."],es:["El Chófer Privado","Berlina o van con chófer, recepción en el aeropuerto con cartel, 24 h."]},
+  {img:"1511919884226-fd3cad34687c",fr:["Les Transferts & Groupes","Transferts aéroport et transport de groupes."],en:["Transfers & Groups","Airport transfers and group transport."],es:["Traslados y Grupos","Traslados al aeropuerto y transporte de grupos."]},
+  {img:"1786497219154-4b786852445a",fr:["La Voiture de Location","Une voiture livrée là où vous êtes. Sur demande."],en:["The Rental Car","A car delivered where you are. On request."],es:["El Coche de Alquiler","Un coche entregado donde estés. Bajo petición."]}
+ ]},
+{id:"party",img:"1784916484577-c7ee70d1d272",t:{fr:["Fêtes & événements","Anniversaires, EVJF, réveillons"],en:["Parties & events","Birthdays, hen parties, New Year"],es:["Fiestas y eventos","Cumpleaños, despedidas, Nochevieja"],de:["Feiern & Events"],it:["Feste ed eventi"],nl:["Feesten & events"],pt:["Festas e eventos"],ru:["Праздники и события"],ar:["الحفلات والمناسبات"],zh:["派对与活动"]},
+ lead:{fr:"Décoration, DJ, traiteur, lieu : on monte votre fête de A à Z.",en:"Decoration, DJ, catering, venue: we build your party from start to finish.",es:"Decoración, DJ, catering, lugar: montamos tu fiesta de principio a fin."},
+ items:[
+  {img:"1784916484577-c7ee70d1d272",fr:["La Fête Clé en Main","Décoration, ballons, fleurs, DJ, son et lumière pour vos anniversaires et EVJF."],en:["The Turnkey Party","Decoration, balloons, flowers, DJ, sound and lighting for birthdays and hen parties."],es:["La Fiesta Llave en Mano","Decoración, globos, flores, DJ, sonido e iluminación para cumpleaños y despedidas."]},
+  {img:"1530649159659-c8beb2992433",fr:["Le Réveillon d'Exception","Dîner, open bar, musique live et DJ dans une hacienda."],en:["The Exceptional New Year's Eve","Dinner, open bar, live music and DJ in a hacienda."],es:["La Nochevieja Excepcional","Cena, barra libre, música en directo y DJ en una hacienda."]},
+  {img:"1547592180-85f173990554",fr:["Le Grand Catering d'Événement","Catering pour fêtes privées et événements."],en:["The Grand Event Catering","Catering for private parties and events."],es:["El Gran Catering de Eventos","Catering para fiestas privadas y eventos."]}
+ ]},
+{id:"more",img:"1517248135467-4c7edcad34c4",t:{fr:["Sur mesure","Tout le reste, sur demande"],en:["Tailor-made","Everything else, on request"],es:["A medida","Todo lo demás, bajo petición"],de:["Maßgeschneidert"],it:["Su misura"],nl:["Op maat"],pt:["À medida"],ru:["Индивидуально"],ar:["حسب الطلب"],zh:["定制服务"]},
+ lead:{fr:"Une table au restaurant, un cours de yoga, un match du Málaga CF ? Demandez, on cherche pour vous.",en:"A restaurant table, a yoga class, a Málaga CF match? Just ask, we will find it for you.",es:"Una mesa en un restaurante, una clase de yoga, un partido del Málaga CF? Pídelo, lo buscamos por ti."},
+ items:[
+  {img:"1517248135467-4c7edcad34c4",fr:["La Table du Soir","Une table dans un bon restaurant de Málaga ou Marbella. Sur demande."],en:["The Evening Table","A table at a great restaurant in Málaga or Marbella. On request."],es:["La Mesa de la Noche","Una mesa en un buen restaurante de Málaga o Marbella. Bajo petición."]},
+  {img:"1608405059861-b21a68ae76a2",fr:["Le Coach & le Yoga","Yoga ou coach sportif, chez vous ou en plein air. Sur demande."],en:["Coach & Yoga","Yoga or a personal trainer, at your place or outdoors. On request."],es:["Coach y Yoga","Yoga o entrenador personal, en tu alojamiento o al aire libre. Bajo petición."]},
+  {img:"1665413811870-5b29a250f64a",fr:["Le Match du Málaga CF","Des places pour un match au stade de La Rosaleda. Sur demande."],en:["The Málaga CF Match","Tickets for a match at La Rosaleda stadium. On request."],es:["El Partido del Málaga CF","Entradas para un partido en La Rosaleda. Bajo petición."]}
+ ]}
+];
+
+const WA_SVG=document.querySelector('.float').innerHTML;
+let lang="fr", cur="sea", who=null;
+const ICO={friends:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg>',
+couple:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>',
+family:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>',
+bach:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0Z"/><path d="M12 13v7"/><path d="M8 20h8"/></svg>',
+bday:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16v-8H4Z"/><path d="M4 16c2 1.5 4 1.5 5.3 0 1.4 1.5 3.4 1.5 4.7 0 1.3 1.5 3.3 1.5 6 0"/><path d="M12 13V9"/><path d="M12 6.5c.8-.8.8-2 0-3-.8 1-.8 2.2 0 3Z"/></svg>'};
+const WHO={friends:["sea","night","fun","beach","party"],couple:["sea","beach","chefs","well","tours"],family:["tours","fun","beach","sea","chefs"],bach:["party","night","sea","chefs"],bday:["party","chefs","sea","night"]};
+/* Source de la visite (?src=instagram ou utm_source=tiktok…) ajoutée au message pour savoir quelle pub rapporte */
+const SRC=(function(){try{const q=new URLSearchParams(location.search);const v=(q.get("src")||q.get("utm_source")||"").trim();return v?v.toUpperCase().replace(/[^A-Z0-9 _-]/g,"").slice(0,20):""}catch(e){return ""}})();
+function pick(o){return (o&&(o[lang]||o.en||o.fr))||""}
+function waLink(label){const L=T[lang];const head="SITE MALAGO"+(SRC?" · "+SRC:"")+" : "+label;
+  const body=[head,"",L.waDate+" : ",L.waPeople+" : ",L.waStay+" : "].join("\n");
+  return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(body)}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+
+function orderedCats(){if(!who)return CATS;const pr=WHO[who];return [...CATS].sort((a,b)=>{const ia=pr.indexOf(a.id),ib=pr.indexOf(b.id);return (ia<0?99:ia)-(ib<0?99:ib)})}
+function renderChips(){const L=T[lang];
+  document.getElementById('chips').innerHTML=[["friends","w_friends"],["couple","w_couple"],["family","w_family"],["bach","w_bach"],["bday","w_bday"]].map(([k,t])=>`<button class="chip" data-w="${k}" aria-pressed="${who===k}">${ICO[k]}${esc(L[t])}</button>`).join('');
+  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{who=(who===b.dataset.w)?null:b.dataset.w;if(who)cur=WHO[who][0];renderChips();renderTiles();renderDrawer();});
+}
+function renderTiles(){
+  const pr=who?WHO[who]:[];
+  document.getElementById('tiles').innerHTML=orderedCats().map(c=>{
+    const t=pick(c.t); const sub=(c.t[lang]&&c.t[lang][1])||c.t.en[1];
+    return `<button class="tile" data-cat="${c.id}" aria-pressed="${c.id===cur}"><span class="ph" style="background-image:url('${IMG[c.img]}')"></span>${pr.includes(c.id)?`<span class="badge">${esc(T[lang].ideal)}</span>`:""}<span class="lbl"><b>${esc(t[0])}</b><small>${esc(sub)}</small></span></button>`;
+  }).join('');
+  document.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{cur=b.dataset.cat;renderTiles();renderDrawer();document.getElementById('drawer').scrollIntoView({behavior:'smooth',block:'start'})});
+}
+function renderDrawer(){
+  const c=CATS.find(x=>x.id===cur), L=T[lang];
+  document.getElementById('dTitle').textContent=pick(c.t)[0];
+  document.getElementById('dLead').textContent=pick(c.lead);
+  document.getElementById('items').innerHTML=c.items.map(it=>{
+    const v=it[lang]||it.en;
+    return `<article class="item"><div class="ph" style="background-image:url('${IMG[it.img]}')"></div><div class="body"><h4>${esc(v[0])}</h4><p>${esc(v[1])}</p><div class="row"><span class="quote">${esc(L.quote)}</span><a class="ask" target="_blank" rel="noopener" href="${waLink(v[0])}">${WA_SVG}${esc(L.ask)}</a></div></div></article>`;
+  }).join('');
+}
+function apply(){
+  const L=T[lang];
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+  document.querySelectorAll('[data-t]').forEach(el=>{const v=L[el.dataset.t];if(v==null)return; if(el.hasAttribute('data-html'))el.innerHTML=v; else el.textContent=v;});
+  const g=waLink(L.general);
+  ['heroWa','endWa','floatWa'].forEach(id=>document.getElementById(id).href=g);
+  const l=LANGS.find(x=>x[0]===lang);
+  document.getElementById('curFlag').textContent=l[1];
+  document.getElementById('curCode').textContent=l[0].toUpperCase();
+  document.getElementById('langMenu').innerHTML=LANGS.map(x=>`<button data-l="${x[0]}" aria-current="${x[0]===lang}"><span class="flag">${x[1]}</span>${x[2]}</button>`).join('');
+  document.querySelectorAll('#langMenu button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('malagoLang',lang)}catch(e){};closeMenu();apply();});
+  renderChips();renderTiles();renderDrawer();
+}
+const menu=document.getElementById('langMenu'),btn=document.getElementById('langBtn');
+function closeMenu(){menu.hidden=true;btn.setAttribute('aria-expanded','false')}
+btn.onclick=e=>{e.stopPropagation();menu.hidden=!menu.hidden;btn.setAttribute('aria-expanded',String(!menu.hidden))};
+document.addEventListener('click',e=>{if(!menu.contains(e.target))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+/* Langue : choix enregistré, sinon langue du téléphone, sinon anglais */
+(function(){let saved=null;try{saved=localStorage.getItem('malagoLang')}catch(e){}
+  const nav=(navigator.languages||[navigator.language||"en"]).map(x=>String(x).slice(0,2).toLowerCase());
+  const codes=LANGS.map(x=>x[0]);
+  lang=(saved&&codes.includes(saved))?saved:(nav.find(x=>codes.includes(x))||"en");})();
+apply();
+</script>
+</body>
+</html>
