@@ -2,28 +2,72 @@
 // Source unique depuis le 08/12/2026 : ce fichier remplace la base Notion « Malago Guide — Guide Master ».
 // Pour changer un prix ou une fiche : modifier ici, tester sur la branche, puis mettre en ligne avec l'accord de Côme.
 // Photos : dossier public/img/guide/ (champ "photo").
-// Catégories reconnues : Party, Activity, Restaurant, Services.
+// Catégories reconnues : Party, Activity, Excursions, Restaurant, Services.
 export const GUIDE_PARTNERS = [
   {
-    "name": "Musées de Málaga : Casa Natal Picasso, Musée Russe, Centre Pompidou",
+    "name": "Musée Casa Natal Picasso",
     "category": "Activity",
-    "description": "Trois musées de Málaga : la maison natale de Picasso, la collection du Musée Russe de Saint-Pétersbourg et le Centre Pompidou Málaga. Expositions permanentes et temporaires, audioguide gratuit et accès prioritaire.",
-    "price": "Casa Natal Picasso 4 € · Musée Russe 8 € · Centre Pompidou 9 €",
+    "description": "La maison natale de Pablo Picasso, en plein centre de Málaga. Prix au guichet.",
+    "price": "4 €",
     "promo": "",
     "hasPromotion": false,
     "menu": "",
-    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20museums%20in%20M%C3%A1laga",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Casa%20Natal%20Picasso%20museum",
     "bookingLinks": [
       {
         "label": "WhatsApp",
-        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20museums%20in%20M%C3%A1laga"
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Casa%20Natal%20Picasso%20museum"
       }
     ],
     "address": "",
     "when": "",
-    "audience": "Tout le monde, amateurs d'art, couples, familles, petits budgets",
+    "audience": "Tout le monde, amateurs d'art, petits budgets",
     "notes": "",
-    "tags": "Musée, Picasso, Pompidou, Musée Russe, culture, art, centre, pluie, petit budget",
+    "tags": "Musée, Picasso, culture, art, centre, pluie, petit budget",
+    "coordinates": null
+  },
+  {
+    "name": "Musée Russe de Málaga",
+    "category": "Activity",
+    "description": "La collection du Musée Russe de Saint-Pétersbourg à Málaga. Prix au guichet.",
+    "price": "8 €",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Russian%20Museum%20in%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Russian%20Museum%20in%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, amateurs d'art",
+    "notes": "",
+    "tags": "Musée, Musée Russe, culture, art, pluie",
+    "coordinates": null
+  },
+  {
+    "name": "Centre Pompidou Málaga",
+    "category": "Activity",
+    "description": "Le Centre Pompidou de Málaga, au port. Prix au guichet.",
+    "price": "9 €",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Centre%20Pompidou%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20tickets%20for%20the%20Centre%20Pompidou%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, amateurs d'art",
+    "notes": "",
+    "tags": "Musée, Pompidou, culture, art, port, pluie",
     "coordinates": null
   },
   {
@@ -460,25 +504,223 @@ export const GUIDE_PARTNERS = [
     ]
   },
   {
-    "name": "Excursions au départ de Málaga",
-    "category": "Activity",
-    "description": "Dix excursions en groupe au départ de Málaga : tour des plages, Málaga monumentale, Marbella-Mijas-Puerto Banús, Ronda et sa passerelle, Ronda-Setenil, Nerja-Frigiliana, Caminito del Rey, Córdoba, Grenade et Ronda Experience.",
-    "price": "Dès 23 € · Beach Tour 23 € · Monumental 49 € · Marbella-Mijas-Banús 49 € · Passerelle de Ronda 49 € · Ronda-Setenil 59 € · Nerja-Frigiliana 69 € · Caminito del Rey 79 € · Córdoba 79 € · Grenade 119 € · Ronda Experience 160 € (prix adulte)",
+    "name": "Beach Tour",
+    "category": "Excursions",
+    "description": "Tour des plages au départ de Málaga. Départ de Málaga, en groupe.",
+    "price": "Dès 23 € par adulte",
     "promo": "",
     "hasPromotion": false,
     "menu": "",
-    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20an%20excursion%20from%20M%C3%A1laga",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Beach%20Tour",
     "bookingLinks": [
       {
         "label": "WhatsApp",
-        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20an%20excursion%20from%20M%C3%A1laga"
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Beach%20Tour"
       }
     ],
     "address": "",
     "when": "",
-    "audience": "Tout le monde, groupes d'amis, familles, petits budgets",
+    "audience": "Tout le monde, groupes d'amis, familles",
     "notes": "",
-    "tags": "Excursion, Ronda, Nerja, Caminito del Rey, Córdoba, Grenade, Marbella, journée",
+    "tags": "Excursion, journée, Beach Tour",
+    "coordinates": null
+  },
+  {
+    "name": "Málaga monumentale",
+    "category": "Excursions",
+    "description": "Visite des monuments de Málaga. Départ de Málaga, en groupe.",
+    "price": "Dès 49 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20M%C3%A1laga%20monumentale",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20M%C3%A1laga%20monumentale"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Málaga monumentale",
+    "coordinates": null
+  },
+  {
+    "name": "Marbella, Mijas et Puerto Banús",
+    "category": "Excursions",
+    "description": "Excursion à la journée : Marbella, le village blanc de Mijas et Puerto Banús. Départ de Málaga, en groupe.",
+    "price": "Dès 49 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Marbella%2C%20Mijas%20et%20Puerto%20Ban%C3%BAs",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Marbella%2C%20Mijas%20et%20Puerto%20Ban%C3%BAs"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Marbella, Mijas et Puerto Banús",
+    "coordinates": null
+  },
+  {
+    "name": "Ronda et sa passerelle",
+    "category": "Excursions",
+    "description": "Excursion à Ronda et sa célèbre passerelle. Départ de Málaga, en groupe.",
+    "price": "Dès 49 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20et%20sa%20passerelle",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20et%20sa%20passerelle"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Ronda et sa passerelle",
+    "coordinates": null
+  },
+  {
+    "name": "Ronda et Setenil de las Bodegas",
+    "category": "Excursions",
+    "description": "Excursion à Ronda et au village de Setenil de las Bodegas. Départ de Málaga, en groupe.",
+    "price": "Dès 59 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20et%20Setenil%20de%20las%20Bodegas",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20et%20Setenil%20de%20las%20Bodegas"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Ronda et Setenil de las Bodegas",
+    "coordinates": null
+  },
+  {
+    "name": "Nerja et Frigiliana",
+    "category": "Excursions",
+    "description": "Excursion à Nerja et au village blanc de Frigiliana. Départ de Málaga, en groupe.",
+    "price": "Dès 69 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Nerja%20et%20Frigiliana",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Nerja%20et%20Frigiliana"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Nerja et Frigiliana",
+    "coordinates": null
+  },
+  {
+    "name": "Caminito del Rey",
+    "category": "Excursions",
+    "description": "Excursion au Caminito del Rey. Départ de Málaga, en groupe.",
+    "price": "Dès 79 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Caminito%20del%20Rey",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Caminito%20del%20Rey"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Caminito del Rey",
+    "coordinates": null
+  },
+  {
+    "name": "Córdoba",
+    "category": "Excursions",
+    "description": "Excursion à la journée à Córdoba. Départ de Málaga, en groupe.",
+    "price": "Dès 79 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20C%C3%B3rdoba",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20C%C3%B3rdoba"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Córdoba",
+    "coordinates": null
+  },
+  {
+    "name": "Grenade",
+    "category": "Excursions",
+    "description": "Excursion à la journée à Grenade. Départ de Málaga, en groupe.",
+    "price": "Dès 119 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Grenade",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Grenade"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Grenade",
+    "coordinates": null
+  },
+  {
+    "name": "Ronda Experience",
+    "category": "Excursions",
+    "description": "Excursion Ronda Experience. Départ de Málaga, en groupe.",
+    "price": "Dès 160 € par adulte",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20Experience",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20excursion%3A%20Ronda%20Experience"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles",
+    "notes": "",
+    "tags": "Excursion, journée, Ronda Experience",
     "coordinates": null
   },
   {

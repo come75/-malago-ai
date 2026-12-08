@@ -35,7 +35,8 @@ const CATEGORY_TERMS = {
   Restaurant: ["restaurant","restaurants","resto","restos","manger","mange","repas","food","diner","dîner","déjeuner","dejeuner","eat","cuisine","paella","sushi","tapas","pizza","burger","noodles","menu","carte"],
   Party: ["club","clubs","boite","boîtes","boites","discothèque","discotheque","soirée","soiree","sortir","sortie","party","fête","fete","night","after","vip","bouteille","table"],
   Activity: ["activité","activités","activite","activites","buggy","quad","parasailing","bateau","boat","yacht","surf","jetski","jet ski","jet-ski","nautique","nautiques","sport","mer"],
-  Services: ["service","location","voiture","car","rental"]
+  Services: ["service","location","voiture","car","rental"],
+  Excursions: ["excursion","excursions","journée","journee","ronda","nerja","frigiliana","caminito","grenade","granada","cordoue","cordoba","córdoba","setenil","marbella","mijas","tour","day trip"]
 };
 
 const STOP_WORDS = new Set("le la les de du des un une avec pour dans sur est sont je tu il elle on nous vous qui que quoi quel quelle quels quelles cherche chercher veux voudrais donne donne-moi voir montre moi mon ma mes ton ta tes et ou où à au aux en ce cette ces".split(/\s+/));
@@ -153,6 +154,7 @@ function categoryFromQuestion(q) {
   const n = normalize(q);
   if (hasAny(n, CATEGORY_TERMS.Restaurant)) return "Restaurant";
   if (hasAny(n, CATEGORY_TERMS.Party)) return "Party";
+  if (hasAny(n, CATEGORY_TERMS.Excursions)) return "Excursions";
   if (hasAny(n, CATEGORY_TERMS.Activity)) return "Activity";
   if (hasAny(n, CATEGORY_TERMS.Services)) return "Services";
   return "";

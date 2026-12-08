@@ -664,3 +664,6 @@ body.menuOpen{position:fixed;width:100%;overflow:hidden}
 .malagoAiWidget:not(.mascotReady) .malagoAiTitle img{opacity:0}
 .malagoAiWidget.mascotReady .malagoAiMascot img,
 .malagoAiWidget.mascotReady .malagoAiTitle img{opacity:1}
+
+/* Prix sur les cartes du Guide (08/12/2026) */
+.cardPrice{margin:10px 0 2px;font-weight:800;font-size:14px;color:var(--accent)}
