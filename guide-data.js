@@ -1,6 +1,7 @@
 // Fiches du Guide (malago-agency.com/guide).
 // Source unique depuis le 08/12/2026 : ce fichier remplace la base Notion « Malago Guide — Guide Master ».
 // Pour changer un prix ou une fiche : modifier ici, tester sur la branche, puis mettre en ligne avec l'accord de Côme.
+// Photos : dossier public/img/guide/ (champ "photo").
 // Catégories reconnues : Party, Activity, Restaurant, Services.
 export const GUIDE_PARTNERS = [
   {
@@ -27,6 +28,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Euphoria Club",
+    "photo": "/img/guide/euphoria-club.webp",
     "category": "Party",
     "description": "Club récemment rénové au centre de Málaga, avec programmation internationale et plusieurs espaces VIP.",
     "price": "À partir de 10 € l'entrée · \nVIP à partir de 150 €",
@@ -56,6 +58,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Teatro Club",
+    "photo": "/img/guide/teatro-club.webp",
     "category": "Party",
     "description": "Club au style original, avec plusieurs espaces VIP et une programmation entre reggaeton et musique internationale.",
     "price": "Entrée générale : environ 16 € avec 2 consommations sur les événements vérifiés ; VIP à partir d'environ 150 € selon la formule.",
@@ -85,6 +88,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Sala Gold",
+    "photo": "/img/guide/sala-gold.webp",
     "category": "Party",
     "description": "L’une des discothèques les plus connues du centre de Málaga, avec espaces VIP et formules bouteilles.",
     "price": "Entrées généralement à partir de 12 € ; certaines formules 20 €. Tables/bouteilles à partir d'environ 150 € selon la formule",
@@ -114,6 +118,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Bubbles Club",
+    "photo": "/img/guide/bubbles-club.webp",
     "category": "Party",
     "description": "Club jeune et dynamique au centre de Málaga, très apprécié des étudiants et touristes.",
     "price": "Entrées généralement à partir de 12 € ; certaines formules 20 €. Tables/bouteilles à partir d'environ 150 € selon la formule",
@@ -143,6 +148,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Quad / Buggy",
+    "photo": "/img/guide/quad-buggy.webp",
     "category": "Activity",
     "description": "Aventure tout-terrain à Mijas en quad ou buggy, entre paysages de montagne et vues sur la mer.",
     "price": "À partir de 80€ pour 2 personnes (40 € par pers.)",
@@ -172,6 +178,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Jet Ski, Boat & Water Activities",
+    "photo": "/img/guide/jet-ski-boat-water-activities.webp",
     "category": "Activity",
     "description": "Activités nautiques à Fuengirola, Cabopino et Marbella : jet ski, bateaux, parasailing et plus.",
     "price": "Jet ski dès 35 € par personne (à 2) · Bouée dès 15 €",
@@ -197,6 +204,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "CosaNuestra",
+    "photo": "/img/guide/cosanuestra.webp",
     "category": "Party",
     "description": "L’un des plus grands clubs de Málaga, avec une programmation variée et une forte présence de la scène espagnole.",
     "price": "À partir de 10 € l'entrée · \nVIP à partir de 150 €",
@@ -226,6 +234,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Mirror",
+    "photo": "/img/guide/mirror.webp",
     "category": "Party",
     "description": "Club du centre de Málaga, connu pour sa musique tendance, ses espaces VIP et ses DJ.",
     "price": "10–25€",
@@ -255,6 +264,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Bro",
+    "photo": "/img/guide/bro.webp",
     "category": "Party",
     "description": "Grand club situé hors du centre, avec plusieurs espaces, une terrasse et une programmation variée.",
     "price": "À partir de 10 € · VIP à partir de 120–150 € selon la soirée",
@@ -284,6 +294,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Infinity by mirror",
+    "photo": "/img/guide/infinity-by-mirror.webp",
     "category": "Party",
     "description": "Grande boîte de nuit avec une capacité importante, des espaces VIP et une programmation internationale.",
     "price": "8–10€",
@@ -313,6 +324,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Aura",
+    "photo": "/img/guide/aura.webp",
     "category": "Party",
     "description": "Club récemment rénové au centre de Málaga, avec musique pop, tendance et accès au Mirror.",
     "price": "10–15€",
@@ -342,6 +354,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Distinto",
+    "photo": "/img/guide/distinto.webp",
     "category": "Restaurant",
     "description": "Restaurant-bar au centre de Málaga, cuisine fusion, plats à partager et cocktails signature.",
     "price": "33 €",
@@ -362,6 +375,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Silencio Beach Club",
+    "photo": "/img/guide/silencio-beach-club.webp",
     "category": "Party",
     "description": "Beach club aux Los Álamos, calme en journée puis ambiance house à partir de 17h.",
     "price": "Partie Beach Club :15€ transat / 200€+ lit balinais.                       Partie Party : 12 € l'entrée + conso / à partir de 200 € VIP",
@@ -391,6 +405,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Location de voiture",
+    "photo": "/img/guide/location-de-voiture.webp",
     "category": "Services",
     "description": "Large choix de véhicules disponibles pour explorer Málaga et la Costa del Sol.",
     "price": "À partir de 30 €",
@@ -416,6 +431,7 @@ export const GUIDE_PARTNERS = [
   },
   {
     "name": "Santa Rita",
+    "photo": "/img/guide/santa-rita.webp",
     "category": "Party",
     "description": "Grande boîte de nuit à Málaga avec plusieurs espaces VIP et une programmation variée.",
     "price": "Entree a partir de 10 € en prevente / VIP a partir de 150 €",
@@ -442,5 +458,115 @@ export const GUIDE_PARTNERS = [
       36.7137755,
       -4.4811379
     ]
+  },
+  {
+    "name": "Excursions au départ de Málaga",
+    "category": "Activity",
+    "description": "Dix excursions en groupe au départ de Málaga : tour des plages, Málaga monumentale, Marbella-Mijas-Puerto Banús, Ronda et sa passerelle, Ronda-Setenil, Nerja-Frigiliana, Caminito del Rey, Córdoba, Grenade et Ronda Experience.",
+    "price": "Dès 23 € · Beach Tour 23 € · Monumental 49 € · Marbella-Mijas-Banús 49 € · Passerelle de Ronda 49 € · Ronda-Setenil 59 € · Nerja-Frigiliana 69 € · Caminito del Rey 79 € · Córdoba 79 € · Grenade 119 € · Ronda Experience 160 € (prix adulte)",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20an%20excursion%20from%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20an%20excursion%20from%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis, familles, petits budgets",
+    "notes": "",
+    "tags": "Excursion, Ronda, Nerja, Caminito del Rey, Córdoba, Grenade, Marbella, journée",
+    "coordinates": null
+  },
+  {
+    "name": "Balade en Segway à Málaga",
+    "category": "Activity",
+    "description": "Visite de Málaga en Segway, en 1 h, 1 h 30 ou 2 h.",
+    "price": "1 h : 35 € · 1 h 30 : 39 € · 2 h : 55 €",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20a%20Segway%20tour%20in%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20a%20Segway%20tour%20in%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Tout le monde, groupes d'amis",
+    "notes": "",
+    "tags": "Segway, visite, centre, balade",
+    "coordinates": null
+  },
+  {
+    "name": "Karting",
+    "category": "Activity",
+    "description": "Course de karting en groupe : formule Mini GP ou Grand Prix. Groupes de 8 adultes minimum.",
+    "price": "Mini GP dès 50 € par pers. · Grand Prix 65 € par pers. (groupes de 8 adultes min.)",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20karting%20for%20a%20group",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20karting%20for%20a%20group"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Groupes d'amis, EVG/EVJF, étudiants",
+    "notes": "",
+    "tags": "Karting, groupe, course, sport",
+    "coordinates": null
+  },
+  {
+    "name": "Bateau privé à Málaga (2 h)",
+    "category": "Activity",
+    "description": "Petit bateau privé pour 2 heures en mer à Málaga, pour 7 ou 11 personnes. Plus on est nombreux, moins c'est cher par personne.",
+    "price": "Dès 37 € par pers. à 11 · bateau 11 pers. : 402,50 € les 2 h · bateau 7 pers. : 316,25 € les 2 h",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20a%20private%20boat%20in%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20a%20private%20boat%20in%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Groupes d'amis, étudiants, anniversaires",
+    "notes": "",
+    "tags": "Bateau, mer, groupe, privé, 2 heures",
+    "coordinates": null
+  },
+  {
+    "name": "Catamaran privé à Málaga (12 pers.)",
+    "category": "Activity",
+    "description": "Catamaran privé jusqu'à 12 personnes, à l'heure. Plus on est nombreux, moins c'est cher par personne.",
+    "price": "Dès 23 € par pers. à 12 (1 h) · 275 € l'heure · 550 € les 2 h",
+    "promo": "",
+    "hasPromotion": false,
+    "menu": "",
+    "bookingText": "WhatsApp : https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20catamaran%20in%20M%C3%A1laga",
+    "bookingLinks": [
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/34613384566?text=Hello%2C%20I%20want%20to%20book%20the%20catamaran%20in%20M%C3%A1laga"
+      }
+    ],
+    "address": "",
+    "when": "",
+    "audience": "Groupes d'amis, étudiants, anniversaires",
+    "notes": "",
+    "tags": "Catamaran, bateau, mer, groupe, privé",
+    "coordinates": null
   }
 ];

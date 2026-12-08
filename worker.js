@@ -146,7 +146,7 @@ async function notionRequest(token, method, path, body) {
 }
 // Les fiches du Guide viennent de guide-data.js (plus de lecture Notion depuis le 08/12/2026).
 async function fetchNotionPartners(env) {
-  return GUIDE_PARTNERS.map(p => ({...p, photo: "", photoSource: "", menuPhotos: MENU_GALLERIES[p.name] || []}));
+  return GUIDE_PARTNERS.map(p => ({...p, photo: p.photo || "", photoSource: "", menuPhotos: MENU_GALLERIES[p.name] || []}));
 }
 
 function categoryFromQuestion(q) {
