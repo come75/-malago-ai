@@ -1,4 +1,5 @@
-const VERSION = "MALAGO-PARTNER-PREFIX-2026-11-02"; // trigger Cloudflare build — refresh test deployment for chef private UI
+import { GUIDE_PARTNERS } from "./guide-data.js";
+const VERSION = "MALAGO-GUIDE-CODE-2026-12-08"; // trigger Cloudflare build — refresh test deployment for chef private UI
 const MODEL = "@cf/meta/llama-3.1-8b-instruct-fast";
 const NOTION_VERSION = "2025-09-03";
 const NOTION_DATA_SOURCE_ID = "43dd83a7-a18a-461c-9bb8-9cd9e79376df";
@@ -143,28 +144,9 @@ async function notionRequest(token, method, path, body) {
   }
   return data;
 }
+// Les fiches du Guide viennent de guide-data.js (plus de lecture Notion depuis le 08/12/2026).
 async function fetchNotionPartners(env) {
-  const token = env?.NOTION_TOKEN;
-  if (!token) throw new Error("Missing NOTION_TOKEN secret");
-  const ds = env?.NOTION_DATA_SOURCE_ID || NOTION_DATA_SOURCE_ID;
-  const cacheKey = new Request("https://malago.internal/notion-partners/" + ds);
-  const cached = await caches.default.match(cacheKey);
-  if (cached) {
-    try { return await cached.json(); } catch {}
-  }
-  const all = [];
-  let cursor = null;
-  for (let i = 0; i < 20; i++) {
-    const body = {page_size: 100};
-    if (cursor) body.start_cursor = cursor;
-    const data = await notionRequest(token, "POST", "/data_sources/" + ds + "/query", body);
-    all.push(...(data.results || []).map(mapNotionRow).filter(Boolean));
-    if (!data.has_more || !data.next_cursor) break;
-    cursor = data.next_cursor;
-  }
-  const response = new Response(JSON.stringify(all), {headers: {"Content-Type":"application/json","Cache-Control":"public,max-age=30"}});
-  await caches.default.put(cacheKey, response.clone());
-  return all;
+  return GUIDE_PARTNERS.map(p => ({...p, photo: "", photoSource: "", menuPhotos: MENU_GALLERIES[p.name] || []}));
 }
 
 function categoryFromQuestion(q) {
@@ -577,7 +559,7 @@ export default {
       let notionError = null;
       try { notionCount = (await fetchNotionPartners(env)).length; }
       catch (e) { notionError = String(e?.message || e).slice(0,300); }
-      return json({ok:notionError===null,version:VERSION,aiConfigured:Boolean(env?.AI),notionConfigured:Boolean(env?.NOTION_TOKEN),model:MODEL,notionRecords:notionCount,notionError},200,headers);
+      return json({ok:notionError===null,version:VERSION,aiConfigured:Boolean(env?.AI),guideSource:"code",model:MODEL,notionRecords:notionCount,notionError},200,headers);
     }
     if (request.method === "GET" && url.pathname.startsWith("/api/photo/")) {
       let name = "";
@@ -608,7 +590,7 @@ export default {
     if (request.method === "GET" && url.pathname === "/api/partners") {
       try {
         const partners = await fetchNotionPartners(env);
-        return json({version:VERSION,source:"notion",partners:partners.map(({photoSource,...p}) => p)},200,headers);
+        return json({version:VERSION,source:"code",partners:partners.map(({photoSource,...p}) => p)},200,headers);
       } catch (error) {
         const requestId = crypto.randomUUID();
         console.error("Malago Notion partners error",requestId,error);
@@ -953,7 +935,7 @@ export default {
           answer,
           results:selection.partners.map(resultPayload),
           activeResults:selection.partners.map(p => ({name:p.name,category:p.category,promo:p.hasPromotion?p.promo:"",bookingLinks:p.bookingLinks,menuLinks:[]})),
-          meta:{source:"notion",count:partners.length,category:selection.category,another:selection.another}
+          meta:{source:"code",count:partners.length,category:selection.category,another:selection.another}
         },200,headers);
       } catch (error) {
         const requestId = crypto.randomUUID();
