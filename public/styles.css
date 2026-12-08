@@ -669,7 +669,7 @@ body.menuOpen{position:fixed;width:100%;overflow:hidden}
 .cardPrice{margin:10px 0 2px;font-weight:800;font-size:14px;color:var(--accent)}
 
 /* Mascotte détourée + pirouette sur place (08/12/2026) — planche de 61 images, /img/mascot/spin.webp */
-.malagoAiMascot{width:80px;height:80px;padding:0;background:transparent;box-shadow:none;overflow:visible}
+.malagoAiMascot{width:120px;height:120px;padding:0;background:transparent;box-shadow:none;overflow:visible}
 .malagoAiMascot img{filter:drop-shadow(0 8px 10px #00000035)}
 .malagoAiSpin{position:absolute;inset:0;background:url(/img/mascot/spin.webp) 0 0/6100% 100% no-repeat;opacity:0;pointer-events:none;filter:drop-shadow(0 8px 10px #00000035)}
 .malagoAiWidget.flying .malagoAiMascot{animation:none}
@@ -677,4 +677,4 @@ body.menuOpen{position:fixed;width:100%;overflow:hidden}
 .malagoAiWidget.flying .malagoAiSpin{opacity:1;animation:malagoAiSpin 2s steps(60) forwards}
 .malagoAiWidget.flying .malagoAiPing{opacity:0}
 @keyframes malagoAiSpin{from{background-position:0 0}to{background-position:100% 0}}
-@media(max-width:759px){.malagoAiMascot{width:70px;height:70px}}
+@media(max-width:759px){.malagoAiMascot{width:104px;height:104px}.malagoAiWidget{right:4px}}
