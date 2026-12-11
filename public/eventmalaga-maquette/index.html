@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Events Málaga — Alfombra Roja · Villa La Susana Marbella</title>
+<title>Event Málaga — Alfombra Roja · Villa La Susana Marbella</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0f0e0c;--ink-2:#1b1916;--ivory:#f6f1e9;--muted:#8b8173;--gold:#b8955a;--gold-2:#d8bd8a;--line:rgba(184,149,90,.28);--red:#9e1b2a;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+:root{--ink:#0d2233;--ink-2:#13304a;--ivory:#f5f9fb;--muted:#6b7c88;--gold:#00a2d4;--gold-2:#5cc8ec;--line:rgba(0,162,212,.25);--red:#9e1b2a;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--ivory);-webkit-font-smoothing:antialiased;line-height:1.6}
@@ -22,51 +22,54 @@ h2.big{font-size:clamp(36px,5vw,58px);line-height:1.05;margin-top:14px}
 .btn.solid:hover{background:var(--gold);border-color:var(--gold)}
 .proto{background:var(--red);color:#fff;font-size:12px;text-align:center;padding:6px 10px}
 
-header{position:sticky;top:0;z-index:40;background:rgba(15,14,12,.94);backdrop-filter:blur(8px);color:var(--ivory);border-bottom:1px solid rgba(216,189,138,.15)}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid rgba(13,34,51,.08)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
 .logo{font-family:var(--serif);font-size:27px;letter-spacing:.06em;line-height:1.05;white-space:nowrap}
-.logo small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.3em;color:var(--gold-2);text-transform:uppercase;margin-top:3px}
+.logo{text-decoration:none;color:inherit;display:block}
+.logo img{height:46px;display:block}
+.logo small{display:block;color:var(--muted)!important;font-family:var(--sans);font-size:9px;letter-spacing:.3em;color:var(--gold-2);text-transform:uppercase;margin-top:3px}
 .hright{display:flex;align-items:center}
 nav a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:inherit;margin-left:24px;opacity:.85}
-nav a:hover{color:var(--gold-2)}
-.lang{margin-left:22px;background:transparent;color:var(--ivory);border:1px solid rgba(216,189,138,.35);padding:9px 8px;font:400 11px var(--sans);letter-spacing:.12em;cursor:pointer}
+nav a:hover{color:var(--gold)}
+.lang{margin-left:22px;background:transparent;color:var(--ink);border:1px solid rgba(13,34,51,.25);padding:9px 8px;font:400 11px var(--sans);letter-spacing:.12em;cursor:pointer}
 .lang option{color:#000}
-.cart-btn{position:relative;background:none;border:1px solid rgba(216,189,138,.5);color:var(--ivory);padding:10px 16px;font:400 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-left:12px;white-space:nowrap}
-.cart-btn b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:var(--ink);font-size:11px;margin-left:8px;font-weight:500}
+.cart-btn{position:relative;background:none;border:1px solid var(--gold);color:var(--ink);padding:10px 16px;font:400 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-left:12px;white-space:nowrap}
+.cart-btn b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:#fff;font-size:11px;margin-left:8px;font-weight:500}
 @media(max-width:980px){nav a{display:none}}
 
-.hero{position:relative;min-height:min(92vh,900px);display:grid;place-items:center;text-align:center;color:var(--ivory);overflow:hidden;background:#0b0a08 url(photos/hero-diner-piscine-nuit.jpg) center/cover no-repeat}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,8,.62) 0%,rgba(11,10,8,.5) 45%,rgba(11,10,8,.88) 100%)}
-.hero:after{content:"";position:absolute;inset:24px;border:1px solid rgba(216,189,138,.3);pointer-events:none}
+.hero{position:relative;min-height:min(92vh,900px);display:grid;place-items:center;text-align:center;color:var(--ivory);overflow:hidden;background:#081622 url(photos/hero-diner-piscine-nuit.jpg) center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,34,.62) 0%,rgba(8,22,34,.5) 45%,rgba(8,22,34,.88) 100%)}
+.hero:after{content:"";position:absolute;inset:24px;border:1px solid rgba(92,200,236,.3);pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
+.brand img{width:min(380px,78vw);height:auto;display:block;margin:0 auto 10px}
 .brand{font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);letter-spacing:.32em;text-transform:uppercase;color:var(--gold-2);margin-bottom:6px}
-.trio{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e6dccb;margin-bottom:26px}
+.trio{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e3eef5;margin-bottom:26px}
 .trio i{font-style:normal;color:var(--gold-2);margin:0 10px}
 .hero h1{font-size:clamp(42px,7.5vw,92px);line-height:1.02;font-weight:400}
 .hero h1 em{color:var(--gold-2);font-style:italic}
-.hero p{max-width:580px;margin:24px auto 38px;color:#eee6da;font-size:17px}
+.hero p{max-width:580px;margin:24px auto 38px;color:#eef4f8;font-size:17px}
 .hero .btn{color:var(--ivory)}
 
 section{padding:110px 0}
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .intro h2{font-size:clamp(34px,4.6vw,54px);line-height:1.08;margin:16px 0 0}
-.intro p{color:#4a443b;font-size:17px;margin-bottom:18px}
+.intro p{color:#3b4a55;font-size:17px;margin-bottom:18px}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:70px}
 .pillars div{padding:34px 26px;border-right:1px solid var(--line)}
 .pillars div:last-child{border-right:0}
 .pillars h3{font-size:24px;margin-bottom:8px}
-.pillars p{font-size:14px;color:#5d564b}
+.pillars p{font-size:14px;color:#4f5f6b}
 @media(max-width:820px){.intro,.pillars{grid-template-columns:1fr}.pillars div{border-right:0;border-bottom:1px solid var(--line)}}
 
 .dark{background:var(--ink);color:var(--ivory)}
 .events{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:50px}
 .event{color:inherit;text-decoration:none;position:relative;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;padding:34px 26px;background:center/cover no-repeat;overflow:hidden}
-.event:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,12,.05) 20%,rgba(15,14,12,.9) 100%);transition:.4s}
-.event:hover:before{background:linear-gradient(180deg,rgba(15,14,12,.15) 0%,rgba(15,14,12,.95) 100%)}
+.event:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,34,51,.05) 20%,rgba(13,34,51,.9) 100%);transition:.4s}
+.event:hover:before{background:linear-gradient(180deg,rgba(13,34,51,.15) 0%,rgba(13,34,51,.95) 100%)}
 .event *{position:relative}
 .event span{font-family:var(--serif);font-size:15px;color:var(--gold-2);font-style:italic}
 .event h3{font-size:30px;margin:4px 0 6px}
-.event p{font-size:14px;color:#d6cdbf}
+.event p{font-size:14px;color:#d4e1ea}
 @media(max-width:900px){.events{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.events{grid-template-columns:1fr}.event{min-height:300px}}
 
@@ -77,19 +80,19 @@ section{padding:110px 0}
 
 .cat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:44px 0 36px;position:sticky;top:72px;z-index:20;background:var(--ivory);padding:14px 0}
-.chip{border:1px solid var(--line);background:transparent;padding:9px 16px;font:400 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;cursor:pointer;color:#5d564b}
+.chip{border:1px solid var(--line);background:transparent;padding:9px 16px;font:400 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;cursor:pointer;color:#4f5f6b}
 .chip.on{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 @media(max-width:960px){.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid rgba(15,14,12,.06);display:flex;flex-direction:column;transition:.35s}
-.card:hover{box-shadow:0 24px 50px -30px rgba(15,14,12,.35);transform:translateY(-3px)}
+.card{background:#fff;border:1px solid rgba(13,34,51,.06);display:flex;flex-direction:column;transition:.35s}
+.card:hover{box-shadow:0 24px 50px -30px rgba(13,34,51,.35);transform:translateY(-3px)}
 .visual{height:210px;position:relative;display:grid;place-items:center;overflow:hidden;background-size:cover;background-position:center}
 .visual i{font-family:var(--serif);font-style:italic;font-size:60px;color:rgba(255,255,255,.2)}
 .visual em{position:absolute;left:16px;top:14px;font-style:normal;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .body{padding:24px 24px 22px;display:flex;flex-direction:column;flex:1}
 .body h3{font-size:25px;line-height:1.15;margin-bottom:10px}
-.body p{font-size:14px;color:#5d564b;flex:1}
+.body p{font-size:14px;color:#4f5f6b;flex:1}
 .price{display:flex;align-items:baseline;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .price .from{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .price strong{font-family:var(--serif);font-size:26px;font-weight:500}
@@ -101,7 +104,7 @@ section{padding:110px 0}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:56px}
 .steps b{font-family:var(--serif);font-size:54px;color:var(--gold);font-weight:400;display:block;line-height:1}
 .steps h3{font-size:24px;margin:10px 0 6px}
-.steps p{font-size:14px;color:#a89f90}
+.steps p{font-size:14px;color:#9fb3c1}
 @media(max-width:820px){.steps{grid-template-columns:1fr 1fr}}
 
 details{border-bottom:1px solid var(--line);padding:22px 0}
@@ -109,12 +112,12 @@ summary{font-family:var(--serif);font-size:23px;cursor:pointer;list-style:none;d
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";color:var(--gold)}
 details[open] summary:after{content:"–"}
-details p{margin-top:12px;color:#5d564b;max-width:760px}
+details p{margin-top:12px;color:#4f5f6b;max-width:760px}
 
-footer{background:var(--ink);color:#a89f90;padding:60px 0 40px;font-size:13px}
+footer{background:var(--ink);color:#9fb3c1;padding:60px 0 40px;font-size:13px}
 footer .logo{color:var(--ivory)}
 
-.overlay{position:fixed;inset:0;background:rgba(15,14,12,.55);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.overlay{position:fixed;inset:0;background:rgba(13,34,51,.55);opacity:0;pointer-events:none;transition:.3s;z-index:60}
 .overlay.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;right:0;height:100%;width:min(460px,100%);background:var(--ivory);z-index:70;transform:translateX(100%);transition:.4s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
 .drawer.on{transform:none}
@@ -152,16 +155,16 @@ form textarea{min-height:70px;resize:vertical}
 .doors{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn.solidg{background:var(--gold);border-color:var(--gold);color:#fff}
 .btn.solidg:hover{background:#fff;color:var(--ink)}
-.vstrip{margin-top:30px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#e6dccb}
+.vstrip{margin-top:30px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#e3eef5}
 .vstrip i{font-style:normal;color:var(--gold-2);margin:0 10px}
 .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
 .pack.big{grid-column:span 2}
 .pack{position:relative;min-height:460px;background:center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px;overflow:hidden}
-.pack:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,12,.1) 0%,rgba(15,14,12,.92) 62%)}
+.pack:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,34,51,.1) 0%,rgba(13,34,51,.92) 62%)}
 .pack *{position:relative}
 .pack h3{font-size:26px;line-height:1.1;margin-bottom:8px}
-.pack p{font-size:13px;color:#d6cdbf;margin-bottom:10px}
-.pack small{display:block;font-size:11px;color:#a89f90;line-height:1.5;margin-bottom:12px}
+.pack p{font-size:13px;color:#d4e1ea;margin-bottom:10px}
+.pack small{display:block;font-size:11px;color:#9fb3c1;line-height:1.5;margin-bottom:12px}
 .pack .from{font-family:var(--serif);font-size:20px;color:var(--gold-2);margin-bottom:12px}
 .pack .btn{color:var(--ivory);justify-content:center;padding:12px 10px;font-size:11px}
 @media(max-width:1100px){.packs{grid-template-columns:repeat(2,1fr)}}
@@ -174,7 +177,7 @@ form textarea{min-height:70px;resize:vertical}
 @media(max-width:600px){
   /* en-tête : rien ne dépasse */
   header .wrap{height:60px;padding:0 14px;gap:8px}
-  .logo{font-size:19px;letter-spacing:.03em}
+  .logo img{height:34px}
   .logo small{font-size:7px;letter-spacing:.16em}
   .lang{margin-left:0;padding:6px 2px;font-size:11px;max-width:54px}
   .cart-btn{margin-left:6px;padding:7px 9px;flex:none}
@@ -182,10 +185,10 @@ form textarea{min-height:70px;resize:vertical}
   .proto{font-size:9px;padding:4px 8px}
   /* accueil : plus lisible, plus court */
   .hero{min-height:auto;padding:70px 0 56px}
-  .hero:before{background:linear-gradient(180deg,rgba(11,10,8,.72) 0%,rgba(11,10,8,.62) 50%,rgba(11,10,8,.9) 100%)}
+  .hero:before{background:linear-gradient(180deg,rgba(8,22,34,.72) 0%,rgba(8,22,34,.62) 50%,rgba(8,22,34,.9) 100%)}
   .hero:after{inset:10px}
   .hero .wrap{padding:0 26px}
-  .brand{font-size:26px;letter-spacing:.2em;color:#f0d9a8;font-weight:500;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+  .brand img{width:min(300px,80vw)}
   .trio{font-size:11px;letter-spacing:.14em;color:#fff;font-weight:400;line-height:1.7;text-shadow:0 1px 8px rgba(0,0,0,.7);margin-bottom:22px}
   .trio i{margin:0 4px}
   .hero h1{font-size:38px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
@@ -219,11 +222,11 @@ form textarea{min-height:70px;resize:vertical}
 </head>
 <body>
 
-<div class="proto">MAQUETTE DE TEST v8 — non publiée · aucun envoi réel · photos reprises du site actuel · prix en rouge = à compléter</div>
+<div class="proto">MAQUETTE DE TEST v9 — non publiée · aucun envoi réel · photos reprises du site actuel · prix en rouge = à compléter</div>
 
 <header>
   <div class="wrap">
-    <div class="logo">Events Málaga<small>Alfombra Roja · Villa La Susana</small></div>
+    <a class="logo" href="#"><img src="photos/logo-couleur.png" alt="Event Málaga"><small>Alfombra Roja · Villa La Susana</small></a>
     <div class="hright">
       <nav>
         <a href="#events" data-t="nav_events"></a>
@@ -239,7 +242,7 @@ form textarea{min-height:70px;resize:vertical}
 
 <section class="hero">
   <div class="wrap">
-    <div class="brand">Events Málaga</div>
+    <div class="brand"><img src="photos/logo-blanc.png" alt="Event Málaga"></div>
     <div class="trio">Alfombra Roja<i>×</i>Villa La Susana Marbella</div>
     <h1><span data-t="h1a"></span><br><em data-t="h1em"></em> <span data-t="h1b"></span></h1>
     <p class="long" data-t="hero_p"></p><p class="short" data-t="hero_ps"></p>
@@ -304,7 +307,7 @@ form textarea{min-height:70px;resize:vertical}
   <div class="wrap">
     <div class="cat-head">
       <div><div class="eyebrow" data-t="col_eb"></div><h2 class="big" data-t="col_h2"></h2></div>
-      <p style="max-width:380px;color:#5d564b" data-t="col_p"></p>
+      <p style="max-width:380px;color:#4f5f6b" data-t="col_p"></p>
     </div>
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
@@ -338,7 +341,7 @@ form textarea{min-height:70px;resize:vertical}
 
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap">
-    <div class="logo">Events Málaga<small>Alfombra Roja · Villa La Susana Marbella</small></div>
+    <div class="logo"><img src="photos/logo-blanc.png" alt="Event Málaga" style="height:54px"><small>Alfombra Roja · Villa La Susana Marbella</small></div>
     <div>Marbella · Costa del Sol<br>[Mentions légales, confidentialité, réseaux sociaux — à compléter]</div>
   </div>
 </footer>
@@ -438,7 +441,7 @@ move:{en:"Chauffeur & transfers",es:"Chófer y traslados",fr:"Chauffeur & transf
 well:{en:"Wellness & beauty",es:"Bienestar y belleza",fr:"Bien-être & beauté",de:"Wellness & Beauty",it:"Benessere e bellezza",nl:"Wellness & beauty"},
 stay:{en:"Stay & concierge",es:"Estancia y conserjería",fr:"Séjour & conciergerie",de:"Aufenthalt & Concierge",it:"Soggiorno e concierge",nl:"Verblijf & concierge"}
 };
-const COLORS={wedding:"#3b2a2a",corp:"#1f2a33",club:"#2b1f2e",stay:"#2a3326",table:"#3a2a1c",bar:"#4a1d24",show:"#2a2438",decor:"#3b3325",staff:"#26302a",sea:"#1b2d3a",exp:"#3a2f1e",night:"#2b1f2e",move:"#222",well:"#2f3530"};
+const COLORS={wedding:"#14324a",corp:"#14324a",club:"#14324a",stay:"#14324a",table:"#3a2a1c",bar:"#4a1d24",show:"#2a2438",decor:"#3b3325",staff:"#26302a",sea:"#1b2d3a",exp:"#3a2f1e",night:"#2b1f2e",move:"#222",well:"#2f3530"};
 /* t/d : [en, es, fr, de, it, nl] — p = prix « à partir de » (null = à compléter) — img = photo du site actuel */
 const ITEMS=[
 {id:"chef",cat:"table",p:90,u:"guest",img:"table-fleurs",t:["The Chef’s Table", "La Mesa del Chef", "La Table du Chef", "Der Chef’s Table", "La Tavola dello Chef", "De Chef’s Table"],d:["Your own chef composes a seasonal tasting menu for you, cooked and served at the villa.", "Tu propio chef crea un menú degustación de temporada, cocinado y servido en la villa.", "Votre chef compose pour vous un menu dégustation de saison, cuisiné et servi à la villa.", "Ihr eigener Koch kreiert ein saisonales Degustationsmenü, gekocht und serviert in der Villa.", "Il tuo chef compone per te un menu degustazione di stagione, cucinato e servito in villa.", "Uw eigen chef stelt een seizoensgebonden proefmenu samen, bereid en geserveerd in de villa."]},
@@ -542,7 +545,7 @@ function renderPacks(){
     const miss=its.some(i=>i.p===null);
     return `<div class="pack${pk.id==="pk_wedding"?" big":""}" style="background-image:url(photos/${pk.img}.jpg)"><h3>${pk.t[LI[lang]]}</h3><p>${pk.d[LI[lang]]}</p>
       <small>${t("pk_in")} : ${its.map(tt).join(" · ")}</small>
-      <div class="from">${t("from")} ${euro(Math.ceil(tot/10)*10)}${miss?" +":""} <span style="font-size:12px;color:#a89f90">· ${g} ${t("guests").toLowerCase()}</span></div>
+      <div class="from">${t("from")} ${euro(Math.ceil(tot/10)*10)}${miss?" +":""} <span style="font-size:12px;color:#9fb3c1">· ${g} ${t("guests").toLowerCase()}</span></div>
       <button class="btn" onclick="addPack('${pk.id}')">${t("pk_add")}</button></div>`;}).join("");
 }
 function addPack(id){const pk=PACKS.find(x=>x.id===id);pk.items.forEach(i=>{if(item(i)&&!cart.includes(i))cart.push(i);});save();renderGrid();openCart();}
@@ -562,7 +565,7 @@ function renderGrid(){
   document.getElementById("grid").innerHTML=ITEMS.filter(i=>current==="all"||i.cat===current).map(i=>{
     const inCart=cart.includes(i.id);
     const price=i.p!==null?`<strong>${euro(i.p)}</strong> <small>${t(i.u)}</small>`:`<strong class="todo">prix à compléter</strong>`;
-    const bg=i.img?`background-image:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.35)),url(photos/${i.img}.jpg)`:`background:linear-gradient(150deg,${COLORS[i.cat]},#0f0e0c)`;
+    const bg=i.img?`background-image:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.35)),url(photos/${i.img}.jpg)`:`background:linear-gradient(150deg,${COLORS[i.cat]},#0d2233)`;
     return `<article class="card"><div class="visual" style="${bg}"><em>${CATS[i.cat][lang]}</em>${i.img?"":`<i>${tt(i).split(" ")[0]}</i>`}</div>
       <div class="body"><h3>${tt(i)}</h3><p>${td(i)}</p>
       <div class="price"><span class="from">${t("from")}</span><span>${price}</span></div>
@@ -600,7 +603,7 @@ function send(e){
   const f={occ:sel.value,d1:ins[1].value,d2:ins[2].value,name:ins[3].value,mail:ins[4].value,tel:ins[5].value,msg:fm.querySelector("textarea").value};
   const lines=cart.map(id=>{const i=item(id);return i.t[2]+(i.p!==null?" (à partir de "+euro(i.p)+" "+T.fr[i.u]+")":" (sur devis)");});
   document.getElementById("lines").innerHTML=`<div class="sent"><div class="eyebrow">${t("thanks")}</div><h3>${t("thanks_h")}</h3><p>${t("thanks_p")}</p>
-  <pre>MAQUETTE — aucun e-mail n'a été envoyé.\nDans la vraie version, Béatrice recevrait cet e-mail :\n\nObjet : Nouvelle demande Events Málaga — ${f.occ} — ${guests()} invités\n\nLangue du client : ${lang.toUpperCase()}\nOccasion : ${f.occ}\nDates : ${f.d1}${f.d2?" → "+f.d2:""}\nInvités : ${guests()}\nNom : ${f.name}\nE-mail : ${f.mail}\nWhatsApp : ${f.tel||"—"}\n\nSélection :\n- ${lines.join("\n- ")}\n\nTotal indicatif : à partir de ${euro(totals().tot)}${totals().miss?" + prestations sur devis":""}\n\nEnvies du client :\n${f.msg||"—"}\n\nRappel : ceci est une demande, pas une réservation.\nLe client reçoit en parallèle un e-mail de confirmation dans sa langue.</pre></div>`;
+  <pre>MAQUETTE — aucun e-mail n'a été envoyé.\nDans la vraie version, Béatrice recevrait cet e-mail :\n\nObjet : Nouvelle demande Event Málaga — ${f.occ} — ${guests()} invités\n\nLangue du client : ${lang.toUpperCase()}\nOccasion : ${f.occ}\nDates : ${f.d1}${f.d2?" → "+f.d2:""}\nInvités : ${guests()}\nNom : ${f.name}\nE-mail : ${f.mail}\nWhatsApp : ${f.tel||"—"}\n\nSélection :\n- ${lines.join("\n- ")}\n\nTotal indicatif : à partir de ${euro(totals().tot)}${totals().miss?" + prestations sur devis":""}\n\nEnvies du client :\n${f.msg||"—"}\n\nRappel : ceci est une demande, pas une réservation.\nLe client reçoit en parallèle un e-mail de confirmation dans sa langue.</pre></div>`;
   document.getElementById("foot").innerHTML="";
   return false;
 }
