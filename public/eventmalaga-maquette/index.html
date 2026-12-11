@@ -168,11 +168,58 @@ form textarea{min-height:70px;resize:vertical}
 @media(max-width:700px){.packs{grid-template-columns:1fr}.pack.big{grid-column:auto}.pack{min-height:380px}}
 .consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:12px;color:var(--muted);text-transform:none;letter-spacing:0}
 .consent input{width:auto;margin-top:3px}
+
+.hero p.short{display:none}
+.swipe{display:none;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+@media(max-width:600px){
+  /* en-tête : rien ne dépasse */
+  header .wrap{height:60px;padding:0 14px;gap:8px}
+  .logo{font-size:19px;letter-spacing:.03em}
+  .logo small{font-size:7px;letter-spacing:.16em}
+  .lang{margin-left:0;padding:6px 2px;font-size:11px;max-width:54px}
+  .cart-btn{margin-left:6px;padding:7px 9px;flex:none}
+  .cart-btn b{margin-left:0}
+  .proto{font-size:9px;padding:4px 8px}
+  /* accueil : plus lisible, plus court */
+  .hero{min-height:auto;padding:70px 0 56px}
+  .hero:before{background:linear-gradient(180deg,rgba(11,10,8,.72) 0%,rgba(11,10,8,.62) 50%,rgba(11,10,8,.9) 100%)}
+  .hero:after{inset:10px}
+  .hero .wrap{padding:0 26px}
+  .brand{font-size:26px;letter-spacing:.2em;color:#f0d9a8;font-weight:500;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+  .trio{font-size:11px;letter-spacing:.14em;color:#fff;font-weight:400;line-height:1.7;text-shadow:0 1px 8px rgba(0,0,0,.7);margin-bottom:22px}
+  .trio i{margin:0 4px}
+  .hero h1{font-size:38px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+  .hero p.long{display:none}
+  .hero p.short{display:block;font-size:15px;margin:16px auto 24px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+  .doors{flex-direction:column;gap:10px;align-items:stretch}
+  .doors .btn{justify-content:center;padding:13px 14px}
+  .vstrip{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:22px;font-size:10px;letter-spacing:.12em}
+  .vstrip i{display:none}
+  /* moins de défilement */
+  section{padding:56px 0}
+  .intro{gap:14px}
+  .intro h2{font-size:30px}
+  .intro p{display:none}
+  .pillars{display:none}
+  h2.big{font-size:32px}
+  .events,.packs,.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:26px -22px 0;padding:0 22px 6px;scrollbar-width:none;grid-template-rows:none;scroll-padding-left:22px}
+  .events::-webkit-scrollbar,.packs::-webkit-scrollbar,.gallery::-webkit-scrollbar{display:none}
+  .event{flex:0 0 78%;min-height:260px;scroll-snap-align:start}
+  .pack,.pack.big{flex:0 0 84%;min-height:400px;scroll-snap-align:start;grid-column:auto}
+  .gallery div,.gallery div:first-child{flex:0 0 78%;height:220px;scroll-snap-align:start;grid-column:auto;grid-row:auto}
+  .swipe{display:block}
+  #collection{padding-top:10px}
+  .cat-head p{display:none}
+  .filters{margin:18px 0 18px}
+  .visual{height:180px}
+  .steps{gap:18px}
+  .steps b{font-size:40px}
+}
 </style>
 </head>
 <body>
 
-<div class="proto">MAQUETTE DE TEST v7 — non publiée · aucun envoi réel · photos reprises du site actuel · prix en rouge = à compléter</div>
+<div class="proto">MAQUETTE DE TEST v8 — non publiée · aucun envoi réel · photos reprises du site actuel · prix en rouge = à compléter</div>
 
 <header>
   <div class="wrap">
@@ -195,7 +242,7 @@ form textarea{min-height:70px;resize:vertical}
     <div class="brand">Events Málaga</div>
     <div class="trio">Alfombra Roja<i>×</i>Villa La Susana Marbella</div>
     <h1><span data-t="h1a"></span><br><em data-t="h1em"></em> <span data-t="h1b"></span></h1>
-    <p data-t="hero_p"></p>
+    <p class="long" data-t="hero_p"></p><p class="short" data-t="hero_ps"></p>
     <div class="doors"><a class="btn solidg" href="#packs" data-t="door1"></a><a class="btn" href="#collection" onclick="filterTo('stay')" data-t="door2"></a></div>
     <div class="vstrip"><span data-t="v1"></span><i>·</i><span data-t="v2"></span><i>·</i><span data-t="v3"></span><i>·</i><span data-t="v4"></span></div>
   </div>
@@ -219,6 +266,7 @@ form textarea{min-height:70px;resize:vertical}
   <div class="wrap">
     <div class="eyebrow" data-t="ev_eb"></div>
     <h2 class="big" data-t="ev_h2"></h2>
+    <div class="swipe" data-t="swipe"></div>
     <div class="events">
       <a class="event" href="#collection" style="background-image:url(photos/table-mariage.jpg)"><span>I</span><h3 data-t="ev1h"></h3><p data-t="ev1p"></p></a>
       <a class="event" href="#collection" style="background-image:url(photos/salle-reception.jpg)"><span>II</span><h3 data-t="ev2h"></h3><p data-t="ev2p"></p></a>
@@ -232,6 +280,7 @@ form textarea{min-height:70px;resize:vertical}
   <div class="wrap">
     <div class="eyebrow" data-t="pk_eb"></div>
     <h2 class="big" data-t="pk_h2"></h2>
+    <div class="swipe" data-t="swipe"></div>
     <div class="packs" id="packlist"></div>
   </div>
 </section>
@@ -240,6 +289,7 @@ form textarea{min-height:70px;resize:vertical}
   <div class="wrap">
     <div class="eyebrow">Villa La Susana · Marbella</div>
     <h2 class="big" data-t="gal_h2"></h2>
+    <div class="swipe" data-t="swipe"></div>
     <div class="gallery">
       <div style="background-image:url(photos/jardin-vue-mer.jpg)"></div>
       <div style="background-image:url(photos/buffet-pergola.jpg)"></div>
@@ -305,7 +355,7 @@ form textarea{min-height:70px;resize:vertical}
 <script>
 const LANGS={en:"English",es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",nl:"Nederlands"};
 const T={
-en:{boat8:"per boat, 8 h",door1:"Plan an event",door2:"Elevate my stay",v1:"30 bedrooms",v2:"A private club",v3:"Gardens & pool",v4:"Marbella",pk_eb:"Signature packages",pk_h2:"Start from a package, then make it yours.",pk_add:"Add the package",pk_in:"Includes",consent:"I agree that my details are used to answer my request (privacy policy).",day:"per day",staff:"per waiter (3 h)",trip:"per transfer",vehicle:"per vehicle (1 h)",boat2:"per boat, 2 h",boat3:"per boat, 3 h",jetski:"per jet ski (20 min)",nav_events:"Celebrations",nav_collection:"The Collection",nav_how:"How it works",nav_faq:"FAQ",sel:"Your selection",
+en:{swipe:"Swipe →",hero_ps:"Weddings, parties and corporate events at Villa La Susana, Marbella.",boat8:"per boat, 8 h",door1:"Plan an event",door2:"Elevate my stay",v1:"30 bedrooms",v2:"A private club",v3:"Gardens & pool",v4:"Marbella",pk_eb:"Signature packages",pk_h2:"Start from a package, then make it yours.",pk_add:"Add the package",pk_in:"Includes",consent:"I agree that my details are used to answer my request (privacy policy).",day:"per day",staff:"per waiter (3 h)",trip:"per transfer",vehicle:"per vehicle (1 h)",boat2:"per boat, 2 h",boat3:"per boat, 3 h",jetski:"per jet ski (20 min)",nav_events:"Celebrations",nav_collection:"The Collection",nav_how:"How it works",nav_faq:"FAQ",sel:"Your selection",
 h1a:"Your celebration,",h1em:"flawlessly",h1b:"orchestrated",hero_p:"Weddings, private parties and corporate events at Villa La Susana in Marbella. One team, one point of contact, every detail taken care of.",hero_btn:"Compose your event",
 intro_eb:"The house of celebrations",intro_h2:"We take care of everything, so you can simply enjoy.",intro_p1:"From an intimate dinner under the stars to a wedding for two hundred guests, we design and run every moment: the table, the music, the décor, the staff and the experiences beyond the villa.",intro_p2:"Choose what inspires you, add it to your selection and send it to us. We come back with a tailored proposal.",
 p1h:"One single contact",p1p:"A dedicated coordinator from the first message to the last guest leaving.",p2h:"Handpicked partners",p2p:"Chefs, artists and crews we know and trust, selected for their excellence.",p3h:"Tailored to you",p3p:"No fixed packages. Every proposal is built around your guests, your style and your budget.",
@@ -316,7 +366,7 @@ how_eb:"How it works",how_h2:"Four steps, no stress.",s1h:"Select",s1p:"Add ever
 faq_h2:"Good to know",q1:"Do I pay anything when I send my selection?",a1:"No. Your selection is a request for a proposal. You only confirm once you have received and approved your detailed quote.",q2:"Why “from” prices?",a2:"Every event is unique. The final price depends on the date, the number of guests and the options you choose.",q3:"How many guests can the villa welcome?",q4:"Can you organise events outside the villa?",q5:"Which languages do you speak?",
 empty:"Your selection is empty.",explore:"Explore the collection",indfrom:"Indicative, from",based:"Based on {n} guests. Indicative only: your tailored quote will follow. Nothing to pay now.",
 guests:"Guests",occasion:"Occasion",choose:"Choose",occ:["Wedding","Private party","Corporate","Villa stay","Other"],dfrom:"From",dto:"To",name:"Full name",email:"Email",wa:"WhatsApp",wishes:"Your wishes",wishes_ph:"Style, budget, special requests…",submit:"Request my tailored proposal",thanks:"Thank you",thanks_h:"Your request is on its way.",thanks_p:"We will come back to you with a tailored proposal."},
-es:{boat8:"por barco, 8 h",door1:"Organizar un evento",door2:"Mejorar mi estancia",v1:"30 habitaciones",v2:"Un club privado",v3:"Jardines y piscina",v4:"Marbella",pk_eb:"Paquetes signature",pk_h2:"Parte de un paquete y hazlo tuyo.",pk_add:"Añadir el paquete",pk_in:"Incluye",consent:"Acepto que mis datos se usen para responder a mi solicitud (política de privacidad).",day:"por día",staff:"por camarero (3 h)",trip:"por traslado",vehicle:"por vehículo (1 h)",boat2:"por barco, 2 h",boat3:"por barco, 3 h",jetski:"por moto (20 min)",nav_events:"Celebraciones",nav_collection:"La Colección",nav_how:"Cómo funciona",nav_faq:"FAQ",sel:"Tu selección",
+es:{swipe:"Desliza →",hero_ps:"Bodas, fiestas y eventos de empresa en Villa La Susana, Marbella.",boat8:"por barco, 8 h",door1:"Organizar un evento",door2:"Mejorar mi estancia",v1:"30 habitaciones",v2:"Un club privado",v3:"Jardines y piscina",v4:"Marbella",pk_eb:"Paquetes signature",pk_h2:"Parte de un paquete y hazlo tuyo.",pk_add:"Añadir el paquete",pk_in:"Incluye",consent:"Acepto que mis datos se usen para responder a mi solicitud (política de privacidad).",day:"por día",staff:"por camarero (3 h)",trip:"por traslado",vehicle:"por vehículo (1 h)",boat2:"por barco, 2 h",boat3:"por barco, 3 h",jetski:"por moto (20 min)",nav_events:"Celebraciones",nav_collection:"La Colección",nav_how:"Cómo funciona",nav_faq:"FAQ",sel:"Tu selección",
 h1a:"Tu celebración,",h1em:"perfectamente",h1b:"orquestada",hero_p:"Bodas, fiestas privadas y eventos de empresa en Villa La Susana, en Marbella. Un solo equipo, un solo interlocutor, cada detalle cuidado.",hero_btn:"Diseña tu evento",
 intro_eb:"La casa de las celebraciones",intro_h2:"Nos ocupamos de todo, para que solo disfrutes.",intro_p1:"De una cena íntima bajo las estrellas a una boda para doscientos invitados, diseñamos y coordinamos cada momento: la mesa, la música, la decoración, el personal y las experiencias fuera de la villa.",intro_p2:"Elige lo que te inspire, añádelo a tu selección y envíanosla. Te respondemos con una propuesta a medida.",
 p1h:"Un solo interlocutor",p1p:"Un coordinador dedicado, del primer mensaje hasta la salida del último invitado.",p2h:"Colaboradores seleccionados",p2p:"Chefs, artistas y equipos de confianza, elegidos por su excelencia.",p3h:"A tu medida",p3p:"Sin paquetes cerrados. Cada propuesta se construye según tus invitados, tu estilo y tu presupuesto.",
@@ -327,7 +377,7 @@ how_eb:"Cómo funciona",how_h2:"Cuatro pasos, sin estrés.",s1h:"Elige",s1p:"Añ
 faq_h2:"Bueno saber",q1:"Enviar tu selección no tiene coste",a1:"Tu selección es una solicitud de propuesta. Solo confirmas cuando has recibido y aprobado tu presupuesto detallado.",q2:"Por qué precios «desde»",a2:"Cada evento es único. El precio final depende de la fecha, del número de invitados y de las opciones elegidas.",q3:"Capacidad de la villa",q4:"Eventos fuera de la villa",q5:"Idiomas",
 empty:"Tu selección está vacía.",explore:"Ver la colección",indfrom:"Orientativo, desde",based:"Para {n} invitados. Solo orientativo: recibirás un presupuesto a medida. No pagas nada ahora.",
 guests:"Invitados",occasion:"Ocasión",choose:"Elegir",occ:["Boda","Fiesta privada","Empresa","Estancia en la villa","Otro"],dfrom:"Desde",dto:"Hasta",name:"Nombre y apellidos",email:"Email",wa:"WhatsApp",wishes:"Tus deseos",wishes_ph:"Estilo, presupuesto, peticiones especiales…",submit:"Pedir mi propuesta a medida",thanks:"Gracias",thanks_h:"Tu solicitud está en camino.",thanks_p:"Te responderemos con una propuesta a medida."},
-fr:{boat8:"par bateau, 8 h",door1:"Organiser un événement",door2:"Sublimer mon séjour",v1:"30 chambres",v2:"Un club privé",v3:"Jardins & piscine",v4:"Marbella",pk_eb:"Formules signature",pk_h2:"Partez d’une formule, puis faites-la vôtre.",pk_add:"Ajouter la formule",pk_in:"Comprend",consent:"J’accepte que mes données servent à répondre à ma demande (politique de confidentialité).",day:"par jour",staff:"par serveur (3 h)",trip:"par trajet",vehicle:"par véhicule (1 h)",boat2:"par bateau, 2 h",boat3:"par bateau, 3 h",jetski:"par jet-ski (20 min)",nav_events:"Célébrations",nav_collection:"La Collection",nav_how:"Comment ça marche",nav_faq:"FAQ",sel:"Votre sélection",
+fr:{swipe:"Faites glisser →",hero_ps:"Mariages, fêtes et événements d’entreprise à la Villa La Susana, Marbella.",boat8:"par bateau, 8 h",door1:"Organiser un événement",door2:"Sublimer mon séjour",v1:"30 chambres",v2:"Un club privé",v3:"Jardins & piscine",v4:"Marbella",pk_eb:"Formules signature",pk_h2:"Partez d’une formule, puis faites-la vôtre.",pk_add:"Ajouter la formule",pk_in:"Comprend",consent:"J’accepte que mes données servent à répondre à ma demande (politique de confidentialité).",day:"par jour",staff:"par serveur (3 h)",trip:"par trajet",vehicle:"par véhicule (1 h)",boat2:"par bateau, 2 h",boat3:"par bateau, 3 h",jetski:"par jet-ski (20 min)",nav_events:"Célébrations",nav_collection:"La Collection",nav_how:"Comment ça marche",nav_faq:"FAQ",sel:"Votre sélection",
 h1a:"Votre célébration,",h1em:"parfaitement",h1b:"orchestrée",hero_p:"Mariages, fêtes privées et événements d’entreprise à la Villa La Susana, à Marbella. Une seule équipe, un seul interlocuteur, chaque détail pris en charge.",hero_btn:"Composer votre événement",
 intro_eb:"La maison des célébrations",intro_h2:"Nous nous occupons de tout, vous n’avez plus qu’à profiter.",intro_p1:"D’un dîner intime sous les étoiles à un mariage de deux cents invités, nous imaginons et orchestrons chaque moment : la table, la musique, la décoration, le personnel et les expériences au-delà de la villa.",intro_p2:"Choisissez ce qui vous inspire, ajoutez-le à votre sélection et envoyez-la-nous. Nous revenons vers vous avec une proposition sur mesure.",
 p1h:"Un seul interlocuteur",p1p:"Un coordinateur dédié, du premier message au départ du dernier invité.",p2h:"Des partenaires choisis",p2p:"Chefs, artistes et équipes de confiance, sélectionnés pour leur excellence.",p3h:"Sur mesure",p3p:"Aucune formule figée. Chaque proposition est construite autour de vos invités, de votre style et de votre budget.",
@@ -338,7 +388,7 @@ how_eb:"Comment ça marche",how_h2:"Quatre étapes, zéro stress.",s1h:"Choisiss
 faq_h2:"Bon à savoir",q1:"Dois-je payer en envoyant ma sélection ?",a1:"Non. Votre sélection est une demande de proposition. Vous ne confirmez qu’après avoir reçu et validé votre devis détaillé.",q2:"Pourquoi des prix « à partir de » ?",a2:"Chaque événement est unique. Le prix final dépend de la date, du nombre d’invités et des options choisies.",q3:"Combien d’invités la villa peut-elle accueillir ?",q4:"Organisez-vous des événements hors de la villa ?",q5:"Quelles langues parlez-vous ?",
 empty:"Votre sélection est vide.",explore:"Découvrir la collection",indfrom:"Indicatif, à partir de",based:"Pour {n} invités. Indicatif : votre devis sur mesure suivra. Rien à payer maintenant.",
 guests:"Invités",occasion:"Occasion",choose:"Choisir",occ:["Mariage","Fête privée","Entreprise","Séjour en villa","Autre"],dfrom:"Du",dto:"Au",name:"Nom complet",email:"E-mail",wa:"WhatsApp",wishes:"Vos envies",wishes_ph:"Style, budget, demandes particulières…",submit:"Demander ma proposition sur mesure",thanks:"Merci",thanks_h:"Votre demande est en route.",thanks_p:"Nous revenons vers vous avec une proposition sur mesure."},
-de:{boat8:"pro Boot, 8 Std.",door1:"Event planen",door2:"Aufenthalt veredeln",v1:"30 Zimmer",v2:"Ein Privatclub",v3:"Gärten & Pool",v4:"Marbella",pk_eb:"Signature-Pakete",pk_h2:"Starten Sie mit einem Paket und machen Sie es zu Ihrem.",pk_add:"Paket hinzufügen",pk_in:"Enthält",consent:"Ich stimme zu, dass meine Daten zur Beantwortung meiner Anfrage genutzt werden (Datenschutz).",day:"pro Tag",staff:"pro Kellner (3 Std.)",trip:"pro Transfer",vehicle:"pro Fahrzeug (1 Std.)",boat2:"pro Boot, 2 Std.",boat3:"pro Boot, 3 Std.",jetski:"pro Jetski (20 Min.)",nav_events:"Anlässe",nav_collection:"Die Kollektion",nav_how:"So funktioniert’s",nav_faq:"FAQ",sel:"Ihre Auswahl",
+de:{swipe:"Wischen →",hero_ps:"Hochzeiten, Feiern und Firmenevents in der Villa La Susana, Marbella.",boat8:"pro Boot, 8 Std.",door1:"Event planen",door2:"Aufenthalt veredeln",v1:"30 Zimmer",v2:"Ein Privatclub",v3:"Gärten & Pool",v4:"Marbella",pk_eb:"Signature-Pakete",pk_h2:"Starten Sie mit einem Paket und machen Sie es zu Ihrem.",pk_add:"Paket hinzufügen",pk_in:"Enthält",consent:"Ich stimme zu, dass meine Daten zur Beantwortung meiner Anfrage genutzt werden (Datenschutz).",day:"pro Tag",staff:"pro Kellner (3 Std.)",trip:"pro Transfer",vehicle:"pro Fahrzeug (1 Std.)",boat2:"pro Boot, 2 Std.",boat3:"pro Boot, 3 Std.",jetski:"pro Jetski (20 Min.)",nav_events:"Anlässe",nav_collection:"Die Kollektion",nav_how:"So funktioniert’s",nav_faq:"FAQ",sel:"Ihre Auswahl",
 h1a:"Ihr Fest,",h1em:"perfekt",h1b:"inszeniert",hero_p:"Hochzeiten, private Feiern und Firmenevents in der Villa La Susana in Marbella. Ein Team, ein Ansprechpartner, jedes Detail bedacht.",hero_btn:"Event zusammenstellen",
 intro_eb:"Das Haus der Feste",intro_h2:"Wir kümmern uns um alles, Sie genießen einfach.",intro_p1:"Vom intimen Dinner unter Sternen bis zur Hochzeit mit zweihundert Gästen gestalten und begleiten wir jeden Moment: Tafel, Musik, Dekoration, Personal und Erlebnisse jenseits der Villa.",intro_p2:"Wählen Sie, was Sie inspiriert, fügen Sie es Ihrer Auswahl hinzu und senden Sie sie uns. Wir antworten mit einem maßgeschneiderten Angebot.",
 p1h:"Ein Ansprechpartner",p1p:"Ein persönlicher Koordinator von der ersten Nachricht bis zum letzten Gast.",p2h:"Ausgewählte Partner",p2p:"Köche, Künstler und Teams, denen wir vertrauen, ausgewählt für ihre Exzellenz.",p3h:"Maßgeschneidert",p3p:"Keine starren Pakete. Jedes Angebot richtet sich nach Ihren Gästen, Ihrem Stil und Ihrem Budget.",
@@ -349,7 +399,7 @@ how_eb:"So funktioniert’s",how_h2:"Vier Schritte, kein Stress.",s1h:"Auswähle
 faq_h2:"Gut zu wissen",q1:"Zahle ich etwas, wenn ich meine Auswahl sende?",a1:"Nein. Ihre Auswahl ist eine Angebotsanfrage. Sie bestätigen erst, wenn Sie Ihr detailliertes Angebot erhalten und angenommen haben.",q2:"Warum Ab-Preise?",a2:"Jedes Event ist einzigartig. Der Endpreis hängt von Datum, Gästezahl und gewählten Optionen ab.",q3:"Wie viele Gäste kann die Villa empfangen?",q4:"Organisieren Sie auch Events außerhalb der Villa?",q5:"Welche Sprachen sprechen Sie?",
 empty:"Ihre Auswahl ist leer.",explore:"Kollektion entdecken",indfrom:"Unverbindlich, ab",based:"Für {n} Gäste. Unverbindlich: Ihr individuelles Angebot folgt. Jetzt nichts zu bezahlen.",
 guests:"Gäste",occasion:"Anlass",choose:"Wählen",occ:["Hochzeit","Private Feier","Firmenevent","Villa-Aufenthalt","Sonstiges"],dfrom:"Von",dto:"Bis",name:"Vollständiger Name",email:"E-Mail",wa:"WhatsApp",wishes:"Ihre Wünsche",wishes_ph:"Stil, Budget, besondere Wünsche…",submit:"Individuelles Angebot anfragen",thanks:"Vielen Dank",thanks_h:"Ihre Anfrage ist unterwegs.",thanks_p:"Wir melden uns mit einem individuellen Angebot."},
-it:{boat8:"per barca, 8 h",door1:"Organizza un evento",door2:"Arricchisci il soggiorno",v1:"30 camere",v2:"Un club privato",v3:"Giardini e piscina",v4:"Marbella",pk_eb:"Pacchetti signature",pk_h2:"Parti da un pacchetto e rendilo tuo.",pk_add:"Aggiungi il pacchetto",pk_in:"Include",consent:"Accetto che i miei dati siano usati per rispondere alla richiesta (privacy).",day:"al giorno",staff:"per cameriere (3 h)",trip:"per transfer",vehicle:"per veicolo (1 h)",boat2:"per barca, 2 h",boat3:"per barca, 3 h",jetski:"per moto d’acqua (20 min)",nav_events:"Celebrazioni",nav_collection:"La Collezione",nav_how:"Come funziona",nav_faq:"FAQ",sel:"La tua selezione",
+it:{swipe:"Scorri →",hero_ps:"Matrimoni, feste ed eventi aziendali a Villa La Susana, Marbella.",boat8:"per barca, 8 h",door1:"Organizza un evento",door2:"Arricchisci il soggiorno",v1:"30 camere",v2:"Un club privato",v3:"Giardini e piscina",v4:"Marbella",pk_eb:"Pacchetti signature",pk_h2:"Parti da un pacchetto e rendilo tuo.",pk_add:"Aggiungi il pacchetto",pk_in:"Include",consent:"Accetto che i miei dati siano usati per rispondere alla richiesta (privacy).",day:"al giorno",staff:"per cameriere (3 h)",trip:"per transfer",vehicle:"per veicolo (1 h)",boat2:"per barca, 2 h",boat3:"per barca, 3 h",jetski:"per moto d’acqua (20 min)",nav_events:"Celebrazioni",nav_collection:"La Collezione",nav_how:"Come funziona",nav_faq:"FAQ",sel:"La tua selezione",
 h1a:"La tua celebrazione,",h1em:"perfettamente",h1b:"orchestrata",hero_p:"Matrimoni, feste private ed eventi aziendali a Villa La Susana, a Marbella. Un solo team, un solo referente, ogni dettaglio curato.",hero_btn:"Componi il tuo evento",
 intro_eb:"La casa delle celebrazioni",intro_h2:"Pensiamo a tutto noi, tu devi solo goderti il momento.",intro_p1:"Da una cena intima sotto le stelle a un matrimonio per duecento ospiti, ideiamo e coordiniamo ogni momento: la tavola, la musica, l’allestimento, lo staff e le esperienze oltre la villa.",intro_p2:"Scegli ciò che ti ispira, aggiungilo alla tua selezione e inviacela. Ti risponderemo con una proposta su misura.",
 p1h:"Un solo referente",p1p:"Un coordinatore dedicato, dal primo messaggio all’ultimo ospite.",p2h:"Partner selezionati",p2p:"Chef, artisti e squadre di fiducia, scelti per la loro eccellenza.",p3h:"Su misura",p3p:"Nessun pacchetto fisso. Ogni proposta nasce dai tuoi ospiti, dal tuo stile e dal tuo budget.",
@@ -360,7 +410,7 @@ how_eb:"Come funziona",how_h2:"Quattro passi, zero stress.",s1h:"Scegli",s1p:"Ag
 faq_h2:"Buono a sapersi",q1:"Pago qualcosa inviando la selezione?",a1:"No. La selezione è una richiesta di proposta. Confermi solo dopo aver ricevuto e approvato il preventivo dettagliato.",q2:"Perché prezzi «a partire da»?",a2:"Ogni evento è unico. Il prezzo finale dipende da data, numero di ospiti e opzioni scelte.",q3:"Quanti ospiti può accogliere la villa?",q4:"Organizzate eventi fuori dalla villa?",q5:"Quali lingue parlate?",
 empty:"La tua selezione è vuota.",explore:"Scopri la collezione",indfrom:"Indicativo, da",based:"Per {n} ospiti. Solo indicativo: seguirà un preventivo su misura. Niente da pagare ora.",
 guests:"Ospiti",occasion:"Occasione",choose:"Scegli",occ:["Matrimonio","Festa privata","Azienda","Soggiorno in villa","Altro"],dfrom:"Dal",dto:"Al",name:"Nome e cognome",email:"Email",wa:"WhatsApp",wishes:"I tuoi desideri",wishes_ph:"Stile, budget, richieste particolari…",submit:"Richiedi la proposta su misura",thanks:"Grazie",thanks_h:"La tua richiesta è in viaggio.",thanks_p:"Ti risponderemo con una proposta su misura."},
-nl:{boat8:"per boot, 8 u",door1:"Organiseer een evenement",door2:"Verrijk mijn verblijf",v1:"30 kamers",v2:"Een privéclub",v3:"Tuinen & zwembad",v4:"Marbella",pk_eb:"Signature-pakketten",pk_h2:"Begin met een pakket en maak het van u.",pk_add:"Pakket toevoegen",pk_in:"Inclusief",consent:"Ik ga akkoord dat mijn gegevens worden gebruikt voor mijn aanvraag (privacybeleid).",day:"per dag",staff:"per ober (3 u)",trip:"per rit",vehicle:"per voertuig (1 u)",boat2:"per boot, 2 u",boat3:"per boot, 3 u",jetski:"per jetski (20 min)",nav_events:"Feesten",nav_collection:"De Collectie",nav_how:"Hoe het werkt",nav_faq:"FAQ",sel:"Uw selectie",
+nl:{swipe:"Swipe →",hero_ps:"Bruiloften, feesten en bedrijfsevents in Villa La Susana, Marbella.",boat8:"per boot, 8 u",door1:"Organiseer een evenement",door2:"Verrijk mijn verblijf",v1:"30 kamers",v2:"Een privéclub",v3:"Tuinen & zwembad",v4:"Marbella",pk_eb:"Signature-pakketten",pk_h2:"Begin met een pakket en maak het van u.",pk_add:"Pakket toevoegen",pk_in:"Inclusief",consent:"Ik ga akkoord dat mijn gegevens worden gebruikt voor mijn aanvraag (privacybeleid).",day:"per dag",staff:"per ober (3 u)",trip:"per rit",vehicle:"per voertuig (1 u)",boat2:"per boot, 2 u",boat3:"per boot, 3 u",jetski:"per jetski (20 min)",nav_events:"Feesten",nav_collection:"De Collectie",nav_how:"Hoe het werkt",nav_faq:"FAQ",sel:"Uw selectie",
 h1a:"Uw feest,",h1em:"perfect",h1b:"georkestreerd",hero_p:"Bruiloften, privéfeesten en bedrijfsevenementen in Villa La Susana in Marbella. Eén team, één aanspreekpunt, elk detail verzorgd.",hero_btn:"Stel uw evenement samen",
 intro_eb:"Het huis van de feesten",intro_h2:"Wij regelen alles, u hoeft alleen te genieten.",intro_p1:"Van een intiem diner onder de sterren tot een bruiloft met tweehonderd gasten: wij ontwerpen en begeleiden elk moment, van tafel en muziek tot decoratie, personeel en belevenissen buiten de villa.",intro_p2:"Kies wat u inspireert, voeg het toe aan uw selectie en stuur het ons. Wij komen terug met een voorstel op maat.",
 p1h:"Eén aanspreekpunt",p1p:"Een vaste coördinator, van het eerste bericht tot de laatste gast.",p2h:"Geselecteerde partners",p2p:"Chefs, artiesten en teams die we vertrouwen, gekozen om hun klasse.",p3h:"Op maat",p3p:"Geen vaste pakketten. Elk voorstel draait om uw gasten, uw stijl en uw budget.",
@@ -500,7 +550,7 @@ function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll("[data-t]").forEach(el=>el.textContent=t(el.dataset.t));
   const s=document.getElementById("lang");
-  s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}" ${k===lang?"selected":""}>${k.toUpperCase()} · ${v}</option>`).join("");
+  s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}" ${k===lang?"selected":""}>${innerWidth<600?k.toUpperCase():k.toUpperCase()+" · "+v}</option>`).join("");
   renderFilters();renderGrid();renderCart();renderPacks();
 }
 document.getElementById("lang").addEventListener("change",e=>{lang=e.target.value;localStorage.setItem("em_lang",lang);applyLang();});
