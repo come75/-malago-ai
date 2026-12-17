@@ -292,11 +292,84 @@ header .wrap{height:92px}
 @media(min-width:601px) and (max-width:980px){.hero:before{background:linear-gradient(90deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.88) 60%,rgba(255,255,255,.1) 100%)}}
 html{scroll-padding-top:92px}
 @media(max-width:600px){.event h3{font-size:21px!important}.event{padding:34px 20px}html{scroll-padding-top:74px}}
+
+/* v14 : accueil plein soleil */
+.hero{background:#fff;overflow:hidden}
+.hero:before{display:none}
+.hero-img{position:absolute;right:0;top:0;width:min(calc(50% + 110px),calc(100% - 480px));height:100%;object-fit:cover;object-position:60% 60%;background:#7fc0ee;border-radius:0 0 0 140px}
+.hero .wrap{z-index:1}
+.hero h1{max-width:430px;font-size:clamp(32px,3.3vw,46px)!important}
+.hero p{max-width:400px}
+.hero .doors{max-width:430px}
+.vstrip{max-width:420px}
+/* formes arrondies */
+.btn,.cart-btn,.wa{border-radius:999px}
+.lang{border-radius:12px}
+.event,.pack,.gallery div{border-radius:22px}
+.events{gap:14px}
+.event{transition:transform .3s}.event:hover{transform:translateY(-6px)}
+/* composer facon jeu */
+.budget{font-size:18px;color:#22394b;font-weight:400;max-width:440px}
+.path{list-style:none;display:flex;gap:12px;margin:34px 0 10px;flex-wrap:wrap}
+.path li{display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 20px 8px 8px;font-weight:600;font-size:15px;box-shadow:0 6px 18px -12px rgba(13,34,51,.4);transition:.3s}
+.path b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#e3f4fb;color:#007fa8;transition:.3s}
+.path li.ok b{background:#007fa8;color:#fff}
+.filters{position:static;background:none;display:flex;align-items:flex-start;flex-wrap:wrap;gap:18px 10px;margin:22px 0 10px;padding:8px 0}
+.bub{position:relative;width:104px;background:none;border:0;cursor:pointer;font:600 13px/1.25 var(--sans);color:#3b4a55;text-align:center;padding:0}
+.bub .ph{display:block;width:78px;height:78px;margin:0 auto 8px;border-radius:50%;background:#cfe6f2 center/cover;border:3px solid #fff;box-shadow:0 0 0 2px #cfe6f2,0 10px 20px -12px rgba(13,34,51,.5);transition:.3s cubic-bezier(.3,1.6,.5,1)}
+.bub:hover .ph{transform:scale(1.08)}
+.bub.on{color:#007fa8}.bub.on .ph{box-shadow:0 0 0 4px var(--gold),0 14px 24px -12px rgba(0,127,168,.7);transform:scale(1.08)}
+.bub u{position:absolute;top:-4px;right:10px;min-width:24px;height:24px;border-radius:12px;background:#007fa8;color:#fff;font-size:12px;line-height:24px;text-decoration:none;padding:0 6px}
+.bub u[hidden]{display:none}
+.theme-t{display:flex;align-items:baseline;gap:12px;margin:26px 0 18px}
+.theme-t h3{font-size:24px}.theme-t span{color:var(--muted);font-size:15px}
+.card{border-radius:24px;overflow:hidden;cursor:pointer;border:3px solid transparent;box-shadow:0 12px 30px -22px rgba(13,34,51,.5);animation:arrive .5s var(--d,0ms) both cubic-bezier(.2,.9,.3,1.2);user-select:none}
+.card:hover{transform:translateY(-6px)}
+.card:active{transform:scale(.98)}
+.card.in{border-color:var(--gold);background:#f0faff}
+.visual .pic{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s}
+.card:hover .pic{transform:scale(1.07)}
+.visual em{background:rgba(255,255,255,.92);color:var(--ink);text-shadow:none;border-radius:999px;padding:4px 12px;font-weight:600;font-size:12px}
+.pin{position:absolute;right:14px;top:12px;width:44px;height:44px;border-radius:50%;background:#fff;color:#007fa8;display:grid;place-items:center;font-size:26px;font-weight:600;line-height:1;box-shadow:0 8px 18px -8px rgba(0,0,0,.5);transition:.25s}
+.pin:before{content:"+"}
+.card:hover .pin{transform:rotate(90deg)}
+.card.in .pin{background:#007fa8;color:#fff;transform:none;font-size:22px}.card.in .pin:before{content:"✓"}
+.card.pop .pin{animation:pop .5s cubic-bezier(.3,1.8,.5,1)}
+.add{background:#e3f4fb;border-color:#e3f4fb;color:#005f7e}
+.add.in{background:#007fa8;border-color:#007fa8;color:#fff}
+.drawer .add{background:#007fa8;border-color:#007fa8;color:#fff}
+.next{text-align:center;margin-top:34px}
+.bar{position:fixed;left:50%;bottom:20px;z-index:51;display:flex;align-items:center;gap:14px;background:#007fa8;color:#fff;border:0;border-radius:999px;padding:9px 10px 9px 10px;font:600 15px var(--sans);cursor:pointer;box-shadow:0 18px 40px -14px rgba(0,60,90,.8);transform:translate(-50%,140%);opacity:0;visibility:hidden;transition:.4s cubic-bezier(.3,1.4,.5,1);white-space:nowrap}
+.bar.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+.bar b{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#007fa8}
+.bar i{font-style:normal;background:rgba(255,255,255,.18);border-radius:999px;padding:8px 16px}
+.bar.bump b{animation:pop .5s cubic-bezier(.3,1.8,.5,1)}
+button:focus-visible,a:focus-visible{outline:3px solid #0d2233;outline-offset:3px}
+@keyframes arrive{from{opacity:0;transform:translateY(22px) scale(.96)}}
+@keyframes pop{0%{transform:scale(.5)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+@media(min-width:601px) and (max-width:980px){.hero:before{display:none}.hero-img{width:46%;border-radius:0 0 0 80px}.hero h1,.hero p,.hero .doors,.vstrip{max-width:46vw}}
+@media(max-width:600px){
+  .hero{background:#f5f9fb;padding:0 0 40px;display:block}
+  .hero-img{position:static;display:block;width:100%;height:78vw;border-radius:0 0 34px 34px;object-position:60% 55%}
+  .hero h1,.hero p,.hero .doors,.vstrip{max-width:none}
+  .cat-head p.budget{display:block;font-size:16px}
+  .path{flex-wrap:nowrap;gap:8px;margin:20px 0 6px}
+  .path li{flex:1;flex-direction:column;border-radius:18px;padding:10px 6px;font-size:12.5px;line-height:1.25;text-align:center;gap:6px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin:16px -22px 4px;padding:10px 22px 8px;gap:6px;scrollbar-width:none}
+  .bub{flex:0 0 88px;font-size:12px}.bub .ph{width:66px;height:66px}
+  .bub u{right:6px}
+  .theme-t{margin:14px 0}.theme-t h3{font-size:21px}
+  .bar span{overflow:hidden;text-overflow:ellipsis}
+  .bar{left:14px;right:14px;bottom:14px;transform:translate(0,140%);justify-content:space-between;font-size:13px;gap:8px}
+  .bar.on{transform:none}.bar i{padding:8px 12px}
+  .hasbar .wa{bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<div class="proto">Maquette de test v13 — non publiée · aucun envoi réel · textes de Béatrice, chiffres, avis et coordonnées à valider · rouge = à compléter</div>
+<div class="proto">Maquette de test v14 — non publiée · aucun envoi réel · textes de Béatrice, chiffres, avis et coordonnées à valider · rouge = à compléter</div>
 
 <header>
   <div class="wrap">
@@ -316,11 +389,12 @@ html{scroll-padding-top:92px}
 </header>
 
 <section class="hero">
+  <picture><source media="(max-width:600px)" srcset="photos/hero-transats-soleil-tel.jpg"><img class="hero-img" src="photos/hero-transats-soleil.jpg" alt="" fetchpriority="high"></picture>
   <div class="wrap">
     <div class="brand"><img src="photos/logo-couleur.png" alt="Event Málaga"><b>Alfombra Roja</b><span>Coordinación de eventos</span></div>
     <h1 data-t="h1"></h1>
     <p class="long" data-t="hero_p"></p><p class="short" data-t="hero_ps"></p>
-    <div class="doors"><a class="btn solidg" href="#packs" data-t="door1"></a><a class="btn" href="#collection" onclick="filterTo('stay')" data-t="door2"></a></div>
+    <div class="doors"><a class="btn solidg" href="#packs" data-t="door1"></a><a class="btn" href="#themes" onclick="filterTo('stay')" data-t="door2"></a></div>
     <div class="vstrip"><span data-t="v1"></span><i>·</i><span data-t="v2"></span><i>·</i><span data-t="v3"></span><i>·</i><span data-t="v4"></span></div>
   </div>
 </section>
@@ -331,10 +405,10 @@ html{scroll-padding-top:92px}
     <h2 class="big" data-t="ev_h2"></h2>
     <div class="swipe" data-t="swipe"></div>
     <div class="events">
-      <a class="event" href="#collection" style="background-image:url(photos/table-mariage.jpg)"><span>I</span><h3 data-t="ev1h"></h3><p data-t="ev1p"></p></a>
-      <a class="event" href="#collection" style="background-image:url(photos/salle-reception.jpg)"><span>II</span><h3 data-t="ev2h"></h3><p data-t="ev2p"></p></a>
-      <a class="event" href="#collection" style="background-image:url(photos/ecran-audiovisuel.jpg)"><span>III</span><h3 data-t="ev3h"></h3><p data-t="ev3p"></p></a>
-      <a class="event" href="#collection" style="background-image:url(photos/piscine-montagne.jpg)"><span>IV</span><h3 data-t="ev4h"></h3><p data-t="ev4p"></p></a>
+      <a class="event" href="#themes" onclick="filterTo('wedding')" style="background-image:url(photos/table-mariage.jpg)"><span>I</span><h3 data-t="ev1h"></h3><p data-t="ev1p"></p></a>
+      <a class="event" href="#themes" onclick="filterTo('club')" style="background-image:url(photos/salle-reception.jpg)"><span>II</span><h3 data-t="ev2h"></h3><p data-t="ev2p"></p></a>
+      <a class="event" href="#themes" onclick="filterTo('corp')" style="background-image:url(photos/ecran-audiovisuel.jpg)"><span>III</span><h3 data-t="ev3h"></h3><p data-t="ev3p"></p></a>
+      <a class="event" href="#themes" onclick="filterTo('stay')" style="background-image:url(photos/piscine-montagne.jpg)"><span>IV</span><h3 data-t="ev4h"></h3><p data-t="ev4p"></p></a>
     </div>
   </div>
 </section>
@@ -394,10 +468,14 @@ html{scroll-padding-top:92px}
   <div class="wrap">
     <div class="cat-head">
       <div><div class="eyebrow" data-t="col_eb"></div><h2 class="big" data-t="col_h2"></h2></div>
-      <p style="max-width:380px;color:#4f5f6b" data-t="col_p"></p>
+      <p class="budget" data-t="col_p"></p>
     </div>
+    <ol class="path" id="path"><li><b>1</b><span data-t="g1"></span></li><li><b>2</b><span data-t="g2"></span></li><li><b>3</b><span data-t="g3"></span></li></ol>
+    <div id="themes"></div>
     <div class="filters" id="filters"></div>
+    <div class="theme-t" id="themet" aria-live="polite"></div>
     <div class="grid" id="grid"></div>
+    <div class="next" id="next"></div>
   </div>
 </section>
 
@@ -468,6 +546,7 @@ html{scroll-padding-top:92px}
   </div>
 </footer>
 
+<button class="bar" id="bar" onclick="openCart()"><b id="barn"></b><span id="bart"></span><i data-t="see"></i></button>
 <button class="wa" onclick="alert('Maquette : le bouton WhatsApp sera relié au numéro de Béatrice dans la vraie version.')">WhatsApp</button>
 
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
@@ -480,67 +559,67 @@ html{scroll-padding-top:92px}
 <script>
 const LANGS={en:"English",es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",nl:"Nederlands"};
 const T={
-en:{h1:"Your event at Villa La Susana",hero_p:"30 bedrooms, a private club, gardens and a pool in Marbella. Weddings, parties and corporate events, organised from A to Z by Béatrice and her team.",hero_ps:"30 bedrooms, a private club, Marbella. Organised by Béatrice and her team.",intro_eb:"Alfombra Roja",intro_h2:"From your first message to your last guest, one person looks after everything.",intro_p1:"Alfombra Roja organises events at Villa La Susana. Food, music, décor, staff, boat trips: we work with suppliers we know, and you receive one clear, detailed quote.",intro_p2:"Pick what you like below, send us your selection, and we come back with a proposal built for your guests.",p1h:"One contact: Béatrice",p1p:"She knows the villa, its rooms and its rules, and coordinates every supplier.",p2h:"Suppliers we know",p2p:"Chefs, musicians, boats, décor: local professionals we have already worked with.",p3h:"One clear quote",p3p:"Every line detailed. You confirm only when everything suits you.",bea_eb:"Meet Béatrice",bea_h:"“Tell me what you dream of, I’ll take care of the rest.”",bea_p:"I’m Béatrice, founder of Alfombra Roja. I organise events at Villa La Susana: I listen to what you want, then I coordinate every detail so that you can simply enjoy your guests. Write to me, I read every request myself.",bea_cta:"Write to Béatrice",rev_eb:"They celebrated with us",rev_h2:"In their words",st1:"corporate events",st2:"weddings & celebrations",st3:"happy, returning clients",con_eb:"Contact",con_h2:"Let’s talk about your event",con_p:"Send your selection from the collection, or simply write to us.",nav_contact:"Contact",swipe:"Swipe →",boat8:"per boat, 8 h",door1:"Plan an event",door2:"Elevate my stay",v1:"30 bedrooms",v2:"A private club",v3:"Gardens & pool",v4:"Marbella",pk_eb:"Signature packages",pk_h2:"Start from a package, then make it yours.",pk_add:"Add the package",pk_in:"Includes",consent:"I agree that my details are used to answer my request (privacy policy).",day:"per day",staff:"per waiter (3 h)",trip:"per transfer",vehicle:"per vehicle (1 h)",boat2:"per boat, 2 h",boat3:"per boat, 3 h",jetski:"per jet ski (20 min)",nav_events:"Celebrations",nav_collection:"The collection",nav_how:"How it works",nav_faq:"FAQ",sel:"Your selection",
+en:{g1:"Pick a theme",g2:"Tap what you like",g3:"Send your selection",tap:"Tap to choose",picked:"Chosen",see:"See my selection",nsel:"chosen",nextt:"Next theme",ideas:"ideas",h1:"Your event at Villa La Susana",hero_p:"30 bedrooms, a private club, gardens and a pool in Marbella. Weddings, parties and corporate events, organised from A to Z by Béatrice and her team.",hero_ps:"30 bedrooms, a private club, Marbella. Organised by Béatrice and her team.",intro_eb:"Alfombra Roja",intro_h2:"From your first message to your last guest, one person looks after everything.",intro_p1:"Alfombra Roja organises events at Villa La Susana. Food, music, décor, staff, boat trips: we work with suppliers we know, and you receive one clear, detailed quote.",intro_p2:"Pick what you like below, send us your selection, and we come back with a proposal built for your guests.",p1h:"One contact: Béatrice",p1p:"She knows the villa, its rooms and its rules, and coordinates every supplier.",p2h:"Suppliers we know",p2p:"Chefs, musicians, boats, décor: local professionals we have already worked with.",p3h:"One clear quote",p3p:"Every line detailed. You confirm only when everything suits you.",bea_eb:"Meet Béatrice",bea_h:"“Tell me what you dream of, I’ll take care of the rest.”",bea_p:"I’m Béatrice, founder of Alfombra Roja. I organise events at Villa La Susana: I listen to what you want, then I coordinate every detail so that you can simply enjoy your guests. Write to me, I read every request myself.",bea_cta:"Write to Béatrice",rev_eb:"They celebrated with us",rev_h2:"In their words",st1:"corporate events",st2:"weddings & celebrations",st3:"happy, returning clients",con_eb:"Contact",con_h2:"Let’s talk about your event",con_p:"Send your selection from the collection, or simply write to us.",nav_contact:"Contact",swipe:"Swipe →",boat8:"per boat, 8 h",door1:"Plan an event",door2:"Elevate my stay",v1:"30 bedrooms",v2:"A private club",v3:"Gardens & pool",v4:"Marbella",pk_eb:"Signature packages",pk_h2:"Start from a package, then make it yours.",pk_add:"Add the package",pk_in:"Includes",consent:"I agree that my details are used to answer my request (privacy policy).",day:"per day",staff:"per waiter (3 h)",trip:"per transfer",vehicle:"per vehicle (1 h)",boat2:"per boat, 2 h",boat3:"per boat, 3 h",jetski:"per jet ski (20 min)",nav_events:"Celebrations",nav_collection:"The collection",nav_how:"How it works",nav_faq:"FAQ",sel:"Your selection",
 h1a:"Your celebration,",h1em:"flawlessly",h1b:"orchestrated",hero_btn:"Compose your event",
 
 
 ev_eb:"Celebrations",ev_h2:"What are we celebrating?",ev1h:"Weddings",ev1p:"Ceremony, dinner and party in a private setting.",ev2h:"Private parties",ev2p:"Birthdays, anniversaries, hen & stag weekends.",ev3h:"Corporate",ev3p:"Retreats, incentives, launches and gala dinners.",ev4h:"Villa stays",ev4p:"Elevate your holiday with private chefs and experiences.",
-gal_h2:"A setting like no other.",col_eb:"The collection",col_h2:"Compose your event, piece by piece.",col_p:"Prices are indicative starting prices. Your final quote is tailored to your date, your number of guests and your wishes.",
+gal_h2:"A setting like no other.",col_eb:"The collection",col_h2:"Compose your event, piece by piece.",col_p:"To give you an idea of the budget, here are our starting prices.",
 all:"All",from:"From",guest:"per guest",event:"per event",add:"Add to my selection",added:"Added ✓",onprop:"Price on proposal",remove:"Remove",
 how_eb:"How it works",how_h2:"Four steps, no stress.",s1h:"Select",s1p:"Add everything that inspires you to your selection.",s2h:"Send",s2p:"Tell us your dates and number of guests. Nothing to pay at this stage.",s3h:"Receive",s3p:"We send you a detailed, tailored proposal.",s4h:"Enjoy",s4p:"Once you confirm, we orchestrate everything.",
 faq_h2:"Good to know",q1:"Do I pay anything when I send my selection?",a1:"No. Your selection is a request for a proposal. You only confirm once you have received and approved your detailed quote.",q2:"Why “from” prices?",a2:"Every event is unique. The final price depends on the date, the number of guests and the options you choose.",q3:"How many guests can the villa welcome?",q4:"Can you organise events outside the villa?",q5:"Which languages do you speak?",
 empty:"Your selection is empty.",explore:"Explore the collection",indfrom:"Indicative, from",based:"Based on {n} guests. Indicative only: your tailored quote will follow. Nothing to pay now.",
 guests:"Guests",occasion:"Occasion",choose:"Choose",occ:["Wedding","Private party","Corporate","Villa stay","Other"],dfrom:"From",dto:"To",name:"Full name",email:"Email",wa:"WhatsApp",wishes:"Your wishes",wishes_ph:"Style, budget, special requests…",submit:"Request my tailored proposal",thanks:"Thank you",thanks_h:"Your request is on its way.",thanks_p:"We will come back to you with a tailored proposal."},
-es:{h1:"Tu evento en Villa La Susana",hero_p:"30 habitaciones, un club privado, jardines y piscina en Marbella. Bodas, fiestas y eventos de empresa, organizados de principio a fin por Béatrice y su equipo.",hero_ps:"30 habitaciones, un club privado, Marbella. Organizado por Béatrice y su equipo.",intro_eb:"Alfombra Roja",intro_h2:"Desde tu primer mensaje hasta el último invitado, una sola persona se ocupa de todo.",intro_p1:"Alfombra Roja organiza eventos en Villa La Susana. Comida, música, decoración, personal, salidas en barco: trabajamos con proveedores que conocemos y recibes un único presupuesto claro y detallado.",intro_p2:"Elige lo que te guste, envíanos tu selección y te respondemos con una propuesta pensada para tus invitados.",p1h:"Un solo contacto: Béatrice",p1p:"Conoce la villa, sus espacios y sus normas, y coordina a todos los proveedores.",p2h:"Proveedores que conocemos",p2p:"Chefs, músicos, barcos, decoración: profesionales locales con los que ya hemos trabajado.",p3h:"Un presupuesto claro",p3p:"Cada línea detallada. Solo confirmas cuando todo te convence.",bea_eb:"Te presentamos a Béatrice",bea_h:"“Cuéntame lo que sueñas, yo me ocupo del resto.”",bea_p:"Soy Béatrice, fundadora de Alfombra Roja. Organizo eventos en Villa La Susana: escucho lo que quieres y coordino cada detalle para que solo disfrutes de tus invitados. Escríbeme, leo cada solicitud personalmente.",bea_cta:"Escribir a Béatrice",rev_eb:"Celebraron con nosotros",rev_h2:"En sus palabras",st1:"eventos de empresa",st2:"bodas y celebraciones",st3:"clientes satisfechos y fieles",con_eb:"Contacto",con_h2:"Hablemos de tu evento",con_p:"Envía tu selección desde la colección o simplemente escríbenos.",nav_contact:"Contacto",swipe:"Desliza →",boat8:"por barco, 8 h",door1:"Organizar un evento",door2:"Mejorar mi estancia",v1:"30 habitaciones",v2:"Un club privado",v3:"Jardines y piscina",v4:"Marbella",pk_eb:"Paquetes signature",pk_h2:"Parte de un paquete y hazlo tuyo.",pk_add:"Añadir el paquete",pk_in:"Incluye",consent:"Acepto que mis datos se usen para responder a mi solicitud (política de privacidad).",day:"por día",staff:"por camarero (3 h)",trip:"por traslado",vehicle:"por vehículo (1 h)",boat2:"por barco, 2 h",boat3:"por barco, 3 h",jetski:"por moto (20 min)",nav_events:"Celebraciones",nav_collection:"La colección",nav_how:"Cómo funciona",nav_faq:"FAQ",sel:"Tu selección",
+es:{g1:"Elige un tema",g2:"Toca lo que te guste",g3:"Envía tu selección",tap:"Toca para elegir",picked:"Elegido",see:"Ver mi selección",nsel:"en tu selección",nextt:"Siguiente tema",ideas:"ideas",h1:"Tu evento en Villa La Susana",hero_p:"30 habitaciones, un club privado, jardines y piscina en Marbella. Bodas, fiestas y eventos de empresa, organizados de principio a fin por Béatrice y su equipo.",hero_ps:"30 habitaciones, un club privado, Marbella. Organizado por Béatrice y su equipo.",intro_eb:"Alfombra Roja",intro_h2:"Desde tu primer mensaje hasta el último invitado, una sola persona se ocupa de todo.",intro_p1:"Alfombra Roja organiza eventos en Villa La Susana. Comida, música, decoración, personal, salidas en barco: trabajamos con proveedores que conocemos y recibes un único presupuesto claro y detallado.",intro_p2:"Elige lo que te guste, envíanos tu selección y te respondemos con una propuesta pensada para tus invitados.",p1h:"Un solo contacto: Béatrice",p1p:"Conoce la villa, sus espacios y sus normas, y coordina a todos los proveedores.",p2h:"Proveedores que conocemos",p2p:"Chefs, músicos, barcos, decoración: profesionales locales con los que ya hemos trabajado.",p3h:"Un presupuesto claro",p3p:"Cada línea detallada. Solo confirmas cuando todo te convence.",bea_eb:"Te presentamos a Béatrice",bea_h:"“Cuéntame lo que sueñas, yo me ocupo del resto.”",bea_p:"Soy Béatrice, fundadora de Alfombra Roja. Organizo eventos en Villa La Susana: escucho lo que quieres y coordino cada detalle para que solo disfrutes de tus invitados. Escríbeme, leo cada solicitud personalmente.",bea_cta:"Escribir a Béatrice",rev_eb:"Celebraron con nosotros",rev_h2:"En sus palabras",st1:"eventos de empresa",st2:"bodas y celebraciones",st3:"clientes satisfechos y fieles",con_eb:"Contacto",con_h2:"Hablemos de tu evento",con_p:"Envía tu selección desde la colección o simplemente escríbenos.",nav_contact:"Contacto",swipe:"Desliza →",boat8:"por barco, 8 h",door1:"Organizar un evento",door2:"Mejorar mi estancia",v1:"30 habitaciones",v2:"Un club privado",v3:"Jardines y piscina",v4:"Marbella",pk_eb:"Paquetes signature",pk_h2:"Parte de un paquete y hazlo tuyo.",pk_add:"Añadir el paquete",pk_in:"Incluye",consent:"Acepto que mis datos se usen para responder a mi solicitud (política de privacidad).",day:"por día",staff:"por camarero (3 h)",trip:"por traslado",vehicle:"por vehículo (1 h)",boat2:"por barco, 2 h",boat3:"por barco, 3 h",jetski:"por moto (20 min)",nav_events:"Celebraciones",nav_collection:"La colección",nav_how:"Cómo funciona",nav_faq:"FAQ",sel:"Tu selección",
 h1a:"Tu celebración,",h1em:"perfectamente",h1b:"orquestada",hero_btn:"Diseña tu evento",
 
 
 ev_eb:"Celebraciones",ev_h2:"Qué celebramos",ev1h:"Bodas",ev1p:"Ceremonia, cena y fiesta en un entorno privado.",ev2h:"Fiestas privadas",ev2p:"Cumpleaños, aniversarios, despedidas de soltero y soltera.",ev3h:"Empresa",ev3p:"Retiros, incentivos, presentaciones y cenas de gala.",ev4h:"Estancias en la villa",ev4p:"Eleva tus vacaciones con chefs privados y experiencias.",
-gal_h2:"Un entorno único.",col_eb:"La colección",col_h2:"Diseña tu evento, pieza a pieza.",col_p:"Los precios son orientativos, desde. Tu presupuesto final se adapta a la fecha, al número de invitados y a tus deseos.",
+gal_h2:"Un entorno único.",col_eb:"La colección",col_h2:"Diseña tu evento, pieza a pieza.",col_p:"Para que te hagas una idea del presupuesto, estos son nuestros precios desde.",
 all:"Todo",from:"Desde",guest:"por persona",event:"por evento",add:"Añadir a mi selección",added:"Añadido ✓",onprop:"Precio a consultar",remove:"Quitar",
 how_eb:"Cómo funciona",how_h2:"Cuatro pasos, sin estrés.",s1h:"Elige",s1p:"Añade a tu selección todo lo que te inspire.",s2h:"Envía",s2p:"Indícanos fechas y número de invitados. No pagas nada en este momento.",s3h:"Recibe",s3p:"Te enviamos una propuesta detallada y a medida.",s4h:"Disfruta",s4p:"Cuando confirmas, lo organizamos todo.",
 faq_h2:"Bueno saber",q1:"Enviar tu selección no tiene coste",a1:"Tu selección es una solicitud de propuesta. Solo confirmas cuando has recibido y aprobado tu presupuesto detallado.",q2:"Por qué precios «desde»",a2:"Cada evento es único. El precio final depende de la fecha, del número de invitados y de las opciones elegidas.",q3:"Capacidad de la villa",q4:"Eventos fuera de la villa",q5:"Idiomas",
 empty:"Tu selección está vacía.",explore:"Ver la colección",indfrom:"Orientativo, desde",based:"Para {n} invitados. Solo orientativo: recibirás un presupuesto a medida. No pagas nada ahora.",
 guests:"Invitados",occasion:"Ocasión",choose:"Elegir",occ:["Boda","Fiesta privada","Empresa","Estancia en la villa","Otro"],dfrom:"Desde",dto:"Hasta",name:"Nombre y apellidos",email:"Email",wa:"WhatsApp",wishes:"Tus deseos",wishes_ph:"Estilo, presupuesto, peticiones especiales…",submit:"Pedir mi propuesta a medida",thanks:"Gracias",thanks_h:"Tu solicitud está en camino.",thanks_p:"Te responderemos con una propuesta a medida."},
-fr:{h1:"Votre événement à la Villa La Susana",hero_p:"30 chambres, un club privé, des jardins et une piscine à Marbella. Mariages, fêtes et séminaires, organisés de A à Z par Béatrice et son équipe.",hero_ps:"30 chambres, un club privé, Marbella. Organisé par Béatrice et son équipe.",intro_eb:"Alfombra Roja",intro_h2:"De votre premier message au dernier invité, une seule personne s’occupe de tout.",intro_p1:"Alfombra Roja organise des événements à la Villa La Susana. Repas, musique, décoration, personnel, sorties en mer : nous travaillons avec des prestataires que nous connaissons, et vous recevez un seul devis, clair et détaillé.",intro_p2:"Choisissez ce qui vous plaît ci-dessous, envoyez votre sélection, et nous revenons avec une proposition pensée pour vos invités.",p1h:"Un seul contact : Béatrice",p1p:"Elle connaît la villa, ses espaces et ses règles, et coordonne chaque prestataire.",p2h:"Des prestataires que nous connaissons",p2p:"Chefs, musiciens, bateaux, décoration : des professionnels locaux avec qui nous avons déjà travaillé.",p3h:"Un devis clair",p3p:"Chaque ligne détaillée. Vous ne confirmez que lorsque tout vous convient.",bea_eb:"Faites connaissance avec Béatrice",bea_h:"« Dites-moi ce dont vous rêvez, je m’occupe du reste. »",bea_p:"Je suis Béatrice, fondatrice d’Alfombra Roja. J’organise des événements à la Villa La Susana : j’écoute ce que vous voulez, puis je coordonne chaque détail pour que vous n’ayez qu’à profiter de vos invités. Écrivez-moi, je lis chaque demande moi-même.",bea_cta:"Écrire à Béatrice",rev_eb:"Ils ont célébré chez nous",rev_h2:"Avec leurs mots",st1:"événements d’entreprise",st2:"mariages et célébrations",st3:"de clients satisfaits et fidèles",con_eb:"Contact",con_h2:"Parlons de votre événement",con_p:"Envoyez votre sélection depuis la collection, ou écrivez-nous simplement.",nav_contact:"Contact",swipe:"Faites glisser →",boat8:"par bateau, 8 h",door1:"Organiser un événement",door2:"Sublimer mon séjour",v1:"30 chambres",v2:"Un club privé",v3:"Jardins & piscine",v4:"Marbella",pk_eb:"Formules signature",pk_h2:"Partez d’une formule, puis faites-la vôtre.",pk_add:"Ajouter la formule",pk_in:"Comprend",consent:"J’accepte que mes données servent à répondre à ma demande (politique de confidentialité).",day:"par jour",staff:"par serveur (3 h)",trip:"par trajet",vehicle:"par véhicule (1 h)",boat2:"par bateau, 2 h",boat3:"par bateau, 3 h",jetski:"par jet-ski (20 min)",nav_events:"Célébrations",nav_collection:"La collection",nav_how:"Comment ça marche",nav_faq:"FAQ",sel:"Votre sélection",
+fr:{g1:"Choisissez un thème",g2:"Touchez ce qui vous plaît",g3:"Envoyez votre sélection",tap:"Touchez pour choisir",picked:"Choisi",see:"Voir ma sélection",nsel:"dans ma sélection",nextt:"Thème suivant",ideas:"idées",h1:"Votre événement à la Villa La Susana",hero_p:"30 chambres, un club privé, des jardins et une piscine à Marbella. Mariages, fêtes et séminaires, organisés de A à Z par Béatrice et son équipe.",hero_ps:"30 chambres, un club privé, Marbella. Organisé par Béatrice et son équipe.",intro_eb:"Alfombra Roja",intro_h2:"De votre premier message au dernier invité, une seule personne s’occupe de tout.",intro_p1:"Alfombra Roja organise des événements à la Villa La Susana. Repas, musique, décoration, personnel, sorties en mer : nous travaillons avec des prestataires que nous connaissons, et vous recevez un seul devis, clair et détaillé.",intro_p2:"Choisissez ce qui vous plaît ci-dessous, envoyez votre sélection, et nous revenons avec une proposition pensée pour vos invités.",p1h:"Un seul contact : Béatrice",p1p:"Elle connaît la villa, ses espaces et ses règles, et coordonne chaque prestataire.",p2h:"Des prestataires que nous connaissons",p2p:"Chefs, musiciens, bateaux, décoration : des professionnels locaux avec qui nous avons déjà travaillé.",p3h:"Un devis clair",p3p:"Chaque ligne détaillée. Vous ne confirmez que lorsque tout vous convient.",bea_eb:"Faites connaissance avec Béatrice",bea_h:"« Dites-moi ce dont vous rêvez, je m’occupe du reste. »",bea_p:"Je suis Béatrice, fondatrice d’Alfombra Roja. J’organise des événements à la Villa La Susana : j’écoute ce que vous voulez, puis je coordonne chaque détail pour que vous n’ayez qu’à profiter de vos invités. Écrivez-moi, je lis chaque demande moi-même.",bea_cta:"Écrire à Béatrice",rev_eb:"Ils ont célébré chez nous",rev_h2:"Avec leurs mots",st1:"événements d’entreprise",st2:"mariages et célébrations",st3:"de clients satisfaits et fidèles",con_eb:"Contact",con_h2:"Parlons de votre événement",con_p:"Envoyez votre sélection depuis la collection, ou écrivez-nous simplement.",nav_contact:"Contact",swipe:"Faites glisser →",boat8:"par bateau, 8 h",door1:"Organiser un événement",door2:"Sublimer mon séjour",v1:"30 chambres",v2:"Un club privé",v3:"Jardins & piscine",v4:"Marbella",pk_eb:"Formules signature",pk_h2:"Partez d’une formule, puis faites-la vôtre.",pk_add:"Ajouter la formule",pk_in:"Comprend",consent:"J’accepte que mes données servent à répondre à ma demande (politique de confidentialité).",day:"par jour",staff:"par serveur (3 h)",trip:"par trajet",vehicle:"par véhicule (1 h)",boat2:"par bateau, 2 h",boat3:"par bateau, 3 h",jetski:"par jet-ski (20 min)",nav_events:"Célébrations",nav_collection:"La collection",nav_how:"Comment ça marche",nav_faq:"FAQ",sel:"Votre sélection",
 h1a:"Votre célébration,",h1em:"parfaitement",h1b:"orchestrée",hero_btn:"Composer votre événement",
 
 
 ev_eb:"Célébrations",ev_h2:"Que célébrons-nous ?",ev1h:"Mariages",ev1p:"Cérémonie, dîner et fête dans un cadre privé.",ev2h:"Fêtes privées",ev2p:"Anniversaires, EVJF et EVG.",ev3h:"Entreprises",ev3p:"Séminaires, incentives, lancements et dîners de gala.",ev4h:"Séjours en villa",ev4p:"Sublimez vos vacances avec chefs privés et expériences.",
-gal_h2:"Un cadre unique.",col_eb:"La collection",col_h2:"Composez votre événement, pièce par pièce.",col_p:"Les prix sont indicatifs, à partir de. Votre devis final est adapté à votre date, à votre nombre d’invités et à vos envies.",
+gal_h2:"Un cadre unique.",col_eb:"La collection",col_h2:"Composez votre événement, pièce par pièce.",col_p:"Pour vous faire une idée du budget, voici nos prix de départ.",
 all:"Tout",from:"À partir de",guest:"par personne",event:"par événement",add:"Ajouter à ma sélection",added:"Ajouté ✓",onprop:"Prix sur proposition",remove:"Retirer",
 how_eb:"Comment ça marche",how_h2:"Quatre étapes, zéro stress.",s1h:"Choisissez",s1p:"Ajoutez à votre sélection tout ce qui vous inspire.",s2h:"Envoyez",s2p:"Indiquez vos dates et votre nombre d’invités. Rien à payer à ce stade.",s3h:"Recevez",s3p:"Nous vous envoyons une proposition détaillée et sur mesure.",s4h:"Profitez",s4p:"Dès votre confirmation, nous orchestrons tout.",
 faq_h2:"Bon à savoir",q1:"Dois-je payer en envoyant ma sélection ?",a1:"Non. Votre sélection est une demande de proposition. Vous ne confirmez qu’après avoir reçu et validé votre devis détaillé.",q2:"Pourquoi des prix « à partir de » ?",a2:"Chaque événement est unique. Le prix final dépend de la date, du nombre d’invités et des options choisies.",q3:"Combien d’invités la villa peut-elle accueillir ?",q4:"Organisez-vous des événements hors de la villa ?",q5:"Quelles langues parlez-vous ?",
 empty:"Votre sélection est vide.",explore:"Découvrir la collection",indfrom:"Indicatif, à partir de",based:"Pour {n} invités. Indicatif : votre devis sur mesure suivra. Rien à payer maintenant.",
 guests:"Invités",occasion:"Occasion",choose:"Choisir",occ:["Mariage","Fête privée","Entreprise","Séjour en villa","Autre"],dfrom:"Du",dto:"Au",name:"Nom complet",email:"E-mail",wa:"WhatsApp",wishes:"Vos envies",wishes_ph:"Style, budget, demandes particulières…",submit:"Demander ma proposition sur mesure",thanks:"Merci",thanks_h:"Votre demande est en route.",thanks_p:"Nous revenons vers vous avec une proposition sur mesure."},
-de:{h1:"Ihr Event in der Villa La Susana",hero_p:"30 Zimmer, ein Privatclub, Gärten und Pool in Marbella. Hochzeiten, Feiern und Firmenevents, von A bis Z organisiert von Béatrice und ihrem Team.",hero_ps:"30 Zimmer, ein Privatclub, Marbella. Organisiert von Béatrice und ihrem Team.",intro_eb:"Alfombra Roja",intro_h2:"Von Ihrer ersten Nachricht bis zum letzten Gast kümmert sich eine Person um alles.",intro_p1:"Alfombra Roja organisiert Events in der Villa La Susana. Essen, Musik, Dekoration, Personal, Bootsausflüge: Wir arbeiten mit Partnern, die wir kennen, und Sie erhalten ein klares, detailliertes Angebot.",intro_p2:"Wählen Sie unten, was Ihnen gefällt, senden Sie Ihre Auswahl, und wir antworten mit einem Vorschlag für Ihre Gäste.",p1h:"Ein Kontakt: Béatrice",p1p:"Sie kennt die Villa, ihre Räume und Regeln und koordiniert alle Partner.",p2h:"Partner, die wir kennen",p2p:"Köche, Musiker, Boote, Dekoration: lokale Profis, mit denen wir schon gearbeitet haben.",p3h:"Ein klares Angebot",p3p:"Jede Position im Detail. Sie bestätigen erst, wenn alles passt.",bea_eb:"Lernen Sie Béatrice kennen",bea_h:"„Erzählen Sie mir Ihren Traum, ich kümmere mich um den Rest.“",bea_p:"Ich bin Béatrice, Gründerin von Alfombra Roja. Ich organisiere Events in der Villa La Susana: Ich höre zu, was Sie möchten, und koordiniere jedes Detail, damit Sie Ihre Gäste genießen können. Schreiben Sie mir, ich lese jede Anfrage selbst.",bea_cta:"Béatrice schreiben",rev_eb:"Sie haben bei uns gefeiert",rev_h2:"In ihren Worten",st1:"Firmenevents",st2:"Hochzeiten & Feiern",st3:"zufriedene Stammkunden",con_eb:"Kontakt",con_h2:"Sprechen wir über Ihr Event",con_p:"Senden Sie Ihre Auswahl aus der Kollektion oder schreiben Sie uns einfach.",nav_contact:"Kontakt",swipe:"Wischen →",boat8:"pro Boot, 8 Std.",door1:"Event planen",door2:"Aufenthalt veredeln",v1:"30 Zimmer",v2:"Ein Privatclub",v3:"Gärten & Pool",v4:"Marbella",pk_eb:"Signature-Pakete",pk_h2:"Starten Sie mit einem Paket und machen Sie es zu Ihrem.",pk_add:"Paket hinzufügen",pk_in:"Enthält",consent:"Ich stimme zu, dass meine Daten zur Beantwortung meiner Anfrage genutzt werden (Datenschutz).",day:"pro Tag",staff:"pro Kellner (3 Std.)",trip:"pro Transfer",vehicle:"pro Fahrzeug (1 Std.)",boat2:"pro Boot, 2 Std.",boat3:"pro Boot, 3 Std.",jetski:"pro Jetski (20 Min.)",nav_events:"Anlässe",nav_collection:"Die Kollektion",nav_how:"So funktioniert’s",nav_faq:"FAQ",sel:"Ihre Auswahl",
+de:{g1:"Thema wählen",g2:"Antippen, was gefällt",g3:"Auswahl senden",tap:"Zum Wählen antippen",picked:"Gewählt",see:"Meine Auswahl",nsel:"gewählt",nextt:"Nächstes Thema",ideas:"Ideen",h1:"Ihr Event in der Villa La Susana",hero_p:"30 Zimmer, ein Privatclub, Gärten und Pool in Marbella. Hochzeiten, Feiern und Firmenevents, von A bis Z organisiert von Béatrice und ihrem Team.",hero_ps:"30 Zimmer, ein Privatclub, Marbella. Organisiert von Béatrice und ihrem Team.",intro_eb:"Alfombra Roja",intro_h2:"Von Ihrer ersten Nachricht bis zum letzten Gast kümmert sich eine Person um alles.",intro_p1:"Alfombra Roja organisiert Events in der Villa La Susana. Essen, Musik, Dekoration, Personal, Bootsausflüge: Wir arbeiten mit Partnern, die wir kennen, und Sie erhalten ein klares, detailliertes Angebot.",intro_p2:"Wählen Sie unten, was Ihnen gefällt, senden Sie Ihre Auswahl, und wir antworten mit einem Vorschlag für Ihre Gäste.",p1h:"Ein Kontakt: Béatrice",p1p:"Sie kennt die Villa, ihre Räume und Regeln und koordiniert alle Partner.",p2h:"Partner, die wir kennen",p2p:"Köche, Musiker, Boote, Dekoration: lokale Profis, mit denen wir schon gearbeitet haben.",p3h:"Ein klares Angebot",p3p:"Jede Position im Detail. Sie bestätigen erst, wenn alles passt.",bea_eb:"Lernen Sie Béatrice kennen",bea_h:"„Erzählen Sie mir Ihren Traum, ich kümmere mich um den Rest.“",bea_p:"Ich bin Béatrice, Gründerin von Alfombra Roja. Ich organisiere Events in der Villa La Susana: Ich höre zu, was Sie möchten, und koordiniere jedes Detail, damit Sie Ihre Gäste genießen können. Schreiben Sie mir, ich lese jede Anfrage selbst.",bea_cta:"Béatrice schreiben",rev_eb:"Sie haben bei uns gefeiert",rev_h2:"In ihren Worten",st1:"Firmenevents",st2:"Hochzeiten & Feiern",st3:"zufriedene Stammkunden",con_eb:"Kontakt",con_h2:"Sprechen wir über Ihr Event",con_p:"Senden Sie Ihre Auswahl aus der Kollektion oder schreiben Sie uns einfach.",nav_contact:"Kontakt",swipe:"Wischen →",boat8:"pro Boot, 8 Std.",door1:"Event planen",door2:"Aufenthalt veredeln",v1:"30 Zimmer",v2:"Ein Privatclub",v3:"Gärten & Pool",v4:"Marbella",pk_eb:"Signature-Pakete",pk_h2:"Starten Sie mit einem Paket und machen Sie es zu Ihrem.",pk_add:"Paket hinzufügen",pk_in:"Enthält",consent:"Ich stimme zu, dass meine Daten zur Beantwortung meiner Anfrage genutzt werden (Datenschutz).",day:"pro Tag",staff:"pro Kellner (3 Std.)",trip:"pro Transfer",vehicle:"pro Fahrzeug (1 Std.)",boat2:"pro Boot, 2 Std.",boat3:"pro Boot, 3 Std.",jetski:"pro Jetski (20 Min.)",nav_events:"Anlässe",nav_collection:"Die Kollektion",nav_how:"So funktioniert’s",nav_faq:"FAQ",sel:"Ihre Auswahl",
 h1a:"Ihr Fest,",h1em:"perfekt",h1b:"inszeniert",hero_btn:"Event zusammenstellen",
 
 
 ev_eb:"Anlässe",ev_h2:"Was feiern wir?",ev1h:"Hochzeiten",ev1p:"Zeremonie, Dinner und Party im privaten Rahmen.",ev2h:"Private Feiern",ev2p:"Geburtstage, Jubiläen, Junggesellenabschiede.",ev3h:"Firmenevents",ev3p:"Retreats, Incentives, Launches und Galadinner.",ev4h:"Villa-Aufenthalte",ev4p:"Bereichern Sie Ihren Urlaub mit Privatkoch und Erlebnissen.",
-gal_h2:"Ein einzigartiger Ort.",col_eb:"Die Kollektion",col_h2:"Stellen Sie Ihr Event Stück für Stück zusammen.",col_p:"Die Preise sind unverbindliche Ab-Preise. Ihr Angebot richtet sich nach Datum, Gästezahl und Wünschen.",
+gal_h2:"Ein einzigartiger Ort.",col_eb:"Die Kollektion",col_h2:"Stellen Sie Ihr Event Stück für Stück zusammen.",col_p:"Damit Sie eine Vorstellung vom Budget haben: hier unsere Ab-Preise.",
 all:"Alle",from:"Ab",guest:"pro Person",event:"pro Event",add:"Zur Auswahl hinzufügen",added:"Hinzugefügt ✓",onprop:"Preis auf Anfrage",remove:"Entfernen",
 how_eb:"So funktioniert’s",how_h2:"Vier Schritte, kein Stress.",s1h:"Auswählen",s1p:"Fügen Sie alles hinzu, was Sie inspiriert.",s2h:"Senden",s2p:"Nennen Sie uns Daten und Gästezahl. Noch nichts zu bezahlen.",s3h:"Erhalten",s3p:"Wir senden Ihnen ein detailliertes, individuelles Angebot.",s4h:"Genießen",s4p:"Nach Ihrer Bestätigung organisieren wir alles.",
 faq_h2:"Gut zu wissen",q1:"Zahle ich etwas, wenn ich meine Auswahl sende?",a1:"Nein. Ihre Auswahl ist eine Angebotsanfrage. Sie bestätigen erst, wenn Sie Ihr detailliertes Angebot erhalten und angenommen haben.",q2:"Warum Ab-Preise?",a2:"Jedes Event ist einzigartig. Der Endpreis hängt von Datum, Gästezahl und gewählten Optionen ab.",q3:"Wie viele Gäste kann die Villa empfangen?",q4:"Organisieren Sie auch Events außerhalb der Villa?",q5:"Welche Sprachen sprechen Sie?",
 empty:"Ihre Auswahl ist leer.",explore:"Kollektion entdecken",indfrom:"Unverbindlich, ab",based:"Für {n} Gäste. Unverbindlich: Ihr individuelles Angebot folgt. Jetzt nichts zu bezahlen.",
 guests:"Gäste",occasion:"Anlass",choose:"Wählen",occ:["Hochzeit","Private Feier","Firmenevent","Villa-Aufenthalt","Sonstiges"],dfrom:"Von",dto:"Bis",name:"Vollständiger Name",email:"E-Mail",wa:"WhatsApp",wishes:"Ihre Wünsche",wishes_ph:"Stil, Budget, besondere Wünsche…",submit:"Individuelles Angebot anfragen",thanks:"Vielen Dank",thanks_h:"Ihre Anfrage ist unterwegs.",thanks_p:"Wir melden uns mit einem individuellen Angebot."},
-it:{h1:"Il tuo evento a Villa La Susana",hero_p:"30 camere, un club privato, giardini e piscina a Marbella. Matrimoni, feste ed eventi aziendali, organizzati dalla A alla Z da Béatrice e dal suo team.",hero_ps:"30 camere, un club privato, Marbella. Organizzato da Béatrice e dal suo team.",intro_eb:"Alfombra Roja",intro_h2:"Dal primo messaggio all’ultimo ospite, una sola persona si occupa di tutto.",intro_p1:"Alfombra Roja organizza eventi a Villa La Susana. Cibo, musica, allestimenti, personale, uscite in barca: lavoriamo con fornitori che conosciamo e ricevi un unico preventivo chiaro e dettagliato.",intro_p2:"Scegli ciò che ti piace qui sotto, inviaci la selezione e ti rispondiamo con una proposta pensata per i tuoi ospiti.",p1h:"Un solo contatto: Béatrice",p1p:"Conosce la villa, i suoi spazi e le sue regole, e coordina ogni fornitore.",p2h:"Fornitori che conosciamo",p2p:"Chef, musicisti, barche, allestimenti: professionisti locali con cui abbiamo già lavorato.",p3h:"Un preventivo chiaro",p3p:"Ogni voce dettagliata. Confermi solo quando tutto ti convince.",bea_eb:"Ecco Béatrice",bea_h:"“Raccontami cosa sogni, al resto penso io.”",bea_p:"Sono Béatrice, fondatrice di Alfombra Roja. Organizzo eventi a Villa La Susana: ascolto ciò che desideri e coordino ogni dettaglio perché tu possa goderti i tuoi ospiti. Scrivimi, leggo ogni richiesta personalmente.",bea_cta:"Scrivi a Béatrice",rev_eb:"Hanno festeggiato con noi",rev_h2:"Con le loro parole",st1:"eventi aziendali",st2:"matrimoni e feste",st3:"clienti soddisfatti e fedeli",con_eb:"Contatti",con_h2:"Parliamo del tuo evento",con_p:"Invia la tua selezione dalla collezione o scrivici semplicemente.",nav_contact:"Contatti",swipe:"Scorri →",boat8:"per barca, 8 h",door1:"Organizza un evento",door2:"Arricchisci il soggiorno",v1:"30 camere",v2:"Un club privato",v3:"Giardini e piscina",v4:"Marbella",pk_eb:"Pacchetti signature",pk_h2:"Parti da un pacchetto e rendilo tuo.",pk_add:"Aggiungi il pacchetto",pk_in:"Include",consent:"Accetto che i miei dati siano usati per rispondere alla richiesta (privacy).",day:"al giorno",staff:"per cameriere (3 h)",trip:"per transfer",vehicle:"per veicolo (1 h)",boat2:"per barca, 2 h",boat3:"per barca, 3 h",jetski:"per moto d’acqua (20 min)",nav_events:"Celebrazioni",nav_collection:"La collezione",nav_how:"Come funziona",nav_faq:"FAQ",sel:"La tua selezione",
+it:{g1:"Scegli un tema",g2:"Tocca ciò che ti piace",g3:"Invia la selezione",tap:"Tocca per scegliere",picked:"Scelto",see:"Vedi la selezione",nsel:"nella selezione",nextt:"Tema successivo",ideas:"idee",h1:"Il tuo evento a Villa La Susana",hero_p:"30 camere, un club privato, giardini e piscina a Marbella. Matrimoni, feste ed eventi aziendali, organizzati dalla A alla Z da Béatrice e dal suo team.",hero_ps:"30 camere, un club privato, Marbella. Organizzato da Béatrice e dal suo team.",intro_eb:"Alfombra Roja",intro_h2:"Dal primo messaggio all’ultimo ospite, una sola persona si occupa di tutto.",intro_p1:"Alfombra Roja organizza eventi a Villa La Susana. Cibo, musica, allestimenti, personale, uscite in barca: lavoriamo con fornitori che conosciamo e ricevi un unico preventivo chiaro e dettagliato.",intro_p2:"Scegli ciò che ti piace qui sotto, inviaci la selezione e ti rispondiamo con una proposta pensata per i tuoi ospiti.",p1h:"Un solo contatto: Béatrice",p1p:"Conosce la villa, i suoi spazi e le sue regole, e coordina ogni fornitore.",p2h:"Fornitori che conosciamo",p2p:"Chef, musicisti, barche, allestimenti: professionisti locali con cui abbiamo già lavorato.",p3h:"Un preventivo chiaro",p3p:"Ogni voce dettagliata. Confermi solo quando tutto ti convince.",bea_eb:"Ecco Béatrice",bea_h:"“Raccontami cosa sogni, al resto penso io.”",bea_p:"Sono Béatrice, fondatrice di Alfombra Roja. Organizzo eventi a Villa La Susana: ascolto ciò che desideri e coordino ogni dettaglio perché tu possa goderti i tuoi ospiti. Scrivimi, leggo ogni richiesta personalmente.",bea_cta:"Scrivi a Béatrice",rev_eb:"Hanno festeggiato con noi",rev_h2:"Con le loro parole",st1:"eventi aziendali",st2:"matrimoni e feste",st3:"clienti soddisfatti e fedeli",con_eb:"Contatti",con_h2:"Parliamo del tuo evento",con_p:"Invia la tua selezione dalla collezione o scrivici semplicemente.",nav_contact:"Contatti",swipe:"Scorri →",boat8:"per barca, 8 h",door1:"Organizza un evento",door2:"Arricchisci il soggiorno",v1:"30 camere",v2:"Un club privato",v3:"Giardini e piscina",v4:"Marbella",pk_eb:"Pacchetti signature",pk_h2:"Parti da un pacchetto e rendilo tuo.",pk_add:"Aggiungi il pacchetto",pk_in:"Include",consent:"Accetto che i miei dati siano usati per rispondere alla richiesta (privacy).",day:"al giorno",staff:"per cameriere (3 h)",trip:"per transfer",vehicle:"per veicolo (1 h)",boat2:"per barca, 2 h",boat3:"per barca, 3 h",jetski:"per moto d’acqua (20 min)",nav_events:"Celebrazioni",nav_collection:"La collezione",nav_how:"Come funziona",nav_faq:"FAQ",sel:"La tua selezione",
 h1a:"La tua celebrazione,",h1em:"perfettamente",h1b:"orchestrata",hero_btn:"Componi il tuo evento",
 
 
 ev_eb:"Celebrazioni",ev_h2:"Cosa festeggiamo?",ev1h:"Matrimoni",ev1p:"Cerimonia, cena e festa in un contesto privato.",ev2h:"Feste private",ev2p:"Compleanni, anniversari, addii al celibato e al nubilato.",ev3h:"Aziende",ev3p:"Ritiri, incentive, lanci e cene di gala.",ev4h:"Soggiorni in villa",ev4p:"Arricchisci la vacanza con chef privati ed esperienze.",
-gal_h2:"Una cornice unica.",col_eb:"La collezione",col_h2:"Componi il tuo evento, pezzo per pezzo.",col_p:"I prezzi sono indicativi, a partire da. Il preventivo finale dipende dalla data, dal numero di ospiti e dai tuoi desideri.",
+gal_h2:"Una cornice unica.",col_eb:"La collezione",col_h2:"Componi il tuo evento, pezzo per pezzo.",col_p:"Per farti un’idea del budget, ecco i nostri prezzi di partenza.",
 all:"Tutto",from:"Da",guest:"a persona",event:"a evento",add:"Aggiungi alla selezione",added:"Aggiunto ✓",onprop:"Prezzo su richiesta",remove:"Rimuovi",
 how_eb:"Come funziona",how_h2:"Quattro passi, zero stress.",s1h:"Scegli",s1p:"Aggiungi alla selezione tutto ciò che ti ispira.",s2h:"Invia",s2p:"Indicaci date e numero di ospiti. Niente da pagare ora.",s3h:"Ricevi",s3p:"Ti inviamo una proposta dettagliata e su misura.",s4h:"Goditi",s4p:"Dopo la tua conferma, organizziamo tutto.",
 faq_h2:"Buono a sapersi",q1:"Pago qualcosa inviando la selezione?",a1:"No. La selezione è una richiesta di proposta. Confermi solo dopo aver ricevuto e approvato il preventivo dettagliato.",q2:"Perché prezzi «a partire da»?",a2:"Ogni evento è unico. Il prezzo finale dipende da data, numero di ospiti e opzioni scelte.",q3:"Quanti ospiti può accogliere la villa?",q4:"Organizzate eventi fuori dalla villa?",q5:"Quali lingue parlate?",
 empty:"La tua selezione è vuota.",explore:"Scopri la collezione",indfrom:"Indicativo, da",based:"Per {n} ospiti. Solo indicativo: seguirà un preventivo su misura. Niente da pagare ora.",
 guests:"Ospiti",occasion:"Occasione",choose:"Scegli",occ:["Matrimonio","Festa privata","Azienda","Soggiorno in villa","Altro"],dfrom:"Dal",dto:"Al",name:"Nome e cognome",email:"Email",wa:"WhatsApp",wishes:"I tuoi desideri",wishes_ph:"Stile, budget, richieste particolari…",submit:"Richiedi la proposta su misura",thanks:"Grazie",thanks_h:"La tua richiesta è in viaggio.",thanks_p:"Ti risponderemo con una proposta su misura."},
-nl:{h1:"Uw evenement in Villa La Susana",hero_p:"30 kamers, een privéclub, tuinen en een zwembad in Marbella. Bruiloften, feesten en bedrijfsevents, van A tot Z georganiseerd door Béatrice en haar team.",hero_ps:"30 kamers, een privéclub, Marbella. Georganiseerd door Béatrice en haar team.",intro_eb:"Alfombra Roja",intro_h2:"Van uw eerste bericht tot de laatste gast regelt één persoon alles.",intro_p1:"Alfombra Roja organiseert evenementen in Villa La Susana. Eten, muziek, decoratie, personeel, boottochten: wij werken met leveranciers die we kennen en u ontvangt één duidelijke, gedetailleerde offerte.",intro_p2:"Kies hieronder wat u bevalt, stuur uw selectie en wij komen terug met een voorstel voor uw gasten.",p1h:"Eén contactpersoon: Béatrice",p1p:"Zij kent de villa, haar ruimtes en regels, en coördineert elke leverancier.",p2h:"Leveranciers die we kennen",p2p:"Chefs, muzikanten, boten, decoratie: lokale professionals met wie we al hebben gewerkt.",p3h:"Eén duidelijke offerte",p3p:"Elke regel gedetailleerd. U bevestigt pas als alles klopt.",bea_eb:"Maak kennis met Béatrice",bea_h:"“Vertel me waar u van droomt, ik regel de rest.”",bea_p:"Ik ben Béatrice, oprichter van Alfombra Roja. Ik organiseer evenementen in Villa La Susana: ik luister naar wat u wilt en coördineer elk detail, zodat u alleen van uw gasten hoeft te genieten. Schrijf me, ik lees elke aanvraag zelf.",bea_cta:"Schrijf Béatrice",rev_eb:"Zij vierden bij ons",rev_h2:"In hun woorden",st1:"bedrijfsevents",st2:"bruiloften & feesten",st3:"tevreden, terugkerende klanten",con_eb:"Contact",con_h2:"Laten we het over uw evenement hebben",con_p:"Stuur uw selectie uit de collectie of schrijf ons gewoon.",nav_contact:"Contact",swipe:"Swipe →",boat8:"per boot, 8 u",door1:"Organiseer een evenement",door2:"Verrijk mijn verblijf",v1:"30 kamers",v2:"Een privéclub",v3:"Tuinen & zwembad",v4:"Marbella",pk_eb:"Signature-pakketten",pk_h2:"Begin met een pakket en maak het van u.",pk_add:"Pakket toevoegen",pk_in:"Inclusief",consent:"Ik ga akkoord dat mijn gegevens worden gebruikt voor mijn aanvraag (privacybeleid).",day:"per dag",staff:"per ober (3 u)",trip:"per rit",vehicle:"per voertuig (1 u)",boat2:"per boot, 2 u",boat3:"per boot, 3 u",jetski:"per jetski (20 min)",nav_events:"Feesten",nav_collection:"De collectie",nav_how:"Hoe het werkt",nav_faq:"FAQ",sel:"Uw selectie",
+nl:{g1:"Kies een thema",g2:"Tik aan wat u leuk vindt",g3:"Verstuur uw selectie",tap:"Tik om te kiezen",picked:"Gekozen",see:"Mijn selectie",nsel:"gekozen",nextt:"Volgend thema",ideas:"ideeën",h1:"Uw evenement in Villa La Susana",hero_p:"30 kamers, een privéclub, tuinen en een zwembad in Marbella. Bruiloften, feesten en bedrijfsevents, van A tot Z georganiseerd door Béatrice en haar team.",hero_ps:"30 kamers, een privéclub, Marbella. Georganiseerd door Béatrice en haar team.",intro_eb:"Alfombra Roja",intro_h2:"Van uw eerste bericht tot de laatste gast regelt één persoon alles.",intro_p1:"Alfombra Roja organiseert evenementen in Villa La Susana. Eten, muziek, decoratie, personeel, boottochten: wij werken met leveranciers die we kennen en u ontvangt één duidelijke, gedetailleerde offerte.",intro_p2:"Kies hieronder wat u bevalt, stuur uw selectie en wij komen terug met een voorstel voor uw gasten.",p1h:"Eén contactpersoon: Béatrice",p1p:"Zij kent de villa, haar ruimtes en regels, en coördineert elke leverancier.",p2h:"Leveranciers die we kennen",p2p:"Chefs, muzikanten, boten, decoratie: lokale professionals met wie we al hebben gewerkt.",p3h:"Eén duidelijke offerte",p3p:"Elke regel gedetailleerd. U bevestigt pas als alles klopt.",bea_eb:"Maak kennis met Béatrice",bea_h:"“Vertel me waar u van droomt, ik regel de rest.”",bea_p:"Ik ben Béatrice, oprichter van Alfombra Roja. Ik organiseer evenementen in Villa La Susana: ik luister naar wat u wilt en coördineer elk detail, zodat u alleen van uw gasten hoeft te genieten. Schrijf me, ik lees elke aanvraag zelf.",bea_cta:"Schrijf Béatrice",rev_eb:"Zij vierden bij ons",rev_h2:"In hun woorden",st1:"bedrijfsevents",st2:"bruiloften & feesten",st3:"tevreden, terugkerende klanten",con_eb:"Contact",con_h2:"Laten we het over uw evenement hebben",con_p:"Stuur uw selectie uit de collectie of schrijf ons gewoon.",nav_contact:"Contact",swipe:"Swipe →",boat8:"per boot, 8 u",door1:"Organiseer een evenement",door2:"Verrijk mijn verblijf",v1:"30 kamers",v2:"Een privéclub",v3:"Tuinen & zwembad",v4:"Marbella",pk_eb:"Signature-pakketten",pk_h2:"Begin met een pakket en maak het van u.",pk_add:"Pakket toevoegen",pk_in:"Inclusief",consent:"Ik ga akkoord dat mijn gegevens worden gebruikt voor mijn aanvraag (privacybeleid).",day:"per dag",staff:"per ober (3 u)",trip:"per rit",vehicle:"per voertuig (1 u)",boat2:"per boot, 2 u",boat3:"per boot, 3 u",jetski:"per jetski (20 min)",nav_events:"Feesten",nav_collection:"De collectie",nav_how:"Hoe het werkt",nav_faq:"FAQ",sel:"Uw selectie",
 h1a:"Uw feest,",h1em:"perfect",h1b:"georkestreerd",hero_btn:"Stel uw evenement samen",
 
 
 ev_eb:"Feesten",ev_h2:"Wat vieren we?",ev1h:"Bruiloften",ev1p:"Ceremonie, diner en feest in een privésetting.",ev2h:"Privéfeesten",ev2p:"Verjaardagen, jubilea, vrijgezellenfeesten.",ev3h:"Bedrijven",ev3p:"Retreats, incentives, lanceringen en galadiners.",ev4h:"Villaverblijf",ev4p:"Maak uw vakantie bijzonder met privéchefs en belevenissen.",
-gal_h2:"Een unieke omgeving.",col_eb:"De collectie",col_h2:"Stel uw evenement stap voor stap samen.",col_p:"Prijzen zijn indicatieve vanafprijzen. Uw offerte hangt af van datum, aantal gasten en wensen.",
+gal_h2:"Een unieke omgeving.",col_eb:"De collectie",col_h2:"Stel uw evenement stap voor stap samen.",col_p:"Voor een idee van het budget: dit zijn onze vanafprijzen.",
 all:"Alles",from:"Vanaf",guest:"per persoon",event:"per evenement",add:"Toevoegen aan selectie",added:"Toegevoegd ✓",onprop:"Prijs op aanvraag",remove:"Verwijderen",
 how_eb:"Hoe het werkt",how_h2:"Vier stappen, geen stress.",s1h:"Kies",s1p:"Voeg alles toe wat u inspireert.",s2h:"Verstuur",s2p:"Geef data en aantal gasten door. Nu nog niets te betalen.",s3h:"Ontvang",s3p:"Wij sturen u een gedetailleerd voorstel op maat.",s4h:"Geniet",s4p:"Na uw bevestiging regelen wij alles.",
 faq_h2:"Goed om te weten",q1:"Betaal ik iets als ik mijn selectie verstuur?",a1:"Nee. Uw selectie is een aanvraag voor een voorstel. U bevestigt pas na ontvangst en goedkeuring van uw offerte.",q2:"Waarom vanafprijzen?",a2:"Elk evenement is uniek. De eindprijs hangt af van datum, aantal gasten en gekozen opties.",q3:"Hoeveel gasten kan de villa ontvangen?",q4:"Organiseert u ook evenementen buiten de villa?",q5:"Welke talen spreekt u?",
@@ -670,36 +749,84 @@ function renderPacks(){
       <div class="from">${t("from")} ${euro(Math.ceil(tot/10)*10)}${miss?" +":""} <span style="font-size:12px;color:#9fb3c1">· ${g} ${t("guests").toLowerCase()}</span></div>
       <button class="btn" onclick="addPack('${pk.id}')">${t("pk_add")}</button></div>`;}).join("");
 }
-function addPack(id){const pk=PACKS.find(x=>x.id===id);pk.items.forEach(i=>{if(item(i)&&!cart.includes(i))cart.push(i);});save();renderGrid();openCart();}
+function addPack(id){const pk=PACKS.find(x=>x.id===id);pk.items.forEach(i=>{if(item(i)&&!cart.includes(i))cart.push(i);});save();marks();bar(true);openCart();}
 function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll("[data-t]").forEach(el=>el.textContent=t(el.dataset.t));
   const s=document.getElementById("lang");
   s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}" ${k===lang?"selected":""}>${innerWidth<600?k.toUpperCase():k.toUpperCase()+" · "+v}</option>`).join("");
-  renderFilters();renderGrid();renderCart();renderPacks();
+  renderFilters();renderGrid();renderCart();renderPacks();bar();
 }
 document.getElementById("lang").addEventListener("change",e=>{lang=e.target.value;localStorage.setItem("em_lang",lang);applyLang();});
-function renderFilters(){
-  document.getElementById("filters").innerHTML=[["all",t("all")],...Object.keys(CATS).map(k=>[k,CATS[k][lang]])].map(([k,l])=>`<button class="chip ${k===current?"on":""}" onclick="filterTo('${k}')">${l}</button>`).join("");
+const THEME_PACK={wedding:"pk_wedding",corp:"pk_corp",club:"pk_club",stay:"pk_stay"};
+function themeItems(k){
+  if(k==="all")return ITEMS;
+  const own=ITEMS.filter(i=>i.cat===k), pk=PACKS.find(p=>p.id===THEME_PACK[k]);
+  return pk?own.concat(pk.items.map(item).filter(i=>i&&i.cat!==k)):own;
 }
-function filterTo(k){current=k;renderFilters();renderGrid();}
+const themeName=k=>k==="all"?t("all"):CATS[k][lang];
+const themeImg=k=>k==="all"?"piscine-montagne":k==="wedding"?"table-mariage":k==="decor"?"salle-reception":(ITEMS.find(i=>i.cat===k&&i.img)||{}).img;
+function renderFilters(){
+  const F=document.getElementById("filters");
+  F.innerHTML=["all",...Object.keys(CATS)].map(k=>`<button class="bub ${k===current?"on":""}" data-k="${k}" aria-pressed="${k===current}" onclick="filterTo('${k}')"><span class="ph" style="background-image:url(photos/${themeImg(k)}.jpg)"></span><u></u><span class="tx">${themeName(k)}</span></button>`).join("");
+  bubbles();
+}
+function bubbles(){
+  document.querySelectorAll(".bub").forEach(b=>{
+    const k=b.dataset.k,n=k==="all"?0:cart.filter(id=>item(id)&&item(id).cat===k).length;
+    b.classList.toggle("on",k===current);b.setAttribute("aria-pressed",k===current);
+    const u=b.querySelector("u");u.textContent=n||"";u.hidden=!n;
+  });
+}
+function filterTo(k){
+  current=k;bubbles();renderGrid();bar();
+  const F=document.getElementById("filters"),b=F.querySelector(".bub.on");
+  if(b)F.scrollTo({left:b.offsetLeft-F.offsetLeft-F.clientWidth/2+b.offsetWidth/2,behavior:"smooth"});
+}
+function nextTheme(){
+  const ks=Object.keys(CATS);filterTo(ks[(ks.indexOf(current)+1)%ks.length]);
+  document.getElementById("themes").scrollIntoView();
+}
 function renderGrid(){
-  document.getElementById("grid").innerHTML=ITEMS.filter(i=>current==="all"||i.cat===current).map(i=>{
-    const inCart=cart.includes(i.id);
+  const its=themeItems(current);
+  document.getElementById("themet").innerHTML=`<h3>${themeName(current)}</h3><span>${its.length} ${t("ideas")}</span>`;
+  document.getElementById("grid").innerHTML=its.map((i,n)=>{
+    const on=cart.includes(i.id);
     const price=i.p!==null?`<strong>${euro(i.p)}</strong> <small>${t(i.u)}</small>`:`<strong class="todo">prix à compléter</strong>`;
-    const bg=i.img?`background-image:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.35)),url(photos/${i.img}.jpg)`:`background:linear-gradient(150deg,${COLORS[i.cat]},#0d2233)`;
-    return `<article class="card"><div class="visual" style="${bg}"><em>${CATS[i.cat][lang]}</em>${i.img?"":`<i>${tt(i).split(" ")[0]}</i>`}</div>
+    const bg=i.img?`background-image:url(photos/${i.img}.jpg)`:`background:linear-gradient(150deg,${COLORS[i.cat]},#0d2233)`;
+    return `<article class="card ${on?"in":""}" data-id="${i.id}" style="--d:${Math.min(n,11)*45}ms" onclick="toggle('${i.id}')"><div class="visual"><div class="pic" style="${bg}"></div><em>${CATS[i.cat][lang]}</em><span class="pin" aria-hidden="true"></span></div>
       <div class="body"><h3>${tt(i)}</h3><p>${td(i)}</p>
       <div class="price"><span class="from">${t("from")}</span><span>${price}</span></div>
-      <button class="btn add ${inCart?"in":""}" onclick="toggle('${i.id}')">${inCart?t("added"):t("add")}</button></div></article>`;
+      <button class="btn add ${on?"in":""}" aria-pressed="${on}">${on?t("picked"):t("tap")}</button></div></article>`;
   }).join("");
+  const ks=Object.keys(CATS);
+  document.getElementById("next").innerHTML=current==="all"?"":`<button class="btn solid" onclick="nextTheme()">${t("nextt")} : ${themeName(ks[(ks.indexOf(current)+1)%ks.length])} →</button>`;
 }
-function toggle(id){cart=cart.includes(id)?cart.filter(x=>x!==id):[...cart,id];save();renderGrid();renderCart();}
+function marks(){
+  document.querySelectorAll(".card[data-id]").forEach(c=>{
+    const on=cart.includes(c.dataset.id);c.classList.toggle("in",on);
+    const b=c.querySelector(".add");b.classList.toggle("in",on);b.setAttribute("aria-pressed",on);b.textContent=on?t("picked"):t("tap");
+  });
+  bubbles();
+}
+function bar(bump){
+  const B=document.getElementById("bar"),x=totals(),n=cart.length;
+  B.classList.toggle("on",n>0);document.body.classList.toggle("hasbar",n>0);
+  document.getElementById("barn").textContent=n;
+  document.getElementById("bart").textContent=x.tot?`${t("from").toLowerCase()} ${euro(x.tot)}${x.miss?" +":""} · ${x.g} ${lang==="de"?t("guests"):t("guests").toLowerCase()}`:t("nsel");
+  document.querySelectorAll("#path li").forEach((l,i)=>l.classList.toggle("ok",i===0?(current!=="all"||n>0):i===1?n>0:false));
+  if(bump&&n){B.classList.remove("bump");void B.offsetWidth;B.classList.add("bump");}
+}
+function toggle(id){
+  const on=!cart.includes(id);cart=on?[...cart,id]:cart.filter(x=>x!==id);save();marks();renderCart();bar(on);
+  const c=document.querySelector(`.card[data-id="${id}"]`);
+  if(c){c.classList.remove("pop");if(on){void c.offsetWidth;c.classList.add("pop");}}
+}
 function save(){localStorage.setItem("em_cart",JSON.stringify(cart));document.getElementById("count").textContent=cart.length;}
 function openCart(){renderCart();document.getElementById("drawer").classList.add("on");document.getElementById("overlay").classList.add("on");}
 function closeCart(){document.getElementById("drawer").classList.remove("on");document.getElementById("overlay").classList.remove("on");}
 function guests(){return Math.max(1,parseInt(localStorage.getItem("em_guests"))||20);}
-function setGuests(v){localStorage.setItem("em_guests",v);updateTotal();renderPacks();}
+function setGuests(v){localStorage.setItem("em_guests",v);updateTotal();renderPacks();bar();}
 function totals(){const g=guests();const its=cart.map(item);return{g,tot:its.reduce((s,i)=>s+(i.p===null?0:(i.u==="guest"?i.p*g:i.p)),0),miss:its.some(i=>i.p===null)};}
 function updateTotal(){const x=totals();const a=document.getElementById("tot"),b=document.getElementById("based");if(a)a.textContent=euro(x.tot)+(x.miss?" +":"");if(b)b.textContent=t("based").replace("{n}",x.g);}
 function renderCart(){
