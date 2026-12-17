@@ -381,11 +381,35 @@ footer .logo small{color:var(--muted)!important}footer .logo small b{color:var(-
 #beatrice .ph{border-radius:22px}
 .revs{scroll-padding-left:22px}
 @media(max-width:600px){.hero{background:#fff}.hero-img{object-position:50% 60%}#collection{padding-top:56px}}
+
+/* v16 : accueil en mosaique plein ecran */
+section.top{padding:12px 12px 0;background:#fff}
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(400px,calc(100vh - 330px),820px)}
+.mosaic picture{grid-row:span 2;display:block;min-height:0}
+.mosaic img{width:100%;height:100%;min-height:0;object-fit:cover;display:block;border-radius:26px;background:#dcebf3}
+.topcard{position:relative;z-index:1;width:min(1080px,calc(100% - 60px));margin:-56px auto 0;background:#fff;border-radius:30px;padding:30px 44px;display:flex;align-items:center;justify-content:space-between;gap:36px;box-shadow:0 24px 50px -28px rgba(13,34,51,.35)}
+.topcard h1{font-size:clamp(34px,3.8vw,54px);font-weight:600;line-height:1.1;margin:0 0 8px}
+.topcard .t1{font-size:18px;font-weight:600;margin:0}
+.topcard .t2{font-size:15px;font-weight:400;color:#4a5a66;margin:2px 0 0}
+.topcard .doors{display:flex;flex-direction:column;gap:10px;margin:0;flex:0 0 auto}
+.topcard .btn{justify-content:center;text-align:center}
+#events{margin-top:44px}
+@media(max-width:900px){.topcard{flex-direction:column;text-align:center;gap:20px;padding:26px 24px}.topcard .doors{width:100%;max-width:420px}.mosaic{height:calc(100vh - 430px);min-height:440px}}
+@media(max-width:600px){
+  section.top{padding:8px 8px 0}
+  .mosaic{height:auto;min-height:0;grid-template-columns:1fr 1fr;grid-template-rows:56vw 27vw 27vw;gap:8px}
+  .mosaic picture{grid-row:auto;grid-column:span 2}.mosaic img{border-radius:20px}
+  .topcard{width:calc(100% - 24px);margin-top:-30px;border-radius:26px;padding:22px 18px 8px;box-shadow:0 -14px 30px -22px rgba(13,34,51,.35)}
+  .topcard h1{font-size:32px}.topcard .t1{font-size:16px}.topcard .t2{font-size:14px}
+  #events{margin-top:28px}
+}
+.wa{transition:opacity .25s}
+@media(max-width:600px){.wa.off{opacity:0;pointer-events:none;visibility:hidden}.topcard{margin-top:-22px}}
 </style>
 </head>
 <body>
 
-<div class="proto">Maquette de test v15 — non publiée · aucun envoi réel · textes de Béatrice, chiffres, avis et coordonnées à valider · rouge = à compléter</div>
+<div class="proto">Maquette de test v16 — non publiée · aucun envoi réel · textes de Béatrice, chiffres, avis et coordonnées à valider · rouge = à compléter</div>
 
 <header>
   <div class="wrap">
@@ -404,14 +428,14 @@ footer .logo small{color:var(--muted)!important}footer .logo small b{color:var(-
   </div>
 </header>
 
-<section class="hero">
-  <picture><source media="(max-width:600px)" srcset="photos/hero-susana-banc-mer-tel.jpg"><img class="hero-img" src="photos/hero-susana-banc-mer.jpg" alt="" fetchpriority="high"></picture>
-  <div class="wrap">
-    <div class="brand"><img src="photos/logo-couleur.png" alt="Event Málaga"><b>Alfombra Roja</b><span>Coordinación de eventos</span></div>
-    <h1 data-t="h1"></h1>
-    <p class="long" data-t="hero_p"></p><p class="short" data-t="hero_ps"></p>
-    <div class="doors"><a class="btn solidg" href="#packs" data-t="door1"></a><a class="btn" href="#themes" onclick="filterTo('stay')" data-t="door2"></a></div>
-    <div class="vstrip"><span data-t="v1"></span><i>·</i><span data-t="v2"></span><i>·</i><span data-t="v3"></span><i>·</i><span data-t="v4"></span></div>
+<section class="top">
+  <div class="mosaic">
+    <picture><source media="(max-width:600px)" srcset="photos/hero-susana-banc-mer-tel.jpg"><img src="photos/hero-susana-banc-mer.jpg" alt="" fetchpriority="high"></picture>
+    <img src="photos/mosaique-piscine.jpg" alt=""><img src="photos/mosaique-jardin.jpg" alt=""><img src="photos/mosaique-arche.jpg" alt=""><img src="photos/mosaique-table.jpg" alt="">
+  </div>
+  <div class="topcard">
+    <div><h1><span data-t="gal_h2"></span></h1><p class="t1" data-t="h1"></p><p class="t2" data-t="hero_ps"></p></div>
+    <div class="doors"><a class="btn solid" href="#packs" data-t="door1"></a><a class="btn" href="#themes" onclick="filterTo('stay')" data-t="door2"></a></div>
   </div>
 </section>
 
@@ -480,22 +504,7 @@ footer .logo small{color:var(--muted)!important}footer .logo small b{color:var(-
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">Villa La Susana · Marbella</div>
-    <h2 class="big" data-t="gal_h2"></h2>
-    <div class="swipe" data-t="swipe"></div>
-    <div class="gallery">
-      <div style="background-image:url(photos/jardin-vue-mer.jpg)"></div>
-      <div style="background-image:url(photos/buffet-pergola.jpg)"></div>
-      <div style="background-image:url(photos/bougainvilliers.jpg)"></div>
-      <div style="background-image:url(photos/piscine-montagne.jpg)"></div>
-      <div style="background-image:url(photos/table-fleurs.jpg)"></div>
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="how">
+<section id="how">
   <div class="wrap">
     <div class="eyebrow" data-t="how_eb"></div>
     <h2 class="big" data-t="how_h2"></h2>
@@ -873,6 +882,9 @@ function send(e){
   return false;
 }
 save();applyLang();
+
+// v16 : sur telephone, le bouton WhatsApp attend que les boutons d'accueil soient passes
+new IntersectionObserver(e=>document.querySelector(".wa").classList.toggle("off",e[0].isIntersecting)).observe(document.querySelector(".topcard .doors"));
 </script>
 </body>
 </html>
